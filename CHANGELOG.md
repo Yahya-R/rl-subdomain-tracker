@@ -2,6 +2,12 @@
 
 ## 2026-11-28
 
+### uber.com
+- magellan.dev.uber.com (no DNS)
+- tb-origin-staging.uber.com (no DNS)
+
+## 2026-11-28
+
 ### gr.inc
 - chaty2k.gr.inc (34.160.223.52)
 - infer.chaty2k.gr.inc (34.160.223.52)
