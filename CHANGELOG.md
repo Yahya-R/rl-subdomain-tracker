@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2026-11-29
+
+### datacurve.ai
+- polaris-e2e-774de830-f28f-40fd-bf29-56394c7c8464.datacurve.ai (172.64.80.1)
+
 ## 2026-11-28
 
 ### uber.com
