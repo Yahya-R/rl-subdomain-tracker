@@ -2,6 +2,16 @@
 
 ## 2026-11-29
 
+### pareto.ai
+- assets.pareto.ai (3.175.34.25)
+
+### uber.com
+- bocao.dev.uber.com (no DNS)
+- jiez-ricec.dev.uber.com (no DNS)
+- robbieo1.dev.uber.com (no DNS)
+
+## 2026-11-29
+
 ### datacurve.ai
 - polaris-e2e-774de830-f28f-40fd-bf29-56394c7c8464.datacurve.ai (172.64.80.1)
 
