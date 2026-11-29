@@ -8,13 +8,13 @@
  "api-staging.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "3.169.173.13",
+  "ip": "3.162.174.57",
   "live": true
  },
  "api.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "44.232.46.18",
+  "ip": "32.189.174.176",
   "live": true
  },
  "applied-ai.pareto.ai": {
@@ -26,13 +26,13 @@
  "assets.kikuyu.preview.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "3.175.34.118",
+  "ip": "3.171.22.116",
   "live": true
  },
  "assets.pareto.ai": {
   "first_seen": "2026-11-29",
   "last_seen": "2026-11-29",
-  "ip": "3.175.34.25",
+  "ip": "99.86.77.29",
   "live": true
  },
  "assets.preview.kikuyu.pareto.ai": {
@@ -50,7 +50,7 @@
  "augmentations.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "3.169.173.120",
+  "ip": "13.226.53.32",
   "live": true
  },
  "auth.pareto.ai": {
@@ -62,13 +62,13 @@
  "auth.staging.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "172.64.144.74",
+  "ip": "104.18.43.182",
   "live": true
  },
  "beta-development.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.1.129",
+  "ip": "216.150.1.193",
   "live": true
  },
  "beta-developmentc.pareto.ai": {
@@ -80,7 +80,7 @@
  "beta-test.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.16.129",
+  "ip": "216.150.1.193",
   "live": true
  },
  "beta-testg.pareto.ai": {
@@ -92,7 +92,7 @@
  "beta.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.1.1",
+  "ip": "216.150.16.1",
   "live": true
  },
  "development.applied-ai.pareto.ai": {
@@ -134,7 +134,7 @@
  "feedback-development.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "76.76.21.93",
+  "ip": "76.76.21.142",
   "live": true
  },
  "feedback.pareto.ai": {
@@ -152,7 +152,7 @@
  "forte-development.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.16.1",
+  "ip": "216.150.16.129",
   "live": true
  },
  "forte-developmente.pareto.ai": {
@@ -164,7 +164,7 @@
  "forte-staging.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.16.129",
+  "ip": "216.150.16.193",
   "live": true
  },
  "forte.pareto.ai": {
@@ -176,37 +176,37 @@
  "forte.preview.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.129",
   "live": true
  },
  "gdm.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.1.129",
+  "ip": "216.150.1.193",
   "live": true
  },
  "genesis.research.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "142.250.73.115",
+  "ip": "209.85.145.121",
   "live": true
  },
  "googleadsconversion.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "66.33.60.193",
+  "ip": "66.33.60.129",
   "live": true
  },
  "gym-factory.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "54.212.228.176",
+  "ip": "54.202.118.202",
   "live": true
  },
  "hash.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "3.33.143.12",
+  "ip": "15.197.157.117",
   "live": true
  },
  "kikuyu.development.pareto.ai": {
@@ -218,7 +218,7 @@
  "kikuyu.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "35.165.39.19",
+  "ip": "52.89.3.237",
   "live": true
  },
  "kikuyu.preview.pareto.ai": {
@@ -230,37 +230,37 @@
  "kikuyu.staging.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "44.233.141.62",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "llm-gateway.staging.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "34.216.245.228",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "luna.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "44.232.46.18",
+  "ip": "100.20.219.10",
   "live": true
  },
  "luna.staging.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "52.42.254.40",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "neptune.pareto.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-11-29",
-  "ip": "3.175.34.50",
+  "ip": "108.156.107.29",
   "live": true
  },
  "og-image.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "76.76.21.241",
+  "ip": "76.76.21.164",
   "live": true
  },
  "ots-rl.applied-ai.pareto.ai": {
@@ -272,7 +272,7 @@
  "ots.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.193",
   "live": true
  },
  "pareto.ai": {
@@ -326,13 +326,13 @@
  "rl-samples.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.1.1",
+  "ip": "216.150.16.193",
   "live": true
  },
  "samples.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "216.150.1.129",
+  "ip": "216.150.16.1",
   "live": true
  },
  "sandbox.applied-ai.pareto.ai": {
@@ -344,7 +344,7 @@
  "sandbox.sentinel.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "3.169.173.87",
+  "ip": "13.32.205.90",
   "live": true
  },
  "sec.pareto.ai": {
@@ -362,7 +362,7 @@
  "sentinel.pareto.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-11-29",
-  "ip": "3.175.34.96",
+  "ip": "3.169.149.19",
   "live": true
  },
  "sentinel.sandbox.applied-ai.pareto.ai": {
@@ -392,14 +392,14 @@
  "staging.discourse.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "54.212.251.1",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "staging.eqbench.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "184.36.187.239",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "staging.forte.pareto.ai": {
   "first_seen": "2026-10-06",
@@ -428,13 +428,13 @@
  "static.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "3.175.34.74",
+  "ip": "3.167.183.112",
   "live": true
  },
  "twilio-slack-sms.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "66.33.60.35",
+  "ip": "76.76.21.164",
   "live": true
  },
  "work-development.pareto.ai": {
@@ -452,13 +452,13 @@
  "work-staging.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "66.33.60.194",
+  "ip": "76.76.21.142",
   "live": true
  },
  "work.pareto.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-11-29",
-  "ip": "76.76.21.93",
+  "ip": "76.76.21.123",
   "live": true
  },
  "www.api-development.pareto.ai": {
