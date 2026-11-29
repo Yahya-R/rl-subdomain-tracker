@@ -2,6 +2,16 @@
 
 ## 2026-11-29
 
+### mercor.com
+- openworldengineer.mercor.com (64.239.123.1)
+
+### uber.com
+- dclb-phx39.uber.com (no DNS)
+- mta15.et.uber.com (136.147.138.197)
+- renault-brougham-6m.dev.uber.com (no DNS)
+
+## 2026-11-29
+
 ### pareto.ai
 - assets.pareto.ai (3.175.34.25)
 
