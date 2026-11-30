@@ -123,7 +123,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:31",
+  "last_scan": "2026-11-30T21:53",
   "failed_sources": [
    "certspotter"
   ]
@@ -398,7 +398,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:39",
+  "last_scan": "2026-11-30T21:56",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -410,7 +410,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 0,
-   "wayback": 1,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -424,9 +424,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:34",
+  "last_scan": "2026-11-30T21:54",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "dissei.ai": {
@@ -449,7 +450,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:36",
+  "last_scan": "2026-11-30T21:55",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -534,7 +535,7 @@
  "exabite.ai": {
   "sources": {
    "crtsh": 2,
-   "certspotter": 2,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 0,
    "wayback": 1,
@@ -551,8 +552,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:39",
-  "failed_sources": []
+  "last_scan": "2026-11-30T21:56",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "fleetai.com": {
   "sources": {
@@ -586,7 +589,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 3,
-   "wayback": 2,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -600,9 +603,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:37",
+  "last_scan": "2026-11-30T21:55",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "gr.inc": {
@@ -783,7 +787,7 @@
  "labs.huzzle.com": {
   "sources": {
    "crtsh": 1,
-   "certspotter": null,
+   "certspotter": 1,
    "hackertarget": 0,
    "subdomain_center": 0,
    "wayback": null,
@@ -800,9 +804,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:36",
+  "last_scan": "2026-11-30T21:55",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -812,7 +815,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 80,
-   "wayback": 32,
+   "wayback": null,
    "rapiddns": 2,
    "c99": 0
   },
@@ -826,9 +829,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:43",
+  "last_scan": "2026-11-30T21:58",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "markovstudios.com": {
@@ -885,7 +889,7 @@
  },
  "mercor.com": {
   "sources": {
-   "crtsh": 691,
+   "crtsh": 673,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 283,
@@ -903,7 +907,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:40",
+  "last_scan": "2026-11-30T21:57",
   "failed_sources": [
    "certspotter"
   ]
@@ -1414,7 +1418,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 239,
-   "wayback": 22,
+   "wayback": null,
    "rapiddns": 6,
    "c99": 0
   },
@@ -1428,9 +1432,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:36",
+  "last_scan": "2026-11-30T21:55",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "symbal.ai": {
@@ -1538,11 +1543,11 @@
  },
  "trajectorylabs.com": {
   "sources": {
-   "crtsh": 120,
+   "crtsh": 118,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 3,
-   "wayback": 2,
+   "wayback": null,
    "rapiddns": 1,
    "c99": 0
   },
@@ -1556,14 +1561,15 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:42",
+  "last_scan": "2026-11-30T21:57",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "turing.com": {
   "sources": {
-   "crtsh": 1740,
+   "crtsh": 1738,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 500,
@@ -1581,7 +1587,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:43",
+  "last_scan": "2026-11-30T21:58",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1656,7 +1662,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:42",
+  "last_scan": "2026-11-30T21:57",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1717,7 +1723,7 @@
  "wirestock.io": {
   "sources": {
    "crtsh": 94,
-   "certspotter": 50,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 196,
    "wayback": 39,
@@ -1734,7 +1740,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-11-30T08:33",
-  "failed_sources": []
+  "last_scan": "2026-11-30T21:54",
+  "failed_sources": [
+   "certspotter"
+  ]
  }
 }
