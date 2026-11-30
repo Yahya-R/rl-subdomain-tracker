@@ -1,6 +1,6 @@
 {
  "domain": "mercor.com",
- "live_hosts": 241,
+ "live_hosts": 244,
  "pages": [
   {
    "host": "abhishek.llm-gateway.dev.studio.mercor.com",
@@ -8,10 +8,7 @@
   },
   {
    "host": "access.mercor.com",
-   "status": "ok",
-   "url": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*bf0b0db127e060f4420ed8f423f6f8a16b31b519fee44ce678e4275f9bf20f64*3lZnixt27DqR7aO0YfsseA*qMnVU-W5w4nZIATPQu4-HuHXJxkP-jo0LA5bh1NVRd-QIxNIsEz_Gx7Q36X4iuuv78bkpCr5ffkmTYvb3N36jMO9i4VFRj1pB2f5_RmIuNMBopuP2dzm2INMXgnuM0_nV4REd_TPpmTSK7njBG921SahSjBNhwAnCup9N9pwXE0H0fs-iziYd0i7Ye0EOYQBh-vW6rjepqVvm_YlhCtEcw*1795459926271*8d854e9ad56e5c46db19052bb91b799cc8abe1ec0aacac4ab9182476c5ce8f6f*4CVqAk6CerEgHPzqiTYPdjlmoXgJ6ylYxzcuEbPATZE%7E2&authorization_session_id=01M84VE8DNPNA36Y56R3K9NN29",
-   "title": "Sign in",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "accounts.mercor.com",
@@ -59,10 +56,7 @@
   },
   {
    "host": "api.dev.studio.mercor.com",
-   "status": "ok",
-   "url": "https://api.dev.studio.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api.enterprise.mercor.com",
@@ -70,10 +64,7 @@
   },
   {
    "host": "api.nango.mercor.com",
-   "status": "ok",
-   "url": "https://api.nango.mercor.com/",
-   "title": "Nango",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api.preview.enterprise.mercor.com",
@@ -85,10 +76,7 @@
   },
   {
    "host": "api.studio.mercor.com",
-   "status": "ok",
-   "url": "https://api.studio.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "apollo-servicenow.stage.enterprise.mercor.com",
@@ -141,7 +129,7 @@
   {
    "host": "atlas.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01M335YT3DS6DF1X9PZJ4HK81G&redirect_uri=https%3A%2F%2Fatlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*fd03ca1a76242848f4ac14fc983462846f8903cd3573d7dd84b024499fd082bd*0ASbgv3xe25BU1ciYy6HhQ*tpd05_HxCbkX3boLrlg9rTlOqHxhoqjvQcSgQ7_EnMz7az-NaZMzD5QjNjfP7qd14DYAwXdTq6A4aP-fz0nR4_WcLCb8Tkj0aX3B7x6SMSqQBl8ShFjwSGmf90k6VbXf0APWhqa4ZTfJ6-dEB7RPjxe2vHFl49VyrvPhGQG3EAu3kzyO_UCpx2tSpaC8G8dM*1795460231357*d0d2754296a94eec3ae8e5321339df847888a69743648fa12ee6daca298741e3*tN-kbSV-irWWZuzZlMGJ1E8CYUB9WS2eEElhXsnIZDc%7E2&authorization_session_id=01M84VQJC6H76CR3TK8XAJSCMJ",
+   "url": "https://auth.mercor.com/?client_id=client_01M335YT3DS6DF1X9PZJ4HK81G&redirect_uri=https%3A%2F%2Fatlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*11ffb17841042dd71f2057fddf12b4fa27e1d2e7d801963e70886b54479c26d7*iLYnEvXeJUOg9irFo38fOg*Z86f5W4Pmm7ZzWJHUFSoShsARKyd4DNvwNNds-2Msosppc4TYHAusVc0TrRk1vYdt5EFRuvzJXKYEnOMxuuF020ztIJMFB4p8jCwqB_fV1-VM_8ms88v0_f_0z8BJd94v74pRkhXQVMUkffC1tArq2rcb7NB4RjXNKO2ce5JJSP3FuEo7yDbcrFlMpJ4p_QF*1796068609841*1187c40d41183e10a6e1686f031d5a4e888854b9cc83b724e42b115e04495ef7*obppGyj7Q7I0pUTEhgHeH7VG9T7YEK_TGOTnid4pCDc%7E2&authorization_session_id=01M8PZXSYTTWFWQV8NB563G289",
    "title": "Sign in",
    "links": []
   },
@@ -156,7 +144,7 @@
   {
    "host": "auth.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*e6968c8fe5e3d6c0a05524283644e0b6e113b096af6875fcd610ba7ce75dcdd5*fL94_LfaeO2TPENk6Shpfw*pmD4VmXGVECCDMCea9KbxT6b7MIxfqTE56j90uXC2lapqEVSb0nHvIH_PAna_h2tXv9tdntubqUkNNRtyaQZLXn13P7yB6TbR08UD31-u2ZVNV8dER-6vhiPNakqsJqEhSBjOg2iT8mp8VrTXLeMXg*1795460269087*a292c4126eb3291fa945ed710bb5bb545682a3fcce77efa5ce9d95a95b98b7b5*fnuNdR4YZichzkiYH9hU4NkqHqzP4Qtqpj4o58HulSE%7E2&authorization_session_id=01M84VRQ6YCTY4FSRRKQB6ZSV5",
+   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*fa2a61e4e865a004d4cf7d16c62094f0aebbc2717c6627ba550415b8bf2b83dc*1xnlHnlJbudEkkZhO1OG6w*4PKS9sJNtL2VtbY3abI38hD8N8lWvsxwqun0jSIxKldjHqMsg6ilafJJFFdqzGNYkkZAddCyJ3k0-kv-NNbQJSckCgswzf3Kon9o20FteEcJVGb72W_5651cwKQ98VdJyu47WpNP_XRyMzcxqeXzGg*1796068611540*89f59df5cc0431f0716960a4e0dd2dc8fa2cb8e66d650589e0fcf771a7be533c*oGpAqDJ-vq9VZlIVmbhZ1TglclW4cxIlYbO7_XhoTW8%7E2&authorization_session_id=01M8PZXVKJMZD8V3TMMKJB8EY4",
    "title": "Sign in",
    "links": []
   },
@@ -178,10 +166,7 @@
   },
   {
    "host": "aws.go.mercor.com",
-   "status": "ok",
-   "url": "https://aws.go.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "cas.dev.studio.mercor.com",
@@ -216,17 +201,11 @@
   },
   {
    "host": "coil.mercor.com",
-   "status": "ok",
-   "url": "https://coil.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "connect.nango.mercor.com",
-   "status": "ok",
-   "url": "https://connect.nango.mercor.com/",
-   "title": "Nango Connect",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "contracts-coil.api.mercor.com",
@@ -255,7 +234,7 @@
   {
    "host": "crowe-test.release.enterprise.mercor.com",
    "status": "ok",
-   "url": "https://peaceful-harbor-82-customer-release.authkit.app/?client_id=client_01KZAB19YN03JZ5RJAVV9QEWFY&redirect_uri=https%3A%2F%2Fcrowe-test.release.enterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*58ccec1b15c2dda9e0601bf66f081466b9113a1cc63a857ad56f1ed25b602142*ceUHhZOdzTTVWXqPvvRoOA*buXRax_z-5SIceadKrq-idQY3RiZ-4gqzAtIc05yqd2OcBpVdl7v8wXqpmjIZc0n7c1kkcg_AWBC4Cz_6PvCrElB_zULMsW9SUDUZdXrC1Pk08_HBfEvCRo7aqQUytugAcp8xOuD4xVUv5uoI6WOJD8lTmqovQRo6TxmyUndzrhuNwwFlTkCGDP5v0Fhb1Ya*1795460423008*6c675a7bb773eab449203dd39aac547efb5f6cb59c3acc8241cd8b8fad767ef6*vkxtRxnYmIS76ipckAOc9gUVCj4FGDffRktW5cLD3Oo%7E2&authorization_session_id=01M84VXDFFFPABK24WAJBSCZWE",
+   "url": "https://peaceful-harbor-82-customer-release.authkit.app/?client_id=client_01KZAB19YN03JZ5RJAVV9QEWFY&redirect_uri=https%3A%2F%2Fcrowe-test.release.enterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*b69eeb6aa1a3aa031262bca95bc323c183bcc533deef3427fa63b72a831db1b3*oUsJu4ARtVMoFV_bwhv7CA*uNcH6p9eJPAoKGD0mxp1Sb7svc_XALUprwFadn6Bya9aVXCKR3KpMtaO4BrzLUYXfPh_whALB87_4JUYIVG5Q0GYYvbd9tcILLi-hJoFT9vf9yD6oucfb0NLjTv8iQR948mgJBMVDH7ggnN519yRNuPhEYEJWUWdV3wLMFh-G_9Fob3FUKXlEHWOAjstTZk3*1796068760801*31868155bee90d588be3a9fa797b6a0800842ab3f31bcca06f87745ffa7460b3*wofnAfo6b8HsqIq3101S0m4OA6omn5-ZERJ7uK7BIS0%7E2&authorization_session_id=01M8Q02DBM3QCVBEWRSHG8VY26",
    "title": "Sign in",
    "links": []
   },
@@ -296,10 +275,6 @@
    "status": "no response"
   },
   {
-   "host": "default.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "default.preprod.coil.mercor.com",
    "status": "no response"
   },
@@ -336,6 +311,14 @@
    "status": "no response"
   },
   {
+   "host": "demo-service.api.mercor.com",
+   "status": "no response"
+  },
+  {
+   "host": "demo-service.preprod.api.mercor.com",
+   "status": "no response"
+  },
+  {
    "host": "dev.api.mercor.com",
    "status": "no response"
   },
@@ -350,7 +333,7 @@
   {
    "host": "dev.studio.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdctowEIVfRaN7LMsESjSYjANJwySkHqC04YZR5U2siSU5WpmaPn0nJkzTi%2BR2f863u2fHF62pyB48amdTyqOYXkzGKE1Vi6wJpV3CSwMYSGsqi6JLpLTxVjiJGoWVBlAEJVbZ4k4kUSxq74JTrqJkPkvpLuaL0dmPYXy5yflywafxz37%2BkGXb7RUlmxM2iWJK5ogNzC0GaUNKkzgZ9jjvJf01H4nBQMRn0eAL31KSvwEutS20ffp8ml%2FHIhQ363Xey7%2Bt1pTMAIO2MnToMoQaBWMGvHI%2Bcs9BRsoZJuv6Lbbbg1dQ7TiD9jmJLdg%2FLxYeVnVy4MWIITr2ehZKMkTwr6pTZ7Ex4Ffg91rB9%2BXdP45sQhkdFTvOqZ1Jhawtbsvh%2FX5UnG%2BGVyZ8PfRvkjYpTEmPnojuRv6dGZ9vL08T0cmH0mP2Tvlk%2Fb00MJ%2FlrtLqQK6dNzJ8TOIR7yK66D12paKxWIPSjxoKSrKqcr%2BnHmSAlAbfAGWTI%2FT%2FF5v8BQ%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiJkZTFlOWY3YTJhMGFiZjZlMjY4YjdkNmJhZTBmNTBjY2FkYWUzN2E3NDFkMWRjMGFhNmFjNzBkNjgxMDUwNTYwNDRjMjcyZTE3NTY4OTIxZDZhMzNmOTczNmE4NzAyZmYxMjY3MmNiYmZmZjJhNzY2YmJiYzEwNDYwMThmODg4ODgzMzcxNGNhOGU0YzVmZTkzMzZjMzExYzdmN2I2NzcwMWVhMjk5ZDI2MzJlMWY5MWY1MTFlMWM2ZmM4MmVjMTAxNTkzOTk4ZmE3NDU1ODYxZDkwNDRkZjM4MTZkY2I0MjNkNzI5Y2I4OTBjZjlkYTdjZGNiOThmODExYTRjZjNiNTJiMDZlMzAwNGU4NWIxMjQxMTQ5MzI4OTBmZmQ1NzAwOTBjYTc2OGFhMzM4NWM2NDJmYzMwOTVkZWIwNWYxODVhZTAwODFkY2NjOTE4NzRlNjIwMTM5OWM2NWZhODZkODA2NzM1NDBhMmM1NGFhZjZjZDA1NTBjODkzZmU3OTFjMDkyNjZiNDgwYWMyM2Y2ZTgxMzEyYTczYjhiZTM3MTVkYTdkMzFjZTg0MWEzYTFkMmUzNTY2NzJiZDhkNmFmMGFhM2EzM2UxY2I3ZWM0N2QyZmRkNWQyYjVmNTczNTQzNWM1YTU1OGQxMTdkYTAxMTkyNzc2Y2Q0MWM5ZTJkYzk1NGIwZDY1YjViNDQzYTE1OGIwNGQzMzUyMGRmNmNkNWU3ODBiOTkxMjAyOTJhMDA3YTBkNDBiYjBiNmMzNDAzODliMmJiMzkyMWY2YjgyZGViMTU5OWYxOWIwYWE4ODRlN2JlZmNiMDU5MzI3NmY5MTcwODdkNGI3ZGVmMThkYjcwZWMyNWY4NGJlNDNhMzUzZTYwODM4YTkzOGI4YjAyYzRiYjBhYmNmMjllYTUxMDU5YzhkYTI2ZTk0MjFiMTgxOWUzN2M0NzVjNGRhYTVhMDQ5M2Y4ZWU1OTYwYzhhMmNjNDJjN2UyYTJmMTM2YTc1Y2Q0OGI3NzM1NDUwNTY1ZGE2MTAwZTgxOTdhOWEzOTZhYzlhNjU0NzQzNDA1NjcyZmQ4ZDZmZjQ3Y2Q1YTdlYzc4MGE0ZGE5ZDY4NjA0NTdkMjU5NGE0NThmNDAxZDAzMTFhMWVjYmFjOTQwY2RhOGI5OTBjNzBjYmVkNmIzZDQ3ZmEyYjdlNGViYmJkYTRmZWRlZmQ4MmQwMWMwNjJiN2U5NzFkMzZjMWI2Y2UxZjJjNTkzZmVjZjJkZjVmNmU0MWRkMjFjNzUzZmZkYjhlY2YzOGY0OTRlYjc3ZTY0ZmE4ZmYzODhlNmMzYjgxZWI4OGNmMGQ2MzgwNTE5NWM5MDMzZjkzZWFhMWU5YjYyNjNjYjY4MTQ3NGZlOTBhZmFhZTRlYmExNzk5MWI2OTI0N2Q5ODA1ODMzNDkiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNODRXNjBCWTkzRFExN1A5MkMzUFRIVFQiLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5NTQ2MDEwNCwiZXhwIjoxNzk1NDc0NTA0fQ.6NXP2dwkLLzeNPU7KecGMmTei2CxNhhjz1qFMVibYyw",
+   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdctowEIVfRaN7LEu0FDRAxglpYAjUjd1M2xtGtTe1JpbkaGVi%2BvSdmDBJLpLb%2FTnf7p6dnnWmJnvwqJ2dUR7F9Gw%2BRWXqRiZtqOwNPLSAgXSmtij7xIy23kqnUKO0ygDKUMgs2VxLEcWy8S64wtWUrBYzuov5Zvw9nlymX%2FKfV%2BttkmzW58lSLLJPlNyesCKKKVkhtrCyGJQNMypiMRpwPhjGOZ%2FIz0PJeTQSw9%2BUpM%2BAc21Lbf9%2BPM2fYxHKZZ6ng%2FRbllOyAAzaqtCjqxAalIwZ8IXzkbsPKiqcYappnmO7PfgC6h1n0N2L2IL992DhV9aIAy%2FHDNGxp7NQkiCCf1K9cBZbAz4Dv9cF%2FLi5fuGoNlTRUbHnnNqZKpB15boabffjcnI7ujTh6jBcik6UpqJHT2R%2FI%2F%2FKjI%2B3V6eJ6Pxd6Sl7pXyyfqsMrBapq3VxIF%2BdNyq8T%2BIR7yO6HNz1pbK12ECh7zSUlCR17R4vPKgAMxp8C5TNj9C3Lzb%2FDw%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiIwNzMwYzY5ZDU2YmU5MWExMWVkMjM4NjgzZjFmNjdlNzg5ODZhNTgzNjM0YzE0ZWQ4Y2U4YWEyN2I3YWUxMWZhN2FhYzIwYmMwYjNiN2RiMzAwNmNiYWRjYTgxMDA0MmVhZDdlY2RjZGYzN2I4MjYwMWJjZjM2ZWE5MTE5NTAzZWRlM2UyMDYzZjNhMzdiNGFkYzk0NmZkM2M3ZjQ5Y2ZkZTYyNTk1OGUwZGM4Y2IxMDM2MDc4MTE0NWMxYjJiNmU4YTc4YTcxNmY2MDQ1ZGY2N2VkN2E3YzViMmNlODk5MWE4M2M1ODQ1MDUzNjg1MDgxNjk4YzY0NGY2YmJiNjkyMGU5NDY4YTQ1ODcwNWJjYzhkNThmMzNhNWI0NjRhMDA4ZDIwNTZkNzBjMDQ5ZmEwMzk4MDQ0MzZjYzY4YmUyNDVjOTRkYTZhOGY3YjNiZjg2MmM4YmQyMzIyZDJjZjU0YTEzNWMxYWJmYWE0ZWRhYmRkNzE4MTk4MDQ0NjI3YmNiNTI2ZTk3MGQxZDU1ZDkxNjY5ODMxODEyYjQ4MmYzNzExZjMwYTZlYTNmMjJkYTRlODU5YmVkMzQ3ZTYwZDc2OWVmNzg5NWZiMDU3ZTg1NWM0YmQ2NWZiY2JhOTNkNTk2YTJiYTMxMzAzYzljY2IzY2U5OTYxYTAzYWVjN2I2NzlkNTljMDcyYjBkYWIzNjYxYmMzYzI0N2ZmYWQ0ZTVjYjA4NmYzMDFiOTQwNjIzMDAxN2QzZjczMjA1NjUxZjc5N2VmZTEzNTJhNTZlZWI4MDQzYmVmYmY1MmZkMjE3ODc3MmQ0NDQ3YTk5OTlkZDdkNWY1OTEyNzdjMjk1OGI3ZTE2MDIxZDk2NWVjMjdjN2E0ZmMyNzM5NzRhODhiNTMzMDgyMTA2YTBiNDQ0NGI3OWFkZjBiMjc2MmVkOWE5ZmJiODNkY2FmYjg4YWVmNGI4MGI4Nzg0ZDEyMjgyNGU0NzNlM2Q1YmRmODBkYTNiMzNlM2RmZDYzNTI1ZDQwMmZkNjQ3YTMxZTI3ZTQ5ODAwOGNiZmI4OTEzYjkwMzUyNjE4ZjU4YzI5OGRhMWI1MzIyZGMzNmQ4YjY0MTNkZDNhNWE4YTM5MWU4YWVkYzA0YzlmMTA5ZjczOThhNWEyODU1MWE4OTg1YzhlNDVjODZlMjNiZTY3ZTlhMzY0OGE2NmI0NDNiMjQ2MTM2M2QyNDAyMzE1N2UyNDVjNWFlZTg1OWUxYzdjOTcyNWRhMDEwOWVmMTJlMGJhNmZkMjM5YzY1ODA2MmE3ZTYyYTIxNDA0YjQ5NmU0NTI2MjI3ZmEwYjU1NjYxMzE2NzM2ZjQxZmYwMjZiMDMyZWU5ODE4Y2Q0MGE3ZjBmYmQ1OGZmMTU0YmYzYzY3ZGQ5YzQxNjkwODE0NGEyYTU4YmE0MTQiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNOFEwOUVQOVJONEc3UzRYRzg5QzROVEoiLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5NjA2ODM5MSwiZXhwIjoxNzk2MDgyNzkxfQ.Gr2EDAsTFe0AVhytFUQ3dwLo5y3cxf7zVlpbdDw-p2E",
    "title": "mercor - Sign In",
    "links": []
   },
@@ -388,7 +371,7 @@
   {
    "host": "enterprise.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*4335055fdbe7f7e8bec566f078a53539b2de85007dadcf0cd78595f2985a75cb*5kkvJURbK_EzUjlIY4rrBg*9kH1CTLFgluooJ-Pab9pEdx1bmDe1xTqE7A-3pUWjIOqenVlkjUZop07YgNPKhThCOSbjIGGcc6MbT1Gv3LtnYbO57jEtK_17_3IdNiEWajHJp3V_XNYhrr3WxOPa5hXQEPPL9rFuMq6XO3scQm5EKquWeQl2h25W721RZaK7ZdzVJLZFAzt_AcAlApQCUgM*1795460744474*b54c2028a195dcf345a29793525d992fd9e72061d09231f6f2694323ea485044*Exizwlyl72DI8mN1PH6V9b1Egz53PoaG9xXgFl2X2xE%7E2&authorization_session_id=01M84W77DY8RFPR36HGXK85CRQ",
+   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*6a86730966bb06ed139e387dd04c9d541190931f69e2d72710a0fd001d6e2f8e*p8EcaZGORWF3h5gApY0jBg*CWPZTAmWmxjn6YeV7J16Uh-19rtWQEBKC5r0WmatacLEu9GvTvUIIHJjZz2fBKuteBU84FQfMmsAc993Td7RIecp50Oa9XI7EQj5bq_-Y5RAXwyI7h2r1khQ75moOEvdQjqOppmp2XqeqVhELeNclmndF_5sOoYb5LVz2-mOutX3aGgCc0Zy1ZtE-FApTNQK*1796069028915*7c2a931c0764e102a48e98290ee9c2828ce491ee5f1c481e045cb72dce9b5deb*3PJo-H1jOwbx6u-vJH9j8Yrpyc4qmiwj3-wfeBntlVk%7E2&authorization_session_id=01M8Q0AK6PDQ70Q0YNETDT9KMA",
    "title": "Sign in",
    "links": []
   },
@@ -512,7 +495,7 @@
   {
    "host": "indigo.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_mercorenterprise_1/exk23mdu1bz5BHhCc1d8/sso/saml?SamlRequest=fZLbTuMwEIZfxfJ94zhAD1ZT1BOkHJZu0mW33FRuMrRWYzt4HOjy9IiUatkLuBppDv83%2Bmf653tdkmdwqKyJKQ9Cej7oo9RlJYa135oUnmpAT%2Fa6NCiaQkxrZ4SVqFAYqQGFz0U2vL0RURCKyllvc1tSMpvEdBXy2%2B7p76TXTs%2BmSZKNOmnn4iq7bv%2BZUnJ%2FxEZBSMkMsYaZQS%2BNj2kURu0W563oZMF7IuSCnwZhJ3qgZP4BGClTKLP5fpv1oQlFsljMW%2FO7bEHJBNArI32D3npfoWBMg8utC%2BzOyyC3msmq%2BsitDgGMB1c5hbDiDPa76EQXNV%2B%2Fno2S7TjnRZchWvZuECVDRHDv%2BmNrsNbgMnDPKodf6c0%2Foqz9NnixbmexIR7HmcyR4YOf9jY%2FL6eXy83k3uHVsrvZ3S3XKT1cRzRuuU9n%2Bd4HedyIDr6U7rNPyscn%2BCE1zCZzW6r8L7mwTkv%2FNYkHvMmoovXYtIraYAW5elRQUDIsS%2FsydiA9xNS7GigbHKD%2FP9vgDQ%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJ1c2VyX21hbmFnZW1lbnQiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2F1dGgubWVyY29yLmNvbS9hcGkvY2FsbGJhY2siLCJzdGF0ZSI6ImV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNJc0ltdHBaQ0k2SWpOaE5qSmtZMkpsSW4wLmV5SnpkR0YwWlNJNklrWmxNall1TWlveEttTTNPRFV3WXpRNVpHUmhPV0V5TlRWaU5URTJOR1JrTjJVME1HRXpaRGd3T1Rrell6SXlNR1F3TmpCbE16VXlaV1pqTWpjNU5qa3hNVGRoTWpneU5tSXFSR3R6WTFrMWNVcHFiSFI0UkY5NlZWUnpaMWQxVVNweWFFNXBOMEZ5UVRkcWNUTkRha1Z6WTJkMkxUWTNkbGhaTTFWRGJXVlhaME51Y201U1RqZE9MV296Ym5wbk5FOW9RbXBFYUZOcU5YVmpSa2RSZWxaM2NubE1hVTlYZFVsclFuTnZlWHBzYjFwblozbHVTRWM1VVZodmMwdGZTMHd3YjBOdVJGZFNUSGQ2YTFaU1FqRmlZbk5aZURGU1ExbHVibkpLVkRoc1RtOTVUa05LZGprM2JrNUZTM0JXTjNGc1ptWmZjbmQzZDFsaVNFaFZUMEpJVGxCSlJFZHVNVlIyWlZCc2VqTnZhVWQxUmxSRlRWTXlVbmRFUTBwRmNGOHFNVGM1TlRRMk1UQTNNekF6TUNvNVpUYzFaR1poTmpZMU5qQXhNMkUzTTJZNFpEQTJPRFF6TnpBMU1qQTBObVE0TnpRNE1qaGhZbVpqWTJObFkyRTBZbVJoTldSbU9XRmpZemd5TmpZMEtrdEpSa2MzZFRWc2QybExkbDlCV0VocU1IUmtWakp2ZDJ0cGNGaHVRM1JPUkY5QlJYUXplbWRpV0hkLU1pSXNJbkpsWkdseVpXTjBYM1Z5YVNJNkltaDBkSEJ6T2k4dmFXNWthV2R2TG0xbGNtTnZjaTVqYjIwdllYVjBhQzlqWVd4c1ltRmpheUlzSW5OdmRYSmpaU0k2SW5OcFoyNXBiaUlzSW1GMWRHaHZjbWw2WVhScGIyNWZjMlZ6YzJsdmJsOXBaQ0k2SWpBeFRUZzBWMGc0T1ROUVJVZENSREZEUTFNelVEVlFRekpPSWl3aWIzSm5ZVzVwZW1GMGFXOXVYMmxrSWpvaWIzSm5YekF4UzFNNFVFVTFXVUphV2xSUVYwUldWamRXV1ZCRldUWllJaXdpYm05dVkyVWlPaUkySzBkWlRsQm5kWE54VWl0T1NVMU5UekpqT1RrMFZIUklNbmxMVW5GbWFXWTNRa2x0VW5kVVZITlJQU0lzSW1saGRDSTZNVGM1TlRRMk1EUTNNMzAuZ3R4QVh0OWhxMkoyUHNzajVPQ1E5WEhpbDE2N0NBWkZiaWc5V280djBCNCIsInNhbWxfc2Vzc2lvbl9pZCI6InNhbWxfc2Vzc2lvbl8wMU04NFdIOTcwOFdXVjBWVFBINjJDRk5YMCIsImZyb21fcG9ydGFsIjpmYWxzZSwiaWF0IjoxNzk1NDYwNDc0LCJleHAiOjE3OTU0NzQ4NzR9.qjkwL27i6uPpLvK9ei9oz8XYD1vQ2uXBCGursujslkk",
+   "url": "https://mercor.okta.com/app/mercor_mercorenterprise_1/exk23mdu1bz5BHhCc1d8/sso/saml?SamlRequest=fZJdT%2BpAEIb%2Fymbv6XZr4JQNxRRQwYgi9JDADVnaETZ0d3t2tor%2BemOR6LnQq0nm430m70zv8qhL8gwOlTUJ5UFIL%2Fs9lLqsRFr7vZnDvxrQk6MuDYqmkNDaGWElKhRGakDhc7FIp3ciCkJROettbktKJqOEbkI%2BjR%2FD2yz707mPF93p9SBdLjvjsLOmZHnGRkFIyQSxholBL41PaBRGnRbnrYsw413RjgWPg26brymZfQIGyhTK7H7fZntqQjHOsllr9rDIKBkBemWkb9B77ysUjGlwuXWBPXgZ5FYzWVWfuc0pgPHgKqcQNpzB8RBd6KLm27f2YLwf5ryIGaJlHwZRkiKC%2B9AfWoO1BrcA96xy%2BDu%2F%2ByLK2u%2BDF%2BsOFhvieZzJHBmu%2FVV393hzdbPajZYOb1fx7vCw2s7p6Tqicct9O8vvPsjzRrT%2Fo3SPfVM%2BP8G91DAZzWyp8ldybZ2W%2FmcSD3iTUUXrqWkVtcEKcvWkoKAkLUv7MnQgPSTUuxoo65%2Bg%2Fz9b%2Fx0%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJ1c2VyX21hbmFnZW1lbnQiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2F1dGgubWVyY29yLmNvbS9hcGkvY2FsbGJhY2siLCJzdGF0ZSI6ImV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNJc0ltdHBaQ0k2SWpOaE5qSmtZMkpsSW4wLmV5SnpkR0YwWlNJNklrWmxNall1TWlveEttVTVZbUl6TW1NeU9UTXdOMk5oTnpKbU56ZzBPV015WmprMFl6ZzBaRGhpWXpZeU9EazROV1F6TW1NNFkyRTFaak00TVdNMk16TXlOemhpTURneU9UY3FiRm96TmpaeVJqTjRkVnBFTTJaNlpYWm5VMEV4VVNwUWFuVTVjVVk0VDB0d1NtOXFabWd4YUdwVVh6YzNVa1JLYkZwcGJsbDNiazloV2w5YVZsTTRZV3R1VlhONFRTMXphMmxWVFVWR01tUkJkMGcwTldwM2JDMU9UVVYyVmxWelNHazFZVUpsV0RKMlpraEhTbVJ0U3kwMGVERkxkRUpTTTFnNU9WUTVVRzl2U0RkQ2RrWnNSRGxIYW05c1V6RjFablI2T1ROSE1UWktRbEY0T0VvNFdVeE5TelJoYlZkTU1YUnhablpNY0RoMk5VVnRXVUZHZDNSVVVVOVJkMUE1TUhCQmJWcHFRemsxYTJGV1NFSnJjMHRpZGxSVGIwMHFNVGM1TmpBMk9USTVPREE0T0Nwak56VXdNekpsWXpOaU9EWmhPR00wWWpVMU5UTTBOVEU0WW1JNVlqUmxZVFV3T0RBNE1UWTJOR0kwWWpkaVlqaGxZekJpTm1ObU1XWTFaRGN3WVdFM0ttcDJXRkJRYjFKNVZIcHllRmxyUm1oVFJXazFlbmd3UkRJM1UxbHJiRFZwVlZVelJUSlViRFppTTAxLU1pSXNJbkpsWkdseVpXTjBYM1Z5YVNJNkltaDBkSEJ6T2k4dmFXNWthV2R2TG0xbGNtTnZjaTVqYjIwdllYVjBhQzlqWVd4c1ltRmpheUlzSW5OdmRYSmpaU0k2SW5OcFoyNXBiaUlzSW1GMWRHaHZjbWw2WVhScGIyNWZjMlZ6YzJsdmJsOXBaQ0k2SWpBeFRUaFJNRXBVTWpkSFJFczVWRmhaUmtvNVNrWlhSVVJISWl3aWIzSm5ZVzVwZW1GMGFXOXVYMmxrSWpvaWIzSm5YekF4UzFNNFVFVTFXVUphV2xSUVYwUldWamRXV1ZCRldUWllJaXdpYm05dVkyVWlPaUpsWm5GaloyVjRkSEpuUjI4MFZUWktjVE5oUTIxT2JFb3hRVzgyZVhCWVpFTlZMMUJzUms0MUsxZGpQU0lzSW1saGRDSTZNVGM1TmpBMk9EWTVPSDAuU0FQdXY3NTZPaU1saGtaZmF2bmhxM2pqakN5bmJwcENDNG14bGY2X3ZCSSIsInNhbWxfc2Vzc2lvbl9pZCI6InNhbWxfc2Vzc2lvbl8wMU04UTBKVFRDVE5TNDlKUFI5WEo4UjlGQiIsImZyb21fcG9ydGFsIjpmYWxzZSwiaWF0IjoxNzk2MDY4Njk4LCJleHAiOjE3OTYwODMwOTh9.RF-TpmZg37DMmywm8gnYfEIpd3jP-Qg074WWXcttCAM",
    "title": "mercor - Sign In",
    "links": []
   },
@@ -574,10 +557,7 @@
   },
   {
    "host": "learninghub.mercor.com",
-   "status": "ok",
-   "url": "https://learninghub.mercor.com/",
-   "title": "spl-learning-hub",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "learninghub.stage.mercor.com",
@@ -585,17 +565,11 @@
   },
   {
    "host": "litellm.dev.studio.mercor.com",
-   "status": "ok",
-   "url": "https://litellm.dev.studio.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "litellm.studio.mercor.com",
-   "status": "ok",
-   "url": "https://litellm.studio.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "livekit.enterprise.mercor.com",
@@ -636,96 +610,7 @@
   },
   {
    "host": "mercor.com",
-   "status": "ok",
-   "url": "https://www.mercor.com:443/",
-   "title": "Mercor | Organizing human intelligence to power the AI economy",
-   "links": [
-    {
-     "url": "https://arxiv.org/abs/2603.04370",
-     "kind": "hosted",
-     "text": "Paper"
-    },
-    {
-     "url": "https://arxiv.org/abs/2607.27189",
-     "kind": "hosted",
-     "text": "Paper"
-    },
-    {
-     "url": "https://github.com/google-research/ple",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://github.com/harveyai/harvey-labs",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://github.com/sierra-research/tau2-bench",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/",
-     "kind": "page",
-     "text": "Evaluate AISee how AI performs on valuable work"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/apex-accounting-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/apex-agents-leaderboard/",
-     "kind": "page",
-     "text": "APEX-Agents"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/apex-swe-leaderboard/",
-     "kind": "page",
-     "text": "APEX-SWE"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/partner-benchmarks/frontiercode-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/partner-benchmarks/harvey-lab-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/partner-benchmarks/ple-bench-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com:443/apex/partner-benchmarks/tau-3-banking-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com:443/blog/ai-due-diligence-case-study/",
-     "kind": "page",
-     "text": "Aug 8, 2026Part 3: When AI Strengthens the Investment ThesisEnterprise"
-    },
-    {
-     "url": "https://www.mercor.com:443/blog/ai-underwriting-evals/",
-     "kind": "page",
-     "text": "Aug 27, 2026Your AI should earn underwriting authority the way a new underwriter doesEnterprise"
-    },
-    {
-     "url": "https://www.mercor.com:443/enterprise-evals/",
-     "kind": "page",
-     "text": "Build evalsEvaluate AI against professional standards"
-    },
-    {
-     "url": "https://www.mercor.com:443/research/labor-index/benchmark-map/",
-     "kind": "page",
-     "text": "US benchmark map"
-    }
-   ]
+   "status": "no response"
   },
   {
    "host": "microsoft-office-plugin.stage.enterprise.mercor.com",
@@ -748,10 +633,7 @@
   },
   {
    "host": "monk.mercor.com",
-   "status": "ok",
-   "url": "https://monk.mercor.com/",
-   "title": "Monk Dev",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "nango.companydata.mercor.com",
@@ -759,6 +641,10 @@
   },
   {
    "host": "nango.mercor.com",
+   "status": "no response"
+  },
+  {
+   "host": "new-service-eks-frontend.preprod.api.mercor.com",
    "status": "no response"
   },
   {
@@ -795,6 +681,39 @@
   {
    "host": "oidc.stage.enterprise.mercor.com",
    "status": "no response"
+  },
+  {
+   "host": "openworldengineer.mercor.com",
+   "status": "ok",
+   "url": "https://openworldengineer.mercor.com/",
+   "title": "OpenWorldEngineer",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/2611.30017",
+     "kind": "hosted",
+     "text": ""
+    },
+    {
+     "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
+     "kind": "hosted",
+     "text": ""
+    },
+    {
+     "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
+     "kind": "hosted",
+     "text": "Hugging Face"
+    },
+    {
+     "url": "https://openworldengineer.mercor.com/",
+     "kind": "page",
+     "text": "See the leaderboard"
+    },
+    {
+     "url": "https://openworldengineer.mercor.com/evals.html",
+     "kind": "page",
+     "text": "Evals"
+    }
+   ]
   },
   {
    "host": "payments.internal.mercor.com",
@@ -846,10 +765,7 @@
   },
   {
    "host": "preview.studio.mercor.com",
-   "status": "ok",
-   "url": "https://preview.studio.mercor.com/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "project-engine.api.mercor.com",
@@ -1010,7 +926,7 @@
   {
    "host": "staging.atlas.mercor.com",
    "status": "ok",
-   "url": "https://stage.auth.mercor.com/?client_id=client_01M4Q383DMY8J6RG40489P9HFW&redirect_uri=https%3A%2F%2Fstaging.atlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*3f2b98d79157159999fb7accf413f1f183e4b02e27050d3ef5a12221c12e32bf*K3Lwol3yLhu7rMrR2mLt0A*qqY49TDjALdr2Qnp_lREMDg-gkIy8g5hxHq3QkA4NNHbTPGrDe0XRad3XHY2JdZZy3-uXZd6c8Fphh2Vm1WR9mOyG0kQRmYgPL4uv3bamTI951mAlMZUAAuOGWXcblIedhDnsGkLKyYEQaTEV_AOdHReyqmioMOG8yqkoInn9_lrO97TmAtW4LG0wmVxQVfJ*1795461875986*0b73361e50b2f631aaea9a473a1bc97f7d46e2dace87c4bb957470769658c375*7pJMeyf8be31yWswEGUunLYVeVucnjNo7QjaViAVZSQ%7E2&authorization_session_id=01M84X9RDG7R70BXZKB6RXN67S",
+   "url": "https://stage.auth.mercor.com/?client_id=client_01M4Q383DMY8J6RG40489P9HFW&redirect_uri=https%3A%2F%2Fstaging.atlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*f43bf2ce52f4b5f81ec8c821694eaa355a39ee846220c98fb6835f74b3fecf82*s-neNP-sBucxyP5xZXxKhg*uhdomPrIdkGmwFiS2lRfR4gmwB91f4NVEu-_Ju0B1Jq-FZb_ppaVetVljg_hqAsI4AN0Qcpc7oJyn81VnDmIpzZs0BsEVm_qxoOBemmCoQfT4YxvXmuAn0AvOF6ZfX4CA9eqJO7Y7yiFMR3BPRzdvJOSlH64pQLwxnF_Ku6noMSyOIKBELfXSX3KQaWmPAPm*1796069890213*307ea7e2f6f140c1e4668641d1a5e03acc02b2f920fd18384d46f93377f35dc1*oaCiy7qTtxmJNfLrrJPxBUFq_pmRrnpnbJNoEYkJ6xA%7E2&authorization_session_id=01M8Q14WAMV7QAW269BVC4Y0BM",
    "title": "Sign in",
    "links": []
   },
@@ -1021,7 +937,7 @@
   {
    "host": "studio-tutorial.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLbUtswEIZfRaP7WJbCZGxNHMYQQtICdUmaHm4yqr3UGizJaOXU6dN3cMiUXsDtHv5vd%2F%2BdnvemIXvwqJ3NKI9iej6bojJNK%2FMu1PYenjrAQHrTWJRDIqOdt9Ip1CitMoAylHKd395IEcWy9S640jWUrOYZ3cX8Njn7lm6T4vrzUmzzyYfFxSL%2BerWNKdmesCKKKVkhdrCyGJQNGRWxmIw4H4nxhqeSn8lxEqVp8oOS4gVwoW2l7a%2F3p%2Fl5LEK53GyKUfFpvaFkDhi0VWFA1yG0KBkz4EvnI%2FcYVFQ6w1TbvsR2e%2FAlNDvOoH8UsQX758nC93UrDrxKGKJjz2ehJEcE%2F6x66Sx2Bvwa%2FF6X8OX%2B5h9HdaGOjooD59TOVImsrz7Wk7t9UqXbyZUJ14fxUvSiMjU9eiKHG%2FlXZry%2FvTpNRGdvSk%2FZK%2BWT9XfKwGpeuEaXB7Jw3qjwNolHfIjoavQwlMrOYgulftBQUZI3jft96UEFyGjwHVA2O0L%2Ff7HZXw%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiIxMzFjNmY4NTlmMzlmMjkwYWM1ZDRjNDRiM2MyNThkYzNjZDY3ZjliZWFlZjY5OWU2ZjZmMjIyYzI4ODljOWIwN2JlMDU2MGZlZGEyMDUzZTU3ODY4ZWI1MGIzY2YyZThmNWYxMDIzOTBhMTQ1NzgyZjhhNjQ4MDVmZjYwNDIzY2YxZDhmODc3OGM3N2UyMGJkMjAyYTU5NTI0OTk0NzQyZDc2OWRkZGQ3MzdjNjg0ZDM3MmJiOGJmMWU3NjNhYTJiY2Q4NzRiYmMzNGYwYjAyZjc2MjBjM2MzZTExOTllZGU2MzUyYjVlOGE1NmJmODExZDRmY2U2ZjYzZTI3MGQ2Y2FjYzJlYzdlZTI0OGRkMTYxMWZlMGY3MjRlMTZjYWM1MjExOGFiZjdmMGZiMDEwYTQwOGUyZmNhYTU4MDlmZjVlNzZlODYxZDg5NmRhOGU2YWJmYjAxNTg1Yzg0NzcxZGJjOTA4NGM1YzliMDNjYjljZjhkNDIzZWMwOGY3MzcxYTZiOWZkOThkNTgzZmEwYmFiYThjMzZlODhjZWQ5NmM5ZDAzZjg0NzZlYTc3ZWIxNTFmMTNhZDViMDFjMTg4OWRjNTU3NGQ1OWEwMjdkYjlkNDIzOTllNGYwOTUyZGIyMDcyNTM1MmJjOTcwZmRlOTBmMzI3ZWEwODA2MzY3N2IyNjU2NDExM2JlODU4Nzk5MzExMjVmYjUxMGFmZTgzNzc5ZmM0ZDUzZmRiYmNjNTMxMTI5NGE2YjQ2MzY0Y2FjMTZiYTRiZTJhMGMzMzhhNDliMjg4YzAzYmUzZDY1ODUwYmJjZDE2MGFmZmM3ODczYThjOGE1ODAyY2ZkNWY3NTI5ZTY1Y2M2NGNmMzA3ZGZlMzdhZTM5YTgxNDEyYTU0MGRmNjBiZmIyNmNlZWM2MjYxODU5NzA1YTAzYWVmNDc2NDZhODE0NTczOWY2OGVlNjMyNGU5NGQ3ODAxODgwYTUyYzgzNzdjZTI0MmNjOTljNDU2MzM2YmQ5MmQ2ZGFkZGE4NjA2ZTEwODBhMDFmYjBmNzg2NzMwYTg4ZmUwMzNmZjM0NTNlOWZkOGZlYTdhOTg0OWNhY2Y5MGFkOWYxZjg2N2QzM2MzYjc4MjVmZjU2N2E0ZDJmZDg4OWE0MDM1OTM5YWYxNjk3ZjU2MDE3ZWE1NWFlNTQzM2JjMmNmMWEzNGI3OThiMDQ5ZjM1ZjAyYzk5ZDg1ZWYzYThmZjUwM2FhMmUzOWJkYmU2MWM0MjNlNWZhZGY2MGJhNmNkOTYxMTM5ZWViYmI1Y2NmZTE2MDYyN2YxMTcwM2MzNmY5MDUyZmFiZTk0MmU1NjgwOWVlMmZiNzU0NzBiODRiZmNiOWM2OTc1ODBlMmI5NTJhNzVhZThjMDU3MDZmZjQxMDVjZGQ1NDJiZTYyYmE0NTk4MTNjZmYwIiwic2FtbF9zZXNzaW9uX2lkIjoic2FtbF9zZXNzaW9uXzAxTTg0WDlWOFM0NVdITlhTQVFaR1I4UTNOIiwiZnJvbV9wb3J0YWwiOmZhbHNlLCJpYXQiOjE3OTU0NjEyNzksImV4cCI6MTc5NTQ3NTY3OX0.TkSEm1Ekeq7S2f1BfpIc437NibMu3RN1f5qxmkU1-OM",
+   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdctowEIVfRaN7LEsQhmgwGQhtYByoCzSZ9IZR7U2tiSU5WpmYPn0nJkzTi%2BR2f863u2fHV62pyAE8amcTyqOYXk3GqExVy2kTSruB5wYwkNZUFmWXSGjjrXQKNUqrDKAMudxOV7dSRLGsvQsudxUly3lC9zFfjb7zi9XmZpamD%2FPZ%2FXpxv0kHl1lKyd0ZK6KYkiViA0uLQdmQUBGLYY%2FzXj%2FeiVjGI9m%2FiPqDwU9KsjfATNtC29%2BfT%2FPrVIRysdtlvezbdkfJHDBoq0KHLkOoUTJmwOfOR%2B4pqCh3hqm6fovtD%2BBzqPacQfskYgv2z7OFh20tjrwYMUTHXs9CyRQR%2FKvqtbPYGPBb8Aedw4%2FN7T%2BOakIZnRQ7zrmdqRxZW6TlcH0YFZd3wy8m3Bz7C9GKwpT05InsbuTfmfH59uo8EZ18KD1m75TP1q%2BVgeU8c5XOj%2BSr80aFj0k84l1EF73HrlQ2FmvI9aOGgpJpVbmXaw8qQEKDb4CyyQn6%2F4tN%2FgI%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiI5Nzc2NmEzNTFhOWUxYWQ4MjUwY2ZjYzlmNDdmYjIzOGU3ZjliZjAzZmNkNTA4YjljNTJkMDZhNzM4NzhjNDAyOTQ5NTk5ZDhkMTU4YmFkMGQzNjZmZmY5MTlkNDRhMmVjMzFiN2FlM2MyOTUxMTNlMDY5MWNmNTZmMDAyMzVmN2ZiNDYzZDJjYTNmZDFlOWQyNDI3MDBlNThhNzY3MDkwODQ5YWMwZjU2N2RmNWU5ZjU5Yzg5MTIxMjVjYTNmYThhOGIyNGM3NzAzZDU0ODg5YmI4Njg3ZjFjMjIzODNlMGY5OWY4NGNlMTMyNzkyY2Y3NTQ0YzY4ZTQyY2ZjZTIwMDIyYTgwMzk0NjQwNzM3MmJjZjNhMmI3N2ZhNDc5N2U4MmM5ZDBhMjQ5ZGU3YjRhNmJhOGM0NjY3YmZhZjliZjc4ODYwNTlhMzFkMjRjYTQ3M2QwODE2Zjc3ZDc0NzdlNzVmZWY2OGU2YjU4N2ZmM2RiZDFlZmFhNjI3MjQyMmUyNDlmNWMzYzk0MmI0Nzc0NDI2MGFmZDJkOTJmZmZmMGM0ODYzZmE4NWUyODFkM2JmMTE0ZTYxOTM2MDFmMTA5NzYwODAyZjQ5OTE2NGU3ODY3Yjg5MmQ4MjU4YTZlMjk4NTRjMzFlZDAyZjNkYTI0Mjg0MjdhNzAwNzdiODU0ODlmODQ4NWY5MTI0MTM2NmExNWVhYzM5YjI5ZDRjZGNjZjQzMTFiNDNjNDc0ZGJjOGJkZTMxZGQwZTg2MjY0ZTllNzgyMzA2OTdjMTkzNjUxMjY1MWQwOWYzMzRlZTA3NjQxYjIxMzljYmFjODA0MWFjMTM4OTYxNzZhNTUxZWViYjZlMTUyYzc1MDBmNmRkZmMwNDYyYmYzMDI5YWM3M2RmNmEwY2FkMDdiYzI5YTIwMzJiNjdlN2YyNjAyOTBhZTgwMzM1ZTYzZWUxNTMyM2I3NDZlMzk0MjYzY2M4ZTZmNDY5MjUyYjE3ODhjNzNkNjVhOGEzMzY1M2ExY2VhYmNmMjA3NGI4NGY3MjQwOTFiMDBmZGNkMTY4YWM5YzJjMzUyMzRiMWQ5NTdkY2JmYTk2YjFlNDY2ZDYzYjIzYjM3YTU4MThkMDAwYmEzZjZjYTcyNmQyMWQzZWMxODQ4NmM0YWU4NjYxYzQwY2Q0OTBmZjg1OGZlM2NkNTc2YjM1NTkxOGQwYTI5ZmFjMzRmZjE3NmQxZGVhOWJmNTU1ZTg1MzMwMzM5ODQ1MTBkM2E1ZmU0ZGIwMjZjZDlhMzlmOTQ3OWRkZWIxOTA4YTBkMzAxNjMxMmM2YjlkZTQ2YzM3YjVhMDQ4Yzg2NmM5ODM1NGE0NzBjNjQ2ZGU4MDE3YmE2OTU2NmZkMjQyYWFmZWVmN2JmMTY5NjA1NjJkYzg5YTU1NmFlZGVkYjBlYmU5MjQxMWVjMGYyIiwic2FtbF9zZXNzaW9uX2lkIjoic2FtbF9zZXNzaW9uXzAxTThRMTVNUkhTWDZUMks0WlExOVg1UTZHIiwiZnJvbV9wb3J0YWwiOmZhbHNlLCJpYXQiOjE3OTYwNjkzMTUsImV4cCI6MTc5NjA4MzcxNX0.GeYRige7eiQDHnR0hzKyja1kL3fRQvw1aYXYdf7W_lU",
    "title": "mercor - Sign In",
    "links": []
   },
@@ -1109,7 +1025,7 @@
   },
   {
    "host": "team.mercor.com",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "teams.stage.enterprise.mercor.com",
@@ -1140,10 +1056,7 @@
   },
   {
    "host": "work.mercor.com",
-   "status": "ok",
-   "url": "https://work.mercor.com/",
-   "title": "Mercor | Find Remote Work Opportunities",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "work.stage.api.mercor.com",
@@ -1151,649 +1064,12 @@
   },
   {
    "host": "www.mercor.com",
-   "status": "ok",
-   "url": "https://www.mercor.com/",
-   "title": "Mercor | Organizing human intelligence to power the AI economy",
-   "links": [
-    {
-     "url": "https://arxiv.org/abs/2603.04370",
-     "kind": "hosted",
-     "text": "Paper"
-    },
-    {
-     "url": "https://arxiv.org/abs/2607.27189",
-     "kind": "hosted",
-     "text": "Paper"
-    },
-    {
-     "url": "https://github.com/google-research/ple",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://github.com/harveyai/harvey-labs",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://github.com/sierra-research/tau2-bench",
-     "kind": "hosted",
-     "text": "Code"
-    },
-    {
-     "url": "https://www.mercor.com/apex/",
-     "kind": "page",
-     "text": "Evaluate AISee how AI performs on valuable work"
-    },
-    {
-     "url": "https://www.mercor.com/apex/apex-accounting-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
-     "kind": "page",
-     "text": "APEX-Agents"
-    },
-    {
-     "url": "https://www.mercor.com/apex/apex-swe-leaderboard/",
-     "kind": "page",
-     "text": "APEX-SWE"
-    },
-    {
-     "url": "https://www.mercor.com/apex/partner-benchmarks/frontiercode-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com/apex/partner-benchmarks/harvey-lab-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com/apex/partner-benchmarks/ple-bench-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com/apex/partner-benchmarks/tau-3-banking-leaderboard/",
-     "kind": "page",
-     "text": "Leaderboard"
-    },
-    {
-     "url": "https://www.mercor.com/blog/ai-due-diligence-case-study/",
-     "kind": "page",
-     "text": "Aug 8, 2026Part 3: When AI Strengthens the Investment ThesisEnterprise"
-    },
-    {
-     "url": "https://www.mercor.com/blog/ai-underwriting-evals/",
-     "kind": "page",
-     "text": "Aug 27, 2026Your AI should earn underwriting authority the way a new underwriter doesEnterprise"
-    },
-    {
-     "url": "https://www.mercor.com/enterprise-evals/",
-     "kind": "page",
-     "text": "Build evalsEvaluate AI against professional standards"
-    },
-    {
-     "url": "https://www.mercor.com/research/labor-index/benchmark-map/",
-     "kind": "page",
-     "text": "US benchmark map"
-    }
-   ]
+   "status": "no response"
   },
   {
    "host": "www.work.mercor.com",
-   "status": "ok",
-   "url": "https://work.mercor.com/",
-   "title": "Mercor | Find Remote Work Opportunities",
-   "links": []
+   "status": "no response"
   }
  ],
- "sitemap_hits": [
-  {
-   "url": "https://www.mercor.com/apex/apex-accounting-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-swe-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-v1-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/enterprise-evals/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/research/labor-index/benchmark-map/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/research/labor-index/benchmark-map/benchmarks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/research/labor-index/benchmark-map/contact/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/research/labor-index/benchmark-map/methodology/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-medxpertqa-mm-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-healthbench/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/genebench-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-gdpval-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-mmmu-pro-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-deepresearch-bench-ii-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-medxpertqa-mm-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-cvdp-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-super-chem-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-hle-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-terminal-bench-4-0-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-charxiv-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-redlinebench/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-hle-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-mmlu-pro-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-mmmu-pro-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-bench-verified-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-atlas-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-swe-bench-verified-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-swe-atlas-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-gpqa-diamond-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-program-bench-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-terminal-bench-2-1-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-gdpval-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-scicode-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-aa-lcr-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-bench-multilingual-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-advanced-if-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-aime-2025-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-browsecomp-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-charxiv-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-aa-lcr-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-terminal-bench-2-1-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-browsecomp-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-medxpertqa-mm-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-healthbench/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/tau-3-banking-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/genebench-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-gdpval-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-mmmu-pro-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-deepresearch-bench-ii-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-medxpertqa-mm-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-cvdp-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-super-chem-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-hle-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/harvey-lab-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-terminal-bench-4-0-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-charxiv-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-redlinebench/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-hle-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-mmlu-pro-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-mmmu-pro-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-bench-verified-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-atlas-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-swe-bench-verified-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-swe-atlas-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-gpqa-diamond-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-program-bench-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-terminal-bench-2-1-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-gdpval-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-scicode-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-aa-lcr-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-swe-bench-multilingual-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-advanced-if-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-aime-2025-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-browsecomp-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-charxiv-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-aa-lcr-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-terminal-bench-2-1-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-browsecomp-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/tau-3-banking-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/frontiercode-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/harvey-lab-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/ple-bench-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/thrive-individual-tax-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/partner-benchmarks/thrive-it-helpdesk-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-swe-leaderboard/integration-swe/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-swe-leaderboard/observability-swe/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-v1-leaderboard/big-law-associate/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-v1-leaderboard/consulting-associate/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-v1-leaderboard/general-practitioner-md/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-v1-leaderboard/investment-banking-analyst/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/science/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/software/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/ml/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/engineering/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/ai-due-diligence-case-study/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/ai-underwriting-evals/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/offline-evaluations-sre-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/human-baselines-for-benchmarks-ai-now-outperforms-junior-accountants/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/how-we-20x-llm-eval-throughput/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/agent-eval-systems/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/the-economy-will-become-an-rl-environment-machine/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/blog/welcome-to-the-era-of-evals/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/experts/what-is-ai-evaluation/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/benchmarks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/evaluation-concepts/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/what-are-ai-evals/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/best-ai-platforms-llm-output-evaluation/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/llm-evaluation-metrics/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/llm-evaluation-frameworks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/what-is-llm-evaluation/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/what-are-llm-benchmarks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/how-to-evaluate-ai-models/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/resources/apex/how-to-evaluate-ai-agents/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/newsletter/benchmark-updates/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/newsletter/opus-5-tops-the-apex-agents-leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-frontier-swe-v2-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-tau-airline-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/ace-leaderboard/diy/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/ace-leaderboard/gaming/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/ace-leaderboard/food/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-post-train-bench-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/mercor-extended/ots-held-out-tau-3-banking-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-tau-retail-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard-1-0/management-consultant-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard-1-0/investment-banking-analyst-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/apex-agents-leaderboard-1-0/corporate-lawyer-agent/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/oss-benchmarks/oss-tau-2-telecom-leaderboard/sample-task/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/ace-leaderboard/shopping/",
-   "kind": "page"
-  }
- ]
+ "sitemap_hits": []
 }

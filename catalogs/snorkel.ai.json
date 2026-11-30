@@ -743,24 +743,24 @@
      "text": "Learn more about WorkplaceAgents"
     },
     {
-     "url": "https://snorkel.ai/models/copilot-fusion",
+     "url": "https://snorkel.ai/models/gemini-4-argon",
      "kind": "page",
-     "text": "GitHub Nov 17, 2026 Copilot Fusion RANK BY BENCHMARK Terminal-Bench 4.1 71.2% #1/54"
+     "text": "Google DeepMind Sep 30, 2026 Gemini 4 Argon RANK BY BENCHMARK Agentic Coding 2.0 41.8% #4/16 Agents\u2019 Last Exam v1.1 40.2"
     },
     {
-     "url": "https://snorkel.ai/models/gpt-6-2-astra",
+     "url": "https://snorkel.ai/models/gpt-6-1-sol",
      "kind": "page",
-     "text": "OpenAI Nov 17, 2026 GPT-6.2 Astra RANK BY BENCHMARK Agents\u2019 Last Exam v1.1 47.5% #1/20 Terminal-Bench 4.1 62.1% #6/54"
-    },
-    {
-     "url": "https://snorkel.ai/models/gpt-6-2-sol",
-     "kind": "page",
-     "text": "OpenAI Nov 17, 2026 GPT-6.2 Sol RANK BY BENCHMARK Agents\u2019 Last Exam v1.1 41.8% #9/20 Terminal-Bench 4.1 61.5% #7/54"
+     "text": "OpenAI Sep 29, 2026 GPT-6.1 Sol RANK BY BENCHMARK Agentic Coding 2.0 42.8% #3/16 SnorkelFinance 2.0 6.6% #14/16 SnorkelL"
     },
     {
      "url": "https://snorkel.ai/models/muse-wonder",
      "kind": "page",
      "text": "Meta Oct 12, 2026 Muse Wonder RANK BY BENCHMARK Agentic Coding 2.0 43.6% #2/16 Agents\u2019 Last Exam v1.1 38.5% #13/20 Snork"
+    },
+    {
+     "url": "https://snorkel.ai/models/opus-5-5",
+     "kind": "page",
+     "text": "Anthropic Sep 22, 2026 Opus 5.5 RANK BY BENCHMARK Agentic Coding 2.0 40.4% #5/16 Agents\u2019 Last Exam v1.1 43.4% #6/20 Snor"
     },
     {
      "url": "https://snorkel.ai/talk-to-an-expert-expert-data-as-a-service/",
@@ -780,9 +780,70 @@
   {
    "host": "research.snorkel.ai",
    "status": "ok",
-   "url": "https://research.snorkel.ai/?password-protected=login&redirect_to=https%3A%2F%2Fresearch.snorkel.ai%2F",
-   "title": "Snorkel Research",
-   "links": []
+   "url": "https://research.snorkel.ai/",
+   "title": "Snorkel Research: AI Benchmarks, Papers, and Essays",
+   "links": [
+    {
+     "url": "https://research.snorkel.ai/benchmarks/",
+     "kind": "page",
+     "text": "View all benchmarks"
+    },
+    {
+     "url": "https://research.snorkel.ai/paper/agents-last-exam/",
+     "kind": "page",
+     "text": "NeurIPS2026Agents\u2019 Last Exam A living benchmark of 1,000+ expert-built tasks; agents fully pass just 2.6%."
+    },
+    {
+     "url": "https://research.snorkel.ai/paper/continual-learning-bench-evaluating-frontier-ai-systems-in-real-world-stateful-environments/",
+     "kind": "page",
+     "text": "NeurIPS2026Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments Agents often fai"
+    },
+    {
+     "url": "https://research.snorkel.ai/paper/judgmentbench-comparing-rubric-and-preference-evaluation-for-quality-assessment/",
+     "kind": "page",
+     "text": "NeurIPS2026JudgmentBench: Comparing Rubric and Preference Evaluation for Quality Assessment On legal tasks, attorneys\u2019 h"
+    },
+    {
+     "url": "https://research.snorkel.ai/paper/os-world-2/",
+     "kind": "page",
+     "text": "arXiv Preprint2026OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks The best agent complete"
+    },
+    {
+     "url": "https://research.snorkel.ai/thoughts/checking-the-rubrics-rift-results-on-five-public-benchmarks/",
+     "kind": "page",
+     "text": "Nov 2026Checking the rubrics: RIFT results on five public benchmarks Rubrics were well worded, but half of the 147 tasks"
+    },
+    {
+     "url": "https://senior-swe-bench.snorkel.ai/",
+     "kind": "page",
+     "text": "Senior-SWE-Bench With Princeton, UW-MadisonBenchmarkJun 2026"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/agents-last-exam",
+     "kind": "page",
+     "text": "Oct 2026Agent\u2019s Last Exam v1.1 With UC Berkeley RDI, RDI Foundation"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
+     "kind": "page",
+     "text": "Sep 2026Library Design Bench With DARPA, National Science Foundation, Laude Institute"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/terminal-bench-science/",
+     "kind": "page",
+     "text": "Aug 2026Terminal-Bench-Science With Stanford, Laude Institute, Harbor"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/terminal-bench/",
+     "kind": "page",
+     "text": "Nov 2026Terminal-Bench 4.1 With Stanford, Laude Institute"
+    },
+    {
+     "url": "https://snorkel.ai/osworld-2-1-long-horizon-computer-use-evaluation/",
+     "kind": "page",
+     "text": "Sep 2026OSWorld 2.1 With XLANG Lab (University of Hong Kong)"
+    }
+   ]
   },
   {
    "host": "security.snorkel.ai",
@@ -1312,10 +1373,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/long-context-models-in-the-enterprise-benchmarks-and-beyond/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/retrieval-augmented-generation-rag-failure-modes-and-how-to-fix-them/",
    "kind": "page"
   },
@@ -1360,14 +1417,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/evaluating-ai-agents-for-insurance-underwriting/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/parsing-isnt-neutral-why-evaluation-choices-matter/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/2026-the-year-of-environments/",
    "kind": "page"
   },
@@ -1377,10 +1426,6 @@
   },
   {
    "url": "https://snorkel.ai/blog/introducing-the-snorkel-agentic-coding-benchmark/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/benchmarks-should-shape-frontier-not-just-measure-it/",
    "kind": "page"
   },
   {
@@ -1400,35 +1445,11 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/coding-agents-evals/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/cua-bench-benchmarking-computer-use-agents-on-professional-software/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/the-art-and-science-of-building-benchmarks-that-shape-the-field/",
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/enterprise-environments-ai-agents/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/evaluating-coding-agent-capabilities-with-terminal-bench-snorkels-role-in-building-the-next-generation-benchmark/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/snorkeling-in-rl-environments/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/building-finqa-an-open-rl-environment-for-financial-reasoning-agents/",
    "kind": "page"
   },
   {
@@ -1449,10 +1470,6 @@
   },
   {
    "url": "https://snorkel.ai/blog/fable-5-2-vs-fable-5-1-coding-benchmark/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/checking-the-rubrics-rift-results-on-five-public-benchmarks/",
    "kind": "page"
   },
   {
@@ -1485,142 +1502,6 @@
   },
   {
    "url": "https://snorkel.ai/leaderboard/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/physion-evaluating-physical-prediction-from-vision-in-humans-and-machines/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/inspect-a-multimodal-dataset-for-pulmonary-embolism-diagnosis-and-prognosis/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/benchmarking-agents-in-insurance-underwriting-environments/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/judgmentbench-comparing-rubric-and-preference-evaluation-for-quality-assessment/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/dataset-debt-in-biomedical-language-modeling/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/autows-bench-101-benchmarking-automated-weak-supervision-with-100-labels/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/anomaly-detection-with-multiple-reference-datasets/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/ehrshot-an-ehr-benchmark-for-few-shot-evaluation-of-foundation-models/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/nas-bench-360-benchmarking-neural-architecture-search-on-diverse-tasks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/resonant-anomaly-detection-with-multiple-reference-datasets/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/snorkel-drybell-a-case-study-in-deploying-weak-supervision-at-industrial-scale/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/promptsource-an-integrated-development-environment-and-repository-for-natural-language-prompts/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/fairness-via-explanation-quality-evaluating-disparities-in-the-quality-of-post-hoc-explanations/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/evaluation-of-domain-generalization-and-adaptation-on-improving-model-robustness-to-temporal-dataset-shift-in-clinical-medicine/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/medalign-a-clinician-generated-dataset-for-instruction-following-with-electronic-medical-records/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/datacomp-in-search-of-the-next-generation-of-multimodal-datasets/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/reasoning-over-public-and-private-data-in-retrieval-based-systems/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/systematic-review-of-approaches-to-preserve-machine-learning-performance-in-the-presence-of-temporal-dataset-shift-in-clinical-medicine/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/mandoline-model-evaluation-under-distribution-shift/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/evaluation-of-feature-selection-methods-for-preserving-machine-learning-performance-in-the-presence-of-temporal-dataset-shift-in-clinical-medicine/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/a-systematic-review-of-testing-and-evaluation-of-healthcare-applications-of-large-language-models-llms/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/evaluating-language-model-context-windows-a-working-memory-test-and-inference-time-correction/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/learning-to-generate-instruction-tuning-datasets-for-zero-shot-task-adaptation/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/planetarium-a-rigorous-benchmark-for-translating-text-to-structured-planning-languages/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/wonderbreada-benchmark-for-evaluating-multimodal-foundation-models-on-business-process-management-tasks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/theoretical-physics-benchmark-tpbench-a-dataset-and-study-of-ai-reasoning-capabilities-in-theoretical-physics/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/automating-benchmark-design/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/terminal-bench-benchmarking-agents-on-hard-realistic-tasks-in-command-line-interfaces/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/slopcodebench-benchmarking-how-coding-agents-degrade-over-long-horizon-iterative-tasks/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/continual-learning-bench-evaluating-frontier-ai-systems-in-real-world-stateful-environments/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/wrench-a-comprehensive-benchmark-for-weak-supervision/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/evaluating-sample-utility-for-efficient-data-selection-by-mimicking-model-weights/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/care-confounder-aware-aggregation-for-reliable-llm-evaluation/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/research-paper/liveresearchbench-a-live-benchmark-for-user-centric-deep-research-in-the-wild/",
    "kind": "page"
   },
   {

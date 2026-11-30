@@ -1,6 +1,6 @@
 {
  "domain": "hud.ai",
- "live_hosts": 38,
+ "live_hosts": 36,
  "pages": [
   {
    "host": "accounts.hud.ai",
@@ -9,14 +9,14 @@
   {
    "host": "admin.beta.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.beta.hud.ai%252F%26nonce%3De613e6efd324c1f1d717d1d0dc41d45442c99ed87fbcdce2d253b0268bdf5fd0",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.beta.hud.ai%252F%26nonce%3D7b6b4f445aa3f7d0bedbe7bb181596fc1faba1b83567263702a398e4ad66e7fe",
    "title": "Login \u2013 Vercel",
    "links": []
   },
   {
    "host": "admin.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.hud.ai%252F%26nonce%3D6b1e29679d5c4fc8ac050ee19378f39261f9875b30dcb4e7659cc03d0c368a3d",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.hud.ai%252F%26nonce%3Dfd9467cd16065d23560c71c07236b061f2bf9ff3750178294a8337796f983ad8",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -27,9 +27,13 @@
   {
    "host": "admin.staging.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.staging.hud.ai%252F%26nonce%3Dbd570e2aa6d3e7ab431c37b7eed0f7a68923985b4d3382847313846704fbc407",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.staging.hud.ai%252F%26nonce%3D4672d25771707d3f14a9c0da9e84266e5dd35428f5839f29efcc32b943c3bb88",
    "title": "Login \u2013 Vercel",
    "links": []
+  },
+  {
+   "host": "api.beta.hud.ai",
+   "status": "no response"
   },
   {
    "host": "api.hud.ai",
@@ -51,19 +55,11 @@
    "status": "no response"
   },
   {
-   "host": "clerk.billing.hud.ai",
-   "status": "no response"
-  },
-  {
    "host": "clerk.hud.ai",
    "status": "ok",
    "url": "https://clerk.hud.ai/",
    "title": "",
    "links": []
-  },
-  {
-   "host": "clerk.vendor.hud.ai",
-   "status": "no response"
   },
   {
    "host": "data.hud.ai",
@@ -139,7 +135,7 @@
   {
    "host": "forge.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fforge.hud.ai%252F%26nonce%3D5f0a085501e3e649c9b9d022c2029bdfe2112b5a9d97580d8495f84923c7abea",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fforge.hud.ai%252F%26nonce%3Db84fbad1224c66639734d3a6cde70f8b197d0d2835596ea9942f5023480d30f7",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -185,10 +181,6 @@
    "status": "no response"
   },
   {
-   "host": "mc.hud.ai",
-   "status": "no response"
-  },
-  {
    "host": "mcp.hud.ai",
    "status": "no response"
   },
@@ -221,7 +213,7 @@
   {
    "host": "staging.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.hud.ai%252F%26nonce%3De2f3e395ec3a51045ad0b2232895782869294e314d31b0138360d4313309f148",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.hud.ai%252F%26nonce%3D230731c01e88e2d00d42e78935f34cfda7c824e6c7e857c5c7cc02b1c730f600",
    "title": "Login \u2013 Vercel",
    "links": []
   },

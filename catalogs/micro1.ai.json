@@ -1,6 +1,6 @@
 {
  "domain": "micro1.ai",
- "live_hosts": 201,
+ "live_hosts": 204,
  "pages": [
   {
    "host": "adm.micro1.ai",
@@ -108,6 +108,10 @@
    "links": []
   },
   {
+   "host": "api.ai-recommendation.micro1.ai",
+   "status": "no response"
+  },
+  {
    "host": "api.ai-search-poc.micro1.ai",
    "status": "ok",
    "url": "https://api.ai-search-poc.micro1.ai/",
@@ -173,6 +177,10 @@
   },
   {
    "host": "api.hd-security.micro1.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.helix.micro1.ai",
    "status": "no response"
   },
   {
@@ -321,14 +329,14 @@
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
     },
     {
-     "url": "https://www.micro1.ai/benchmark/medical-index",
-     "kind": "page",
-     "text": "Medical IndexThe micro1 Medical Index brings our medical benchmarks together in one place.Index"
-    },
-    {
      "url": "https://www.micro1.ai/benchmark/mission-report",
      "kind": "page",
      "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
+    },
+    {
+     "url": "https://www.micro1.ai/benchmark/realm-pathology",
+     "kind": "page",
+     "text": "RealmPathology BenchmarkA pathology report is a diagnosis written in a language most people can\u2019t read. RealmPathology t"
     },
     {
      "url": "https://www.micro1.ai/cortex",
@@ -374,42 +382,42 @@
   {
    "host": "dagster-dev.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1508551723%3A1795459350198462&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-dev.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=X5DwcBOxdZ_N0y7F57pdQ102WLpTu7oyErLLzGhDzYA%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPmTuVGSrh9vWlHcc8B4w8LDvgMWcEGSSwSO-bS2Kb3JyIKG9kQxWejwn_qsHVHRrb0Gq89DPLvnm143HoJe4U7QcTnCL83pNRHTywCbKdAGeIBi996N_jLUYOea1MDNWlJudcBc2G_N5CKBOqnwUgkSpLsLCuWeqIRhN7r4lfNfptbbIL-uRYIbrR5XPs3GxX9wAP8J_pgccWwHrv8DuRJqKTaBaUEXY5TkIR1TIt3VIdH4-4JzDhUQNERcoqn0uGu2wxPxoiB9ZccG6xAGMiMTMohWmHVGXY8C4N2OU3twbKSTVdl2yDnYG1zuMf18P6I255bT8R_yCqtyE0tIm7R3V96hWIBOkPR8X3ipNjyrnp1fz-M7Q3xWz0mLYc6amHRxtKbVp8WRy0_UrbS5fKSB2Qn-aBDklz-FPr7VaCnslyWswGhZRxp99mhg7c3hIYpO78RWtCcVWFA2sT0JX1CXag8K4x79BeAOwWlj6RYit4w-Gg%26flowName%3DGeneralOAuthFlow%26as%3DS-1508551723%253A1795459350198462%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-dev.merit.micro1.ai&rart=ANgoxcfTN8sFsFNfuo2-BU8i6OMeiAcgx9lLait1QgaobIO50Gp2E4oxB1o702Hn1U9jJHWpSvUA0YwV5TYICGurWiL3h0VD5UO0vVBkcBQ6_T8FO9Q2T5k",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1374701801%3A1796067685150226&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-dev.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=QjgggNzpCK0N5N0cAzdwtJ1UJSZGUoZmNA8HUmWvuMI%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMaRzVzfLqZ31wQ5F28tkrg9zEFKa_GcJgkStHqa2SdO4js-j0lRpsJt3ZndzgF1BZ2Frm4PT_eyTZTd7O_QI1BquGedGtxJvQ2paJtQf_IQA3DWiLLYFll7hED0EIoqxpgQ-k3YN8fd-QTwnyUickOMHFEd5A1_0WFPCL_RDk-ZHMfjMjbi9Vkl1OTENyXRLsc5ZNmnAbry4eLVaiU2dbZxcu_M-DPsecaO4O9w38R8pCq7iy9hwpvSiUPXLpSKC1NWvi8r6u7Q6cPQAh3jPpeTkEWya3UfPyu0wEojgVgM5mLLCDRMAC8DgR7oVOJbhSJ6hfMRcKtUdUjf72qi1Fmr83YVC4RGr4beZ1PMY4TyXkFL4ysSr8j6tvqbKx_WjlIbQhlEFifYZGtFpMkNCDp8tocxgYFIXGN4usK_1V5-oz6O8nrKkOfTRjs269kIi-up7Wy3joDqqBtoXLrLZDSN7_-VClCxeXtTgptmmXezhKK0Vw%26flowName%3DGeneralOAuthFlow%26as%3DS-1374701801%253A1796067685150226%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-dev.merit.micro1.ai&rart=ANgoxcdexlVmVygV66iUYA4Mb_Nvrk1YvjiKvtHYXMLL5qt8GFiPrq64hPGqi9Mr_LT7mbhpiE-DPcfsTlWXOqq0iiDvwTS4ZDALSsrWC6dxfJHJ6s6Er8I",
    "title": "Sign in - Google Accounts",
    "links": []
   },
   {
    "host": "dagster-dev.research.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1427206484%3A1795459350579593&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-dev.research.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=b874qLCX9PFDdv6vSY5riwtgRXWcCBR8OR4F-dSh7QU%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPul5qhNLa0ZlHavuzp5ujZ-77Z2IKXXTly_kHamSbf7L0DgXRSXKdq1AfroP_UltOaUx3QmbaEkV5SQ3hbH3XKJ_4hHmP30RRqGpfh09SBRoP8_65tE90i2aVC8oDtZStkimcZF1_oGTlp7QXd3ml4r-X1vln11tkYq3ayxtZ4IGZLrypfv2jtYsNw17NdsXD--Jxe4q12kNmKPOMR0qGviura6mqSpU4HbVKB2i0X3tvNxKLByYuRUIwCzmGejCrpMRA-1QPrVOXYDpnyU9C2FtMHKOks6OB2YU1RtP8rzYDL8NemW-i67wta_LP1jcbsqqtkKe3sLaU_ZIrlfAgUL8oTG31aHZXIX0OHYI26YSgRCfj3FLXzHgUW6wAISj1g3bSELSDw5rWkZ4DZf5vvofBdKyvnxO1jqyxHV34W8eAM2B0Yy_fBUIaUSUwqNKKSNF65JM8I_Xwkt62x1FnRM3yHu9KU2OltGzklMh34CrpmgXJKFTsTbkO1jLCJp7WBaUO9%26flowName%3DGeneralOAuthFlow%26as%3DS1427206484%253A1795459350579593%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-dev.research.merit.micro1.ai&rart=ANgoxccO4yMv6nGBVlZcy2o2WUUQB701LuXnpg4Nz8H1mhe1ZZ5USMIYcw4Yr2uq6qei9Pm7yNhOhHDk6-SmWeJiaFQvZZ7jx1siW9eVfZ9qFJj8RlmnCqE",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-233866597%3A1796067685256040&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-dev.research.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=naBdIg0XtEtb7OJ7j9v_9qhkQnLgg7DkhLzxAQpSAD0%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPh1Bj2_3GI8YwEhTbnXg0h1AA998OcF7AvnjjigJkcmnTsbD8LhPilETw4vWBEi_qbRYtvTShiUaKsnt8agQNNARP2ZpmKbOx6eoKErn-aKwCzBn94JwDKw6NQZPHwgEgneuFmKd4EJx9WzrvwxWx0xhXaIHBMpyFsBnNTmm8lOiFCnlUwPtear81awgtyyVeZxQUSp0GUaejd8BSzEUfBjebPN7rTHMVYAvQZlcXu9swlg7zERbUWkC63SNCA4tS5PXpKVGmZxxkYobV6GdnDhwJfdnf-HsaqibJEFzWRU1FckktWrY3z0rRVsOnwKzrbnPEpvHnV4QkYfCkeLh0_NbqPNSYxzcv72QUmFX8xhmHZfYqpApowb6PAKhzf6PXXkZL0YNvJO5pb1ZkE05cBOU6vgayu9X_qjKsmKueNnkIFEkhCVZyHLu3le34RKlvf1nc3QxM9h6vDwYAjCDFaXBuD8f11fMKSqxmi7DoHIMiKty4rjxiUZaaSzP-efo8calPh%26flowName%3DGeneralOAuthFlow%26as%3DS-233866597%253A1796067685256040%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-dev.research.merit.micro1.ai&rart=ANgoxcdDJppXAgaasz_xMOoAhUH_i2H77ggwwWAe8tvuIwU52PAYC-_Gykfg6XxT4K9pkgUBDX1NuWytHHtj705mt56hXF1w9pmC4VLAMHJa3lb32d3Ll6Q",
    "title": "Sign in - Google Accounts",
    "links": []
   },
   {
    "host": "dagster-preprod.forms.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S638329923%3A1795459351522991&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-preprod.forms.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=CpwcWpeGTAbx6eMtLI85RgNQvd22DTkk9AQ89c-LQ2Q%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANL12cFLA4y0m4q2k0CSFDj7LEh2aVTLf6jmWWWkQFHVd24EZoDjzZGt24SG4t69r3GDAW9HjltBlR9CfU9L8r8FbK333E_c1dgqzJVTuP24m9IT5-wS8suF7pG9hN7a6RGRDjg1Ofb_ElSYhhmK77jZVhRcTFlFJOGUjTT4KDIfJ0m2ziagKs4W3Zmxvt_odx6FvxgU7ND-3QZXRrqzg5DRug7cNhR-HbXxqyR3zhmxltTSXkuikAgKA6vD6CGcBaIM956ArjMQKG3lkLrm5xdIoI3rkeDznBmL6pfLL0PrV0jouZ9P-RVn9kIdqWZ57K1xoLa7e9IEQmXimBeAL-NzHayZDpwSUUOTfr3INDRF53N6uGuFZErFUQMBmCeNwxMkb7M5-fXm8NpB5Vk_lArQqOGJMDXsJzcN5wLVNb3oHZkQTWMUvcnZb1wkoFvQaIv3ObKKV-3fuWofikWXFKqR6fHPnLwU-lFwb7aEh-BSntKqaPRgSRK53jqSXqUjTTU2Qp2%26flowName%3DGeneralOAuthFlow%26as%3DS638329923%253A1795459351522991%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-preprod.forms.merit.micro1.ai&rart=ANgoxceoZnS_PMk_-J1qcGU8YHvuyoiWP91fUhnRnYorDSt-EkTkfxNLYT6qCpD-V9PaO7tVDo51dbRAscJ6wNygLW0eTrBcpps_A5CKQGDLGvk_pZ7Yl14",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1157564071%3A1796067686706799&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-preprod.forms.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=S88BpADV-4_XxIdnJk55jGvFF7CxUupdByBXl2XqE8s%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPdDxw5zPlcQYfi6y3lYkvOgpuU0aFjeQ9JaK9JQ6-MtyYNuj2c5PDuXqEvoar3-runAhIbLGPvkX888I5KOI3dncelIEg0GIn62e6cXGdw1kgrpyS4zV2_hLU_OuiCkCacIJpVemigaNCsROq9U792gkbHLPX8H3qfFLX2yc2WzRRfyCR2tniG1gAyUzD2QH1xSdoRCh1o8unCxemwEImYWUJSlhM2SBOGsdwXGh1KbRsPr0UbumtWgORETXyEWWsYNHC17fDsrs9PzFjA2yw-E2-sOGBeOXD9jRK4tUe5bg6cuHSqrRpx3TK5lr0R9nH0L3BR_idRLq1iPEkxikZRJAoetD1uHU7do96swSEf3AXEZaom4XJIH_FTlWRy0CS-6otKPd5Y3OJRefPRIjFXxPsncHnRPse00ba9vJQ9HF6VcpXlaZn7PiKBv2m2YMrrCoJIGoUHmCpCL-ynfm7cp8st8lCjOY6cQ8orCP4Dkc6l5363TYs0UMhDYJT1HwkTf7gs%26flowName%3DGeneralOAuthFlow%26as%3DS-1157564071%253A1796067686706799%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-preprod.forms.merit.micro1.ai&rart=ANgoxccLMtuJZHRbMJCLcTmboWNl28bCT-XnPxhQMBb9p-EUOCZaauGhwSHgid0SLO4BDsO85OPJs7WzseYZOdXIKzsJhrn-NznFN12tD-DxJdGzttKUvHw",
    "title": "Sign in - Google Accounts",
    "links": []
   },
   {
    "host": "dagster-prod.forms.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S2046916944%3A1795459351864794&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=i0fqyZ6wqcSGS4gTQKMcfiNekodS4nzdbdPvn5mQWhY%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANXtIVQyrI0PkOtNWVEiQY5SlgLLcpUOw7hZHJQp6VGZL6wTBtauv4rLWmHRKWkps6g0elHjdWgbJ_8YAQF8x5WSbfybdcmMySppIh8K7BnCgY9WKn--LX-tmr3CO6A3msVp3wywgfw8bUWLVXuXAb2Y3j7NkGac3XAeU_uYOodzMgMNov-82zymNxY9DwTEfYIYpDNT0WE-TV81z58sOygcEa-ArBrUAqw_-F1yvot-ysWBaigVgq_D6fPMb8n2nPOmdZxmYU6xkP5qk0rSafdTl048xkejAGqXaoRExWSWxyzsvXdiUvcpmvuchQbqUskvT4weWThDEMgt5kZp5d5-E2NAIQxWn1ccqVokLN7BqhsfR1oLYmfafYXuAZ186Vmmdw_bf3_Mg41Sa8isBgWUyw99_L8kEoRkB4VlDwvqakBg5kTpGoA9MIAHZSBw38Vphh-Hvcj7_WhzdZlNu2gPW_xC5efa2wrOw02Ox8kgYfvxds%26flowName%3DGeneralOAuthFlow%26as%3DS2046916944%253A1795459351864794%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai&rart=ANgoxccTaASwaqLLX8csWv9YhuO1hSPTVCSpPiCK9CwDi9_OxLzdMSpZdR5UDsHW94qDr1m2Oo9j5WJN-tpuUAF7ucfvTR3yPJaDZjIt0mfy44ydktJYTtM",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S808112987%3A1796067686516667&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=u1nIOzd7llhsm36oOGn9eNl48kbI67NcqkZOFOTPF6A%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOyc29yo5z6C3Dpcfbm_X-ypo5hCovs1SppJe2VQlqIf--mvhP3cqtaSZom25ooABqOvvwoh-6zXlBo73WHb35hlc79Zu1H3Tv4OClgO0DYOVET_g9SEJ8MTpDgIAj244AhnLRJfL97mU8YYHFht3eLYwH2IiRmrt9FEkAA2ZSLlJW8kEzYwgOfRdkI4cWAlMhZLFXGu3w17aaXFf03tmjAw1H-OOV9MkKalQIjBokGcSUznW6brlF4sNUiFtdZhvaElhD5oBEkAXcFYIL2soeuvOWekhTOaxnIk08WPuXca7xMuLVOyuiz1TjOidUc_OxlR4RN2WpVaVBtfwp1cmehUrj_oTJBgUWmtXGZ8zTMx72b5EnG89NfLdyJA0LRRLublPj5krO6jsjf4125z7n0E2ycuEEnh2hCnnTixjk1G_guoogVfnXPvmJrsRdl_5O0IJhfb2TCz6u5PxVF-HYbC3O_ENRxCLXS7JvOBhSxx8FmT1o%26flowName%3DGeneralOAuthFlow%26as%3DS808112987%253A1796067686516667%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai&rart=ANgoxccMPjmuGl5nUWnvsKO4Wiq3NBJOLZR4fVpUOTf_ht3GI5m_yz6dcF76XzDEsjLo7vH35OmQ-2chf8LrTBdnjMds4nP96FrsiEUkEHGmXaGs-k9LtSk",
    "title": "Sign in - Google Accounts",
    "links": []
   },
   {
    "host": "dagster-staging.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1372896311%3A1795459352654754&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-staging.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=MXCycLlCDE6phqSlckYz69_BQYi5II3O_w-vbNMtFkg%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAP4RGVqEQGHsr6NeXZ095RoyWXxvFvOq8wyKyuC0wRY07j__6Q6A_ClXrUwh8nLdntDj-lQpneEPfRNaNmYjQLUd5rCb0kBfNEQhlD5WQBcTx7iXLxi6Vkb37GtZZBIaF7aEuz8-4NTkO3e03-qKRfBHZTOoFNNVBesFmlhlH3YxxIQ5OrSL96qjDGKBSdwfkz-zl1r9bE0vQWmHTLYaG4uJweoQSTeX0Le4fy2xypcO-IaeJiZydALYrwcKZjwhbMCuVVm-pmvjuaQnB7uNRQ-9vG17_YokxqsMfpFcM6Zfyiup_F8V8p7RiAJfmtWSPj7qD2qXFxBgahuF5pL24K5bQB4YL7Wx_AbLeQQTLxcG2eU1ifRm3wH0qluhhHVbc6wnqX3sIzVfswrUSZ63hDXcPFusifw1gOB3cZq_a3AQM-Hry6Bvm8G7DThvc1S3FhBVFa44NFur5psxkP592DcOduyLCP8z-l3ArWnnIhwRnPt2IQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1372896311%253A1795459352654754%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-staging.merit.micro1.ai&rart=ANgoxcfGpxZMAWlm0ZZYGjWvf0_FeTL6wtK6G01d5ARL3phlF43ZiEyC0etF87RnGEsC71jVhdWVWdVD9KaZClzq0qsnuKPD-M0o6YQkWmftptWnYf9jof8",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1845172871%3A1796067688188471&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-staging.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=_H_kQwoMR9pn1JKxJE6EOcIt4qAmQBWHFkhN_Tb2Cq4%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOlCHY6ayzEtFtclrz7TdjJcDsaic7z3TYqQNeKKhBgsao4xdOf5JSArj-EPY8IArVMR6chAY8fgTwiNt109_VHwc76z5NUQpPIwObjGAPWerZN-tirJgQ0jU3q8aXLzFxhSlaEEIigWdKtpnP-SPVIPyjhAI-jjS1OVyjBdyMCHPY5jRARiO1KvtMCn2V_SZ438Y2bBjc1ay40lwAgfSet0ZlkQ3TeoWCr6oeq2lkgan3_nuUmA2_fIFeVrVSxKledMmTVE1JrJfyi9XpK4y1xZmSipYsSu_GEio_Cq5n6EIwpslVnZOAx8_5Jl6DO0aJBQ3A1RCrbZwHqaamGRaDdFvq3CCZjd_bjySUyklL3m5FXxkiau2SbJ_gS34vneb-mdx3bxaFRVhtswGOrBXfu5j_geetWug0vVZijVJ-KgF6puPm_CQrZMkm3YFm1jwavDZXQIojG5BqLJ6lvhsD6wHy228m5l1cwRqE1ZQdTmfFYIOg%26flowName%3DGeneralOAuthFlow%26as%3DS-1845172871%253A1796067688188471%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-staging.merit.micro1.ai&rart=ANgoxceyJK8fKj0SKkNmCVrclcROsCWrEYvweyUKI8eB7PpSRY8z4OmAKBEJOHdoFQ3mZhQk-4Oyicn54AF9axLeIsyABkcSiNDY67hs23Pjjk69zXUKd3E",
    "title": "Sign in - Google Accounts",
    "links": []
   },
   {
    "host": "dagster.merit.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1378046866%3A1795459352890374&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=N5nbSWp5Bu1qmEOc3iq_6IU0snZZW1mhgiPMXNaqWqc%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANAhOP8wVIDzaMGUShiDo2OENMgQJmhHBU8aINpiUWDs710FBT0Ht54IkFrr6E3tjIbPZpt3fA9ZCNdA0ya30WPKLXzF3ZCa1KCin-r-I5l6B--pIAmCe_DxvrkmdvvjnuJExAMH8Jbv9ir0beFt-Ohdb6AcDUjMEND534vouuNamwfTPB30SKjcIz5qQepyZPpMM6id4uWWdKNAzblPARMK80a5S5Nj-fPx8udq_xGI2mURrBq-mG1w9kg3G6HjjYd1ZIGyloM5RoCX79EhApQknxc9ci2LOgo9JRp0nc5NcTDz8eSfNj0XZeiorKU54fg7e3J67u9KOOwH13aV0BBfKZsS6jgTuWhCKay-wbc7rYOevdiqCkditvChATuwK-8xZUYAp9_dEt4YWYsox45J-ORuZwjTEriPo7BvwTqAtdY4Dj5GsAdvQVqwM-txLu_ETUlRf1rgWA1rKq3mLR4yX-M_ogEccCMjQceBg_-ROG_dI0%26flowName%3DGeneralOAuthFlow%26as%3DS1378046866%253A1795459352890374%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster.merit.micro1.ai&rart=ANgoxcdf8ljAJKzSPKXEoePVyRkhe1G4LEeuAm6qon-pLjWxruZFH6eWFG-N1jF9UCM7npXNet3aPFxSNGk2Ve4IxcQ3sl1P4h8SzsX2cJZEFdQAk1TLgwo",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-600654753%3A1796067687768943&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=NH8u3djSulVitKGPOAhAx4arpgY7WarXL_U0n973D7k%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPf2Jkr4gLMlhwpudcbz6Kgxq6p1aqkh2l3_RwiJiYb-LhO45hoHvpzX-iK4wuDxsFhIDYnWnJqoZTsLWIaEFqWDFdTmnccMzJtgWXPy54U8dRXEJXwuO2KqRc_SYrPgj0dGU0UKpc02Y7CidY9ndt6nU8tCdN22BBVoUEVKXpofkANOENu0IxI7mhk1AX2x86LMYvWmcanveaBBkhHjXpy2L100cU3i94BAYD-LE5tnd0c6jncdsW4dtWM1jE0PB6SyzahVGlN-TdJfQO6hsKsI8gMPgn2hDgLOoliuXR-RbgJwZYwbtQHpgp_npWSm6w28x9ygW3zRRvLSaEqDbvhNdYs1F5orwBQpJ1TETjJhsPl-5mR6eqGKO5IGd9MOZQLhH0Y22Ou_40OGcgROxR8RHlZ6OluIC7qnU1XVX-IcIB2arD9KxBe06caQrPB2flJTvZg-57e9BrwOCc0CjVH1aOtMq9y5fQYSwCcU6Awng4pQ6M%26flowName%3DGeneralOAuthFlow%26as%3DS-600654753%253A1796067687768943%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster.merit.micro1.ai&rart=ANgoxcflfYqPxmewcLdBrqJATM0HmfBicHJlq6xVkIQw0Kr1TWDfJ9X3gEhUPxyw3aXtEDnMdmdLQgPOFxreVRFQKpIwLKXAbCgH-3lnDA6WDyjI7NMEwO0",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -426,10 +434,7 @@
   },
   {
    "host": "dev-api.fly-agent.micro1.ai",
-   "status": "ok",
-   "url": "https://dev-api.fly-agent.micro1.ai/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "dev-api.micro1.ai",
@@ -536,7 +541,7 @@
   {
    "host": "health-experts.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/micro1.ai/health-campaign&followup=https://sites.google.com/micro1.ai/health-campaign&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S118289191:1795459356945383",
+   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/micro1.ai/health-campaign&followup=https://sites.google.com/micro1.ai/health-campaign&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2128444981:1796067692771725",
    "title": "Google Drive: Sign-in",
    "links": []
   },
@@ -664,14 +669,14 @@
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
     },
     {
-     "url": "https://www.micro1.ai/benchmark/medical-index",
-     "kind": "page",
-     "text": "Medical IndexThe micro1 Medical Index brings our medical benchmarks together in one place.Index"
-    },
-    {
      "url": "https://www.micro1.ai/benchmark/mission-report",
      "kind": "page",
      "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
+    },
+    {
+     "url": "https://www.micro1.ai/benchmark/realm-pathology",
+     "kind": "page",
+     "text": "RealmPathology BenchmarkA pathology report is a diagnosis written in a language most people can\u2019t read. RealmPathology t"
     },
     {
      "url": "https://www.micro1.ai/cortex",
@@ -878,6 +883,13 @@
    "links": []
   },
   {
+   "host": "roots.micro1.ai",
+   "status": "ok",
+   "url": "https://roots.micro1.ai/",
+   "title": "Roots",
+   "links": []
+  },
+  {
    "host": "seeding.legal.micro1.ai",
    "status": "no response"
   },
@@ -895,8 +907,15 @@
   {
    "host": "specula.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fcred_ref%253Dtrue&dsh=S1664242256%3A1795459367417350&client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&code_challenge=_B20DAnSkpXdEqQ_y9YpiNjc9I6N9RgCX3kU8Pouorw&code_challenge_method=S256&o2v=2&redirect_uri=https%3A%2F%2Fiap.googleapis.com%2Fv1%2Foauth%2FclientIds%2F369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%3AhandleRedirect&response_type=code&scope=openid+email&service=lso&state=AaMXCssEXub8NTDXqNeIDTQoVV7PfefZ3jNTc_2bNACmzPU2KJKhRE-j98zwpPgTq8NAWeONRaQyItpGI6iedVDFeWXjHBdaitxS433T3pFIzBELp4hXRPuOSfZyO9LXmErC4g7afTRmX5G6dooIS267P-KKXZ4Sn4I5bCRw2QBZo86IV7nDr6V4uQoyP-xhRmIp-aqfX0lo_g25RniccNCmJUfN5NnzgyHzeWaA-TzawkzyBFLLJ5KQaBqFPRDrlv0RaDGyJR-sfMXGnJRwG_aiYA79MF5RzLAdud_YHL0qY5fIIcXOKmeJ8kXXqnXdXM6uiH4NTAUDnY07LkjV5JrBsNJj72f3__fMotqBzVX7NPWtSvJoWhcGTo_5IWGOTsumndVYS6m-67EO58v5QywLWhwk_V6cTU-B6KO3u8xRFPbZFE3JNTkKHyNcUy-wPWUP2Uy8auqr1tHpuTwAKPOmZXgz5Q-T4kQf6lSQACk_X3lSIeJZbieYxGotkO1EU39iT1CqHmaJVjWQcHIScfcUCT-1DEwHm-3fsPsus2GqNP4a5dakZglYQlKQxISDFByIhiExcz9a6Bc4_nPq6iLgjU7JhhRooHH6s-0ads8uYtaSLMCLhhqFYsXcqn1KMLgEOut6gM6SrdAowmKfSWUUKAKVq1hysnXWVnmWqRRM3PIDtmPcHUva7zhbMb605L2U4ibXe9TxdHd0gS7QF1YGY-8EHpgXl4DnneHaYgtg_rYvDEuRzTP8aO4sUWaPjMFEAgRJ1PbTdUDA1Zhrz-Xe_w5yWaoiSLjm9HyqJxfktiU8t9my3zNz2FbySJNGXcAodWD42ZJ6-XC-Mdoj7-y8cyEwjkGwZ4C7cWt9aCb9j2CXMovFFqj_FcGomJC9LXTQD3uEywEqFkmaDYK4kGV3CWTTqysHFmXHvZDpGzqxD65H28B2to-EROijSEWmf1c1gIIDXzbq2wti8aFZF_jD7sRjaChjPHnAzm_6T85ops3zIzyVT_mk-N3e0qh-ThMqkpdJmD9foyH3M0jAsCm31OAhQYGRNb4e3udhALOIln9O0vEBSoFVWuv9M7CfD7RE9QlXoHOC9qz8SueoVtW7BGtSg5JAuEFC7EMwUnnaFhYnpLOJ7TSYmsih&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMFwvD8lojJLjra1CxJ37U0a9lOuZv6NnHEB4tZfSaGNPjJh1b3EhaEvVxFJslEVkvxW_T5BRt9ZvkyKvbY43Hx4xkty8UxDZSWAlApVsROT8Mv0zuVPiiowVzbBplKyCneWmt-yIg6CPk1AsXGnFvSD7HS7UBQ4_emEDYlkzLXwvRRVV7sDcZtWTiHd7Qem0TZyke_xxZJDOoxWSw9ZXNcg6BEguJvmNMRUl_9HI2qiNTdGMKCeiG_EJA4l3XOP2Ew8CGRXAI8mPEodlhp19ADvmWdkxfkuBrUHDM20DsC2VBN5AkKbmWVBa3dsfgIVGhk2djy9NpLjG8VrtWHsUxrnaXeXTl8v8l_0EDwcGTxW14zrkGaZVthjs08m0x_j5xU-ldbD21xcmGVeGFPiMVWuABeivz8ZTfPZqFnf7Ef64kwqIWt4aLmTeYLoskvcWFK0t6d3CxlpH5-wbrCOx7Yfrwdqw%26flowName%3DGeneralOAuthFlow%26as%3DS1664242256%253A1795459367417350%26client_id%3D369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fiap.googleapis.com&rart=ANgoxceQ87vul0Ag--gilt4CUkHE8EygVebLsFUoZHjw_Tk84_I3nGKVHWZ2_9yTsTCO2ZtFVg1EyRmlyKSa2C2j35qCDeD9AaCcYo2c5-iE80Aox9eYrXQ",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fcred_ref%253Dtrue&dsh=S-499585288%3A1796067700601021&client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&code_challenge=Hg3MrbFIroG-cDLlRDwE5J_mz7_Phzpbjemt4k44OZk&code_challenge_method=S256&o2v=2&redirect_uri=https%3A%2F%2Fiap.googleapis.com%2Fv1%2Foauth%2FclientIds%2F369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%3AhandleRedirect&response_type=code&scope=openid+email&service=lso&state=AaMXCssEFyrw-BJt2YiAqD57gfFRJ3XEAB2khRH785ii0_EYK_gcEGaUl7XMwgj9KaxpjLKHukrU9rayn5IQWBvm938Vfa9GHnLIuuQtbwnSbHdJ_Rd1B6mdWHp_QzosyOPcd4lkKAtnoTdx-rFGwojEYWKy8isPLgClxTHy40cZIkbnGLAm6i0S9vQuGrNmv0dspdZ78Boz-WxXv6RrmnGfGu0KAvqt65DIJ2DB5FnBcS7l6gHtknGmI2PhN5YPfgznvnB9fVX4EpERDNsA0xDfMSUuncLQmg0q3BMnnat6im4FLLuWLbbVq_-VcISfUlEB6UNJusHvBuCTVk9KXSZiCekb4zNzJRiG81ILB2Tv_Q97JnIr5j787ybeMxboukkvbbLZp4o9MkddzUk7oqekLhrwIqbSDFXEDlKFrfY7hRazxu_mVpUo0ggkUQ-3WO30RBwYHRU03-9BDl3cms5XYyLNiq01o5vFojZYVTA5Hkdcpqa67lgtBjHbah2K-DBFO-2S-D1GBBY5SbGBi8IWh4VmXR-8wV8SmKW2pU5lpHn5Is4G7H7z9twbwbfY1RaXrHLUNFNnazKSN0uQhVuKGgYr1XM3J3BFvuREYSF3bBJJr7V1R6wkbCX0h6Cm4p2dGNEgMfhz0nnR9972FMOCmYuDNHUXpouTb-1cCkVeNiGZVHXkTbpu0HM7tY2OHgjsryWEhAyE8_RAzcfXmlXiOn7BWYYjSaHrjgYDkXvxvgFP7Tg9FPGEQLI8lWH6QSwXAieHfVErWvbSz9-60gakeCogY04vPVg4jHWRXThmIJPS9trlm-wPwE0ErS6TZb7RcssBrBn-K_AMu2-s4of_QqHLs0av7hc_pXTvuqtPsACH8xIBfmbxuqxKHoHe0omqnGPh-ru2ZXdCrkgRLrpY5jQGix6XEWZu1NInGOwfciavCCmCeR2YIyuPJkTV4b8Cxo7dVptN2nkDmC-WEhb78BQQgwe-AamlP-AwFAI-bY91Lgj0W7EMgsK6P8mR1TiiNx4TcyamB3e99yFrHDnvCPQflFKD0OzEoKp3_GW00eOVJBJ3p9ZppQlU5lXudFwbUhTvyKWN6e1F_IBsGlrgOH_knxQSW7NFYVCUGtOy60glaa6RUvkJ3Cmd&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMq3yIr74F7yVHTZ8t77evPbd7eVxXGBDyiflenz64q3l57xk1KxcobdCGWlbpT9sDGkzId0rsErDiz5rjYA53lNl7OidEubSYVZ41Lb3Ke5W-TB3sAaul_oZZjhOKOpqlWfOIt4TPYbizmEuW015OKBVfVFkWHyrx6zp8ARM_hTONeQ8TvhNjsDndTeraaratP68XoCjBycF46vksoXaDwTlGersmrPWN6_bnfuvQg4jMXY2keJv8hFJWZuJAKTaLIAlS4h1iuLniEejItkXJOu28r-tu10joLa3TROFChEWj-GAGmybEs9yeFJXbBikYzinWfKMSOJGbhQyMOIa-vJMC6on2pgK1L8WMu8lG8w0NGWDFDMDTAKABcMAElYRA2nvyrLuo5QN1EgsYxz9qRRSlSvwAGlR6a3a1xmwHTcu9oXrTisea05SURQ4wngA9yWnqn7raQCS-SBat2LOJEnrWNgQ%26flowName%3DGeneralOAuthFlow%26as%3DS-499585288%253A1796067700601021%26client_id%3D369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fiap.googleapis.com&rart=ANgoxccLa2EJ8B8bOj9LJNrdJmMmpzFC34CwMeFEhzuusTgw6RGqIplkIi5Y-e8LI6efcFHGV0kXKdnYWmAY10ZP0RUXZeTY66PXKlhmKxJj2fbaVi_bYM8",
    "title": "Sign in - Google Accounts",
+   "links": []
+  },
+  {
+   "host": "stage.academy.micro1.ai",
+   "status": "ok",
+   "url": "https://stage.academy.micro1.ai/",
+   "title": "micro1 academy",
    "links": []
   },
   {
@@ -1003,7 +1022,7 @@
   {
    "host": "studio.flow.gov.micro1.ai",
    "status": "ok",
-   "url": "https://login.flow.gov.micro1.ai/realms/nebari/protocol/openid-connect/auth?client_id=flow-studio-flow-studio&code_challenge=GwcmmnOaj96cTVIs-F_bxviQVRTZKE54I0UCRQIkpA0&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fstudio.flow.gov.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=openid%20profile%20email%20groups&state=eyJ1cmwiOiJodHRwczovL3N0dWRpby5mbG93Lmdvdi5taWNybzEuYWkvIiwiY3NyZl90b2tlbiI6ImNkZmJmYmE4NjhjZjRhMDYubXFSRDE5alp0d0FvUVlZd0hIQm5wWHBqWkV1NUpQdXY5SDBrUjljQUJMND0ifQ",
+   "url": "https://login.flow.gov.micro1.ai/realms/nebari/protocol/openid-connect/auth?client_id=flow-studio-flow-studio&code_challenge=Y_yYIcxjTELmdSdBpgVC9OF4GqvPK0j7iF8IVF-PunQ&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fstudio.flow.gov.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=openid%20profile%20email%20groups&state=eyJ1cmwiOiJodHRwczovL3N0dWRpby5mbG93Lmdvdi5taWNybzEuYWkvIiwiY3NyZl90b2tlbiI6IjE0MzMyZmNlNGViNDcxN2MuV2E1SHpNclJGZ2JjV0FpLzVBZkE1YmpDa2toTkZHZ3NIa0ViMXVZZVpDRT0ifQ",
    "title": "Sign in to nebari",
    "links": []
   },
@@ -1125,14 +1144,14 @@
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
     },
     {
-     "url": "https://www.micro1.ai/benchmark/medical-index",
-     "kind": "page",
-     "text": "Medical IndexThe micro1 Medical Index brings our medical benchmarks together in one place.Index"
-    },
-    {
      "url": "https://www.micro1.ai/benchmark/mission-report",
      "kind": "page",
      "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
+    },
+    {
+     "url": "https://www.micro1.ai/benchmark/realm-pathology",
+     "kind": "page",
+     "text": "RealmPathology BenchmarkA pathology report is a diagnosis written in a language most people can\u2019t read. RealmPathology t"
     },
     {
      "url": "https://www.micro1.ai/cortex",
@@ -1169,13 +1188,6 @@
    "status": "ok",
    "url": "https://www.zara.micro1.ai/",
    "title": "Create an account | micro1",
-   "links": []
-  },
-  {
-   "host": "zion.micro1.ai",
-   "status": "ok",
-   "url": "https://zion.micro1.ai/",
-   "title": "Zion VLA - micro1",
    "links": []
   }
  ],
@@ -1246,10 +1258,6 @@
   },
   {
    "url": "https://www.micro1.ai/benchmark/ivo-micro1-contract-bench",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.micro1.ai/benchmark/medical-index",
    "kind": "page"
   },
   {

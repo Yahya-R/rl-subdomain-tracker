@@ -1,6 +1,6 @@
 {
  "domain": "latch.bio",
- "live_hosts": 55,
+ "live_hosts": 54,
  "pages": [
   {
    "host": "aboro.latch.bio",
@@ -22,17 +22,11 @@
   },
   {
    "host": "argocd.dev.latch.bio",
-   "status": "ok",
-   "url": "https://argocd.dev.latch.bio/",
-   "title": "Argo CD",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "argocd.latch.bio",
-   "status": "ok",
-   "url": "https://argocd.latch.bio/",
-   "title": "Argo CD",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "atlasxomics.latch.bio",
@@ -107,10 +101,7 @@
   },
   {
    "host": "docs.latch.bio",
-   "status": "ok",
-   "url": "https://docs.latch.bio/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "factorial.latch.bio",
@@ -125,21 +116,7 @@
   },
   {
    "host": "git.latch.bio",
-   "status": "ok",
-   "url": "https://git.latch.bio/",
-   "title": "Forgejo: Beyond coding. We Forge.",
-   "links": [
-    {
-     "url": "https://forgejo.org/download",
-     "kind": "page",
-     "text": "packaged"
-    },
-    {
-     "url": "https://forgejo.org/download/",
-     "kind": "page",
-     "text": "run the binary"
-    }
-   ]
+   "status": "no response"
   },
   {
    "host": "jlab.pods.eu-central.latch.bio",
@@ -217,13 +194,6 @@
   {
    "host": "sandbox-router.us-west-2.latch.bio",
    "status": "no response"
-  },
-  {
-   "host": "status.latch.bio",
-   "status": "ok",
-   "url": "https://status.latch.bio/",
-   "title": "LatchBio - Status",
-   "links": []
   },
   {
    "host": "takarabio.latch.bio",

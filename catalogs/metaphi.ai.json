@@ -25,7 +25,7 @@
    "host": "docs.metaphi.ai",
    "status": "ok",
    "url": "https://docs.metaphi.ai/kennet/overview",
-   "title": "Overview - Metaphi AI",
+   "title": "Introducing Kennet - Metaphi AI",
    "links": [
     {
      "url": "https://docs.metaphi.ai/kennet/data-licensing/codeval",
@@ -100,7 +100,10 @@
   },
   {
    "host": "hum.metaphi.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://app.metaphi.ai/sign-in",
+   "title": "Sign in | Metaphi AI",
+   "links": []
   },
   {
    "host": "kennet.metaphi.ai",
@@ -137,42 +140,5 @@
    "status": "no response"
   }
  ],
- "sitemap_hits": [
-  {
-   "url": "https://metaphi.ai/benchmarks",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/enterpriseswe",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/companygym",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/mainframegym",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/lh-bench",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/enterpriseswe/backend",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/companygym/memo",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/benchmarks/mainframegym/batch",
-   "kind": "page"
-  },
-  {
-   "url": "https://metaphi.ai/essays/static-benchmarks",
-   "kind": "page"
-  }
- ]
+ "sitemap_hits": []
 }

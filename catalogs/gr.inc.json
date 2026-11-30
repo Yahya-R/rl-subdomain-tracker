@@ -1,9 +1,13 @@
 {
  "domain": "gr.inc",
- "live_hosts": 17,
+ "live_hosts": 19,
  "pages": [
   {
    "host": "cdn-media.gr.inc",
+   "status": "no response"
+  },
+  {
+   "host": "chaty2k.gr.inc",
    "status": "no response"
   },
   {
@@ -45,6 +49,10 @@
   {
    "host": "grafana.nebius.gr.inc",
    "status": "robots.txt disallows"
+  },
+  {
+   "host": "infer.chaty2k.gr.inc",
+   "status": "no response"
   },
   {
    "host": "infer.gr.inc",

@@ -28,7 +28,7 @@
   {
    "host": "app.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3Dae56685fa801c8ce31b7159bf3f8fa5485a0dbb17a1cbdbd55b2ac0e9499c17d",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3D6878e2ed46450cf4aa2c82a9f3aba1050abeef7075e8693e4e66b07c0704be5f",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -197,7 +197,7 @@
   {
    "host": "home.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3D91322975d54e6e0c589a212e37dd38c7ab9ae23c67ae46f7b0123678b209f447",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3Dde6ebbb641741109d6721b9bc58e994a2f02f86db849dc52608d3babdc964663",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -207,7 +207,10 @@
   },
   {
    "host": "hoy.cua.ai",
-   "status": "robots.txt disallows"
+   "status": "ok",
+   "url": "https://hoy.cua.ai/",
+   "title": "Hoy by Cua: request access",
+   "links": []
   },
   {
    "host": "incus.cua.ai",
@@ -454,7 +457,7 @@
   {
    "host": "spaces.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D3278e9eec2edbdf5862f5d62942874a1135ba1ff9cd9f7c57bd8e6baba40d130",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D637b523e81980851f1fbdc0dfe9d49b04c4f8f24bd6290c28575f4780cfec99f",
    "title": "Login \u2013 Vercel",
    "links": []
   },

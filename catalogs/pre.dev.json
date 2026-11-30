@@ -1,6 +1,6 @@
 {
  "domain": "pre.dev",
- "live_hosts": 138,
+ "live_hosts": 139,
  "pages": [
   {
    "host": "2.7.pre.dev",
@@ -120,6 +120,13 @@
   {
    "host": "barcelonaculinaryhub.pre.dev",
    "status": "no response"
+  },
+  {
+   "host": "bellavino-e25c.pre.dev",
+   "status": "ok",
+   "url": "https://bellavino-e25c.pre.dev/",
+   "title": "BellaVino \u00b7 Ristorante",
+   "links": []
   },
   {
    "host": "bg.pre.dev",
@@ -586,7 +593,10 @@
   },
   {
    "host": "speedread.pre.dev",
-   "status": "no response"
+   "status": "ok",
+   "url": "http://speedread.pre.dev/",
+   "title": "SpeedRead \u2014 Read Faster",
+   "links": []
   },
   {
    "host": "sportsmanagementschool.pre.dev",

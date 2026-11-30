@@ -1,12 +1,33 @@
 {
  "domain": "idler.ai",
- "live_hosts": 10,
+ "live_hosts": 13,
  "pages": [
   {
    "host": "api.idler.ai",
    "status": "ok",
    "url": "https://api.idler.ai/",
    "title": "",
+   "links": []
+  },
+  {
+   "host": "conductor.idler.ai",
+   "status": "ok",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fhd%253Didler.ai&dsh=S840408655%3A1796068378668557&access_type=online&client_id=716963782354-4p14bhq3959di4eqp4h8st7j59e5f56k.apps.googleusercontent.com&hd=idler.ai&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fconductor.idler.ai%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=4ad1c322b31e8fa953978e791f6e00fd3757ed29db543e2482a3ef5e412b6ce6&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOU8F7QvSbNChlN31D7kvWjWvMeOo3pP0exuDenEbHmtX1jKAXCxAqg-t4tHLN4_wATF-XoEhxO6LvFKjq_pfFi3K6G0gvvsTB8Mbmx2QkfbKUuQZw-k9j-4Zj7eMCY3tJBuXYJNrvSk39_tA9C1xqrVZYm5-d_wTdky7ExPKTb9ZqZrtUUrmX65SF0LGohBXeSwOOs1xagY3I0JYp2aCErhqYBlHOUHvpEtBrjluFAA0PWOHliyxI3LcI5rZmdLfYHAtrBZIM1Jg-UyB9ZM4T__vkLrG74SO046Fzwv3Zw02REZBBWtHmMz501JqjMryVqxlIti8fk6XJnHYOVeBT91q5nRjtt1Aj9RTmZ7XYi5vrOVh5EQs-CORj2iBCyEVL_ngKPFsnz46eSqb11fCUkLdPPUsFAd-i8kiwjoO61_sdmsHC-DfwBwu8C1HYXS_WDzJI5ivNH_KpDJoj9-zsEGw0pmg%26flowName%3DGeneralOAuthFlow%26as%3DS840408655%253A1796068378668557%26client_id%3D716963782354-4p14bhq3959di4eqp4h8st7j59e5f56k.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fconductor.idler.ai&rart=ANgoxcdKCNmCXyvpiYCIrLS8Sm_UERPwfxA0yeB5rx4CHFloi3hZU2ayEVBidjtzzKkU3AHxJ9zXXMrcfvNxlkh6WsewWni_kA84YN5rV52qEnoFWXxLaq0",
+   "title": "Sign in - Google Accounts",
+   "links": []
+  },
+  {
+   "host": "conductor.staging.idler.ai",
+   "status": "ok",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fhd%253Didler.ai&dsh=S-804421297%3A1796068378569316&access_type=online&client_id=716963782354-4p14bhq3959di4eqp4h8st7j59e5f56k.apps.googleusercontent.com&hd=idler.ai&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fconductor.staging.idler.ai%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=8a8b6f27725672e6ed6a7c3d9b9757c663623247723f35f181920400a1d29dd6&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAN3YblDus_2IPLY6OoNB3-SHySkNZ9AGAcrkhJYn7kWzUu4KsViiXx_61JEkNScOik2oWCHHERz-iIwrOLjScxbm71nXehjfHaaHUe1kKMEjhf66f4U5f4vvbvDyEBQAFofgoupuxx00YUPnZrv8GvwTOjmtg3oMegQjTAU6kXm2GtToessze0NSR53eEfgfhu6SuAZ_mDdEPA5EEPcU0cNyooXnL-Cs_zRjhfPR6WPv56s3mVdN1u-_vZp1tVyR4UFUcti_mqP1TqPrvALVIEiEBt1K1Cc-4BibsF0yP6SQ_nwRddvDYNjnFlmSfhT6ZXKLXfDEaDnMq7NmSnrzkkI6gLFGdQSnqBLQRqyGT26vVRlNqMlBit2NejLPufODaLMf8lmohVHXk6Iw8eTtCyKOBrN-_DwWVbJBYIDCYJFZKQeF-i-hcg8LFehRpmH4yzdVmeDI5gBqIUuoKhbQBhi7BEedWcBY0SWs68GGJy82PyhoXY%26flowName%3DGeneralOAuthFlow%26as%3DS-804421297%253A1796068378569316%26client_id%3D716963782354-4p14bhq3959di4eqp4h8st7j59e5f56k.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fconductor.staging.idler.ai&rart=ANgoxceqOeQoxRbd_9QZYNyAy_D1bJY-NltjATXaGTE6V7PE3HwO62IR8gqGiOimSefprDNEJevYnzbZ8maikW2pNucpNqscpWQKnfXT1Qtvp7EtXSwPxJk",
+   "title": "Sign in - Google Accounts",
+   "links": []
+  },
+  {
+   "host": "fellowship.idler.ai",
+   "status": "ok",
+   "url": "https://fellowship.idler.ai/",
+   "title": "idler fellowship",
    "links": []
   },
   {
@@ -39,7 +60,7 @@
   {
    "host": "looky.idler.ai",
    "status": "ok",
-   "url": "https://white-cell-6563.cloudflareaccess.com/cdn-cgi/access/login/looky.idler.ai?kid=574f6a5a24e5f236c2291b522b298308b8583e3324b5f8d6b56ce4783eeb7736&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjM5ZmU1MzNlMDJmOGQ1MTY3NmYzOGYxYWIyM2U4NWZkZjcyZmNlOTYxMmZmMjk0YzMzMjE1ZDgyYmQwNTBlNmMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjU3NGY2YTVhMjRlNWYyMzZjMjI5MWI1MjJiMjk4MzA4Yjg1ODNlMzMyNGI1ZjhkNmI1NmNlNDc4M2VlYjc3MzYiLCJob3N0bmFtZSI6Imxvb2t5LmlkbGVyLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTU0NjAzMTUsIm5iZiI6MTc5NTQ2MDAxNSwiaWF0IjoxNzk1NDYwMDE1LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiN2FjYWY4YjEyNDFlYzQ1OWNiMmIwMzc1NGRkNGRjOTdkZGQ5YWZlZWZhMTk5ZWNhNzZmODY4MTNkYzY1ZDIxYiJ9.UXvXMyZvK9G0UHXXNsSnKuHgHPFnMeWo_LxkUjwKmrHbAgW_mUEMfHmncWvl_yAnOumkbX7-0meoQIBKZRO2gFWP3SK4jekAUfRWa1Xe1fVujt1ds0qbf4t8meI8bsa8BlDd1ca22N1VugFdzVmNxFzVvUMqrJJdEjRhbYRrMxMAxyBFdsmvzTKWKjFJsiIWPe0DHOmfDFbs0cHq7QtPwEcX565CL5fsgAkD5vVBR2wE-Va1aoBlSVqGmOACsIAfII4LbfjBY--jmxyQPtTWr7k3PNo6X7wU9q6zTkm8kS5__8DCuaHJ0iwZfHXzZkYkkv_yN947BGAvqg0unNSqcA&redirect_url=%2F",
+   "url": "https://white-cell-6563.cloudflareaccess.com/cdn-cgi/access/login/looky.idler.ai?kid=574f6a5a24e5f236c2291b522b298308b8583e3324b5f8d6b56ce4783eeb7736&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjM5ZmU1MzNlMDJmOGQ1MTY3NmYzOGYxYWIyM2U4NWZkZjcyZmNlOTYxMmZmMjk0YzMzMjE1ZDgyYmQwNTBlNmMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjU3NGY2YTVhMjRlNWYyMzZjMjI5MWI1MjJiMjk4MzA4Yjg1ODNlMzMyNGI1ZjhkNmI1NmNlNDc4M2VlYjc3MzYiLCJob3N0bmFtZSI6Imxvb2t5LmlkbGVyLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTYwNjg2NzgsIm5iZiI6MTc5NjA2ODM3OCwiaWF0IjoxNzk2MDY4Mzc4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiODgyZjgzMzBhMWRkMWY1Y2ZjZGUyNGU4ZGRjNzgzMTU2YzViZjJkZTdjMDdjODAxZGQxZTRmODVkYWJhMmYzMyJ9.kkIP9fRywWNj9lgM2A5y6-nmplg6NFuIYkLxwGiobfHvRfOzBLNTTeH2imm8Bv9DOTNTzqQTVmaz-s3w-Z86f-JG6HY7tSlUWQQ7OE2IXLuevIqmOMvmlz3l43roVeCa8HS0VOOTieiiiVX6oxzViWaWBKgDU-n44_F_Bp4S-hjKyUwsttydp80p7dKSZLL3VbgukyqZOcM0fyagzcU5IWakuZwMG-Q6JS-H3BhgR3rOvIS_0rScap-fbVPWDSFw30D19UU2P3MyQRAUHNjZ6TmXdML_44nJr6xYgQYPprNtGE_xDxPBP4jjjSlDnhDzgBoC3Kh7L0V9K8P8_R3REQ&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
@@ -64,7 +85,7 @@
   {
    "host": "staging.idler.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.idler.ai%252F%26nonce%3Dd0d6d8bb9843116e2287572494be0aec457a6a5828ee9ab2025cd5824c7d5b2e",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.idler.ai%252F%26nonce%3Da9fd4a9ea92e478a40b2be97f6d0850e9a53032d42597ee1869dc9c6aabcb433",
    "title": "Login \u2013 Vercel",
    "links": []
   },

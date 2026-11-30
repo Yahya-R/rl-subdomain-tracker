@@ -146,6 +146,11 @@
      "url": "https://github.com/Halluminate/halluminate/tree/main/incidents",
      "kind": "hosted",
      "text": "how this works \u2192"
+    },
+    {
+     "url": "https://ibrokeprod.halluminate.ai/i/2026-11-23-harbor-ubuntu-mirror-environment-start/",
+     "kind": "page",
+     "text": "\u201cThe Ubuntu mirrors got slow, and every Harbor run failed for 1h 44m because each run installs Ubuntu packages\u201d"
     }
    ]
   },
@@ -206,7 +211,7 @@
   {
    "host": "staging.horizon.halluminate.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.horizon.halluminate.ai%252F%26nonce%3Da68c24fd808b93c72624c8972c645ec3127ea614e9d63569d865ded1f5c6a839",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.horizon.halluminate.ai%252F%26nonce%3Dd9e5850bd032c9c90f468d67a267787eb14c018a6d5825f885df6efdf38771d5",
    "title": "Login \u2013 Vercel",
    "links": []
   },

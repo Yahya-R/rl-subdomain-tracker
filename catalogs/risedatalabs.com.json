@@ -1,6 +1,6 @@
 {
  "domain": "risedatalabs.com",
- "live_hosts": 24,
+ "live_hosts": 26,
  "pages": [
   {
    "host": "accounts.comet.risedatalabs.com",
@@ -98,7 +98,7 @@
   {
    "host": "experts.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3D717d4a2d05dff8461ce6079559a2d548079f940333be496c2ca1f63232fca14a",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3Db04512804c54d74bfc022cd5bf701d8c43e3d32edbd6c41d8a148648a4172423",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -107,6 +107,13 @@
    "status": "ok",
    "url": "https://karakoram.risedatalabs.com/auth/signin",
    "title": "",
+   "links": []
+  },
+  {
+   "host": "massine.sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://massine.sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
    "links": []
   },
   {
@@ -146,7 +153,7 @@
   {
    "host": "staging-annotations.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D7ac429a45d76ef9348b695e084aa5fce7655547efb0bd0c8a23d275dae296400",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D0b70d9c59ad56aaee1d50829da61fd58b3f617703424c8ed1d332d80bb8d0b63",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -160,8 +167,15 @@
   {
    "host": "staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3D05c2c128e0628497f8685f2da8f3034a18fe1bc697a9215d92527db9681a6b3b",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3D3c2abd840180a2a1d0f2004283d0a0c346cd9e3dfd19c572f685e68136430f6c",
    "title": "Login \u2013 Vercel",
+   "links": []
+  },
+  {
+   "host": "sylia.sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://sylia.sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
    "links": []
   },
   {
@@ -174,13 +188,16 @@
   {
    "host": "team.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3D09c33d664b9d9a3f40f22c28aa36a54a2026dca3ae792947ff662a820ed69c91",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3D2d73508a7d4f412324961dc243c229fea187aedbdb7e90294bb03b61a9eadd9d",
    "title": "Login \u2013 Vercel",
    "links": []
   },
   {
    "host": "testing.comet.risedatalabs.com",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://testing.comet.risedatalabs.com/sign-in?returnTo=%2F",
+   "title": "[Testing] - Comet",
+   "links": []
   },
   {
    "host": "training.risedatalabs.com",

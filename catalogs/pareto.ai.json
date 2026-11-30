@@ -1,6 +1,6 @@
 {
  "domain": "pareto.ai",
- "live_hosts": 44,
+ "live_hosts": 40,
  "pages": [
   {
    "host": "api-staging.pareto.ai",
@@ -12,6 +12,10 @@
   },
   {
    "host": "assets.kikuyu.preview.pareto.ai",
+   "status": "no response"
+  },
+  {
+   "host": "assets.pareto.ai",
    "status": "no response"
   },
   {
@@ -108,7 +112,7 @@
   {
    "host": "gym-factory.pareto.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Flibrary_name%253DAuth0%2526hd%253Dpareto.ai&dsh=S-384672505%3A1795459480092017&client_id=854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com&hd=pareto.ai&o2v=1&redirect_uri=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com%2Flogin%2Fcallback&response_type=code&scope=email+profile&service=lso&state=ZcD1JRQ1UhCmQZKR7t_BmV4Vj4LPejKA&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAM2EiPsFpRlzrDA_ybIVVq1pDHEoSt1rbi7Q_T1XDp9oNkHTpEIOKk7orFCHK5OKM8SwjvOb3KvUcMDo29c8w1a5omVmg7uinmHcdhh-Op5dJht8pYvD825Ny19wqN2Iap3cK8ym3zWO8-22x_uMCyoOympQVHOj4KNO0McZgGuKO2TZKG4SDcA4l0q7813mtWzVCFF98UTYH0IdUggYe8j_q1gd5EdL5wd2tL78weEqWbnmBZ9jZucNKVLbPmIFCpdv9rvSZ2sXi3nbPO04nlgIcwxSh0q3LUygfImJu9yhjGCHxqL8GPPQg3WmJn7nD4yQTpX1S04XyprhJoP_mrTgJhuYZ9RgJTIGZD1DhzJIkyT_wFoCMTODYIErjNw1OnqqJ2_PJ12LdJE0Lvu9ZWx4nuM-M7OKdEl9YSuu2aWXtfWh8erXqYvmxhVUJRtI5zklgIqZPVdbI2ekFalPA6Ui4TDujWFb3rNVSVk4W4FfSqe6B9RvTPCTNM3EwlUHOWKvk2y%26flowName%3DGeneralOAuthFlow%26as%3DS-384672505%253A1795459480092017%26client_id%3D854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com&rart=ANgoxcf6gavqSE5dmVlMa1BkKDZZjosut8viH1uLJjk_haYfLD-WrALil_5SlGldloycWetpcWcpQa5BLcMkYgfIJ8cdHMgYN8KjpMcc7pxI6KI5V_U1HnQ",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Flibrary_name%253DAuth0%2526hd%253Dpareto.ai&dsh=S-1573297494%3A1796067851369880&client_id=854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com&hd=pareto.ai&o2v=1&redirect_uri=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com%2Flogin%2Fcallback&response_type=code&scope=email+profile&service=lso&state=MDcPKxO082GPE5-xpvrlEfprl6ES_9Sv&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPKnnzVY_eKYhyxZHIPgCMrgBJwrZr7F5LMv34ZHurx2C7rpu8BUN4JBC6Z7OJ9bjJgn4deQE75Zbp2ifXZnyw3_KX1Y0F-6E7--eTYeLDw5czorH3jPp3rXr1UjbbqkSPGlkdnuaycf2bTvel7Q62eSlMGaaoo60icKnHAhxncz7Fm_aFcFv3kh7_HdyNN_VqC4itrPAnmOsMvvRs3L-chDca6ZHOqVgLt1UERYZAJHddAo6jwbD8StM9DjCkWIncWPB0u7seC81nvSHmnRscCKRqfKmJZRUosKzJDfU8IvShoVposZHnaHh6_6Q-QbX051Cy1MIrkJdH1B3djGtcXLqR3wA8EImliL5N7DUzRWaFCrlNMtcfgtZItOxqWZ4JzRHRkJeiYtMUBFN9PR5jd8D-CD2cQseze5v__OlEC0VYDpsQg4MvcCs4u8pwLYL674AM8fO5pUI-8UrATP4sF2lSvdsPcbrTVJ9sQEI3Z-70vXd5soritoqxfYcJBI76NoSFf%26flowName%3DGeneralOAuthFlow%26as%3DS-1573297494%253A1796067851369880%26client_id%3D854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com&rart=ANgoxccmj2egWEy1mofzGfqTQEAh6_L1N2If5AM21DN_o5qCzkrTTnpFZhEbiQl2CFB1_sppe0RgT7F2NRdlHMeYLaXmXs7Lgl5UvVdrgDyiHG1-SBJMZoE",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -121,22 +125,7 @@
    "status": "no response"
   },
   {
-   "host": "kikuyu.staging.pareto.ai",
-   "status": "no response"
-  },
-  {
-   "host": "llm-gateway.staging.pareto.ai",
-   "status": "ok",
-   "url": "https://llm-gateway.staging.pareto.ai/",
-   "title": "LiteLLM API - Swagger UI",
-   "links": []
-  },
-  {
    "host": "luna.pareto.ai",
-   "status": "no response"
-  },
-  {
-   "host": "luna.staging.pareto.ai",
    "status": "no response"
   },
   {
@@ -194,20 +183,6 @@
    "status": "ok",
    "url": "https://sentinel.pareto.ai/",
    "title": "Sentinel Dashboard",
-   "links": []
-  },
-  {
-   "host": "staging.discourse.pareto.ai",
-   "status": "ok",
-   "url": "https://staging.discourse.pareto.ai/",
-   "title": "Pareto",
-   "links": []
-  },
-  {
-   "host": "staging.eqbench.pareto.ai",
-   "status": "ok",
-   "url": "https://staging.eqbench.pareto.ai/",
-   "title": "Project EQB - Emotional Intelligence Benchmarking",
    "links": []
   },
   {

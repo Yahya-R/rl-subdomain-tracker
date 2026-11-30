@@ -1,7 +1,11 @@
 {
  "domain": "arimlabs.ai",
- "live_hosts": 12,
+ "live_hosts": 16,
  "pages": [
+  {
+   "host": "api.stage.vectra.arimlabs.ai",
+   "status": "no response"
+  },
   {
    "host": "arimlabs.ai",
    "status": "ok",
@@ -37,12 +41,27 @@
    "status": "no response"
   },
   {
+   "host": "data.arimlabs.ai",
+   "status": "ok",
+   "url": "https://data.arimlabs.ai/login",
+   "title": "Sign in \u00b7 ARIMLABS data",
+   "links": []
+  },
+  {
    "host": "kvumqrt6h2.arimlabs.ai",
+   "status": "no response"
+  },
+  {
+   "host": "llm.stage.vectra.arimlabs.ai",
    "status": "no response"
   },
   {
    "host": "p0.arimlabs.ai",
    "status": "no response"
+  },
+  {
+   "host": "stage.vectra.arimlabs.ai",
+   "status": "robots.txt disallows"
   },
   {
    "host": "support.arimlabs.ai",

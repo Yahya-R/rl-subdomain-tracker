@@ -1,13 +1,10 @@
 {
  "domain": "fleetai.com",
- "live_hosts": 34,
+ "live_hosts": 35,
  "pages": [
   {
    "host": "admin.fleet-platform.fleetai.com",
-   "status": "ok",
-   "url": "https://app.admin.fleet-platform.fleetai.com:443/",
-   "title": "Fleet Admin",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api.apollo.fleet-platform.fleetai.com",
@@ -77,11 +74,15 @@
    "links": []
   },
   {
-   "host": "docs.fleetai.com",
+   "host": "collector.fleetai.com",
    "status": "ok",
-   "url": "https://fleetai.com/docs-login?redirect=%2F",
-   "title": "Fleet",
+   "url": "https://collector.fleetai.com/",
+   "title": "Coming soon \u00b7 Fleet",
    "links": []
+  },
+  {
+   "host": "docs.fleetai.com",
+   "status": "no response"
   },
   {
    "host": "envb-dev.fleet-platform.fleetai.com",
@@ -205,5 +206,10 @@
    "links": []
   }
  ],
- "sitemap_hits": []
+ "sitemap_hits": [
+  {
+   "url": "https://fleetai.com/careers/management-consultant-ai-evaluation",
+   "kind": "page"
+  }
+ ]
 }
