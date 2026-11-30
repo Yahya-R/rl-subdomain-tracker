@@ -2,6 +2,11 @@
 
 ## 2026-11-30
 
+### uber.com
+- brand-web-stagingc.uber.com (no DNS)
+
+## 2026-11-30
+
 ### joinhandshake.com
 - achs.joinhandshake.com (172.64.145.100)
 - demo-enterprise.joinhandshake.com (64.239.123.65)
