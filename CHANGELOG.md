@@ -1,5 +1,32 @@
 # New subdomains
 
+## 2026-11-30
+
+### joinhandshake.com
+- achs.joinhandshake.com (172.64.145.100)
+- demo-enterprise.joinhandshake.com (64.239.123.65)
+
+### micro1.ai
+- api.helix.micro1.ai (18.207.72.108)
+- roots.micro1.ai (54.192.55.13)
+
+### normal.ai
+- hq.normal.ai (172.67.73.63)
+
+### originator.inc
+- hephaestus-admin.originator.inc (no DNS)
+- hephaestus-crm.originator.inc (104.26.9.62)
+- hephaestus-external.originator.inc (104.26.8.62)
+- hephaestus.originator.inc (172.67.75.187)
+
+### pre.dev
+- bellavino-e25c.pre.dev (104.18.8.169)
+
+### tastelabs.com
+- bench.tastelabs.com (216.150.16.1)
+- production.tastelabs.com (8.232.245.110)
+- staging.tastelabs.com (104.20.16.112)
+
 ## 2026-11-29
 
 ### mercor.com
