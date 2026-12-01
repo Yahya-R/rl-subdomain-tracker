@@ -1,5 +1,26 @@
 # New subdomains
 
+## 2026-12-01
+
+### afterquery.com
+- candidates.afterquery.com (34.111.80.118)
+
+### plato.so
+- staging.coral.plato.so (216.150.16.129)
+
+### risedatalabs.com
+- xray.samples.risedatalabs.com (77.112.82.187)
+
+### uber.com
+- accounting.uber.com (no DNS)
+- airtelq.dev.uber.com (no DNS)
+- api-docs.dev.uber.com (no DNS)
+- bmwmotorrad9.uber.com (no DNS)
+- dg15.dev.uber.com (no DNS)
+- dyni.partners.uber.com (no DNS)
+- honda-breeze-4o.dev.uber.com (no DNS)
+- ryanrho.dev.uber.com (no DNS)
+
 ## 2026-11-30
 
 ### uber.com
