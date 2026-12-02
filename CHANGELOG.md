@@ -1,5 +1,37 @@
 # New subdomains
 
+## 2026-12-02
+
+### cua.ai
+- containers.staging.cua.ai (no DNS)
+
+### micro1.ai
+- assets.micro1.ai (18.161.6.104)
+- dev.livekit-template.interview.micro1.ai (216.150.16.193)
+
+### originator.inc
+- foundry.starling.data.originator.inc (104.26.9.62)
+- ori.starling.data.originator.inc (172.67.75.187)
+- sol.data.originator.inc (no DNS)
+
+### turing.com
+- gdpval-worker-beta-pr-854.rd.atlas.turing.com (35.186.193.35)
+- gdpval-worker-beta-pr-906.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-916.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-921.rd.atlas.turing.com (no DNS)
+- harbor-eval-dispatch-qa.rd.atlas.turing.com (34.144.204.184)
+- harbor-eval-trial-claude-qa.rd.atlas.turing.com (34.144.204.184)
+- harbor-eval-trial-google-qa.rd.atlas.turing.com (34.144.204.184)
+- harbor-eval-trial-openai-qa.rd.atlas.turing.com (34.144.204.184)
+- harbor-eval-trial-xai-qa.rd.atlas.turing.com (34.144.204.184)
+- recorder.turing.com (34.134.92.125)
+
+### uber.com
+- hqin-s2.dev.uber.com (no DNS)
+- porsche-pathfinder-5y.dev.uber.com (no DNS)
+- sunlight.dev.uber.com (no DNS)
+- www.rush.uber.com (no DNS)
+
 ## 2026-12-01
 
 ### afterquery.com
