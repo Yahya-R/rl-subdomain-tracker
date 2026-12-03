@@ -1,5 +1,15 @@
 # New subdomains
 
+## 2026-12-03
+
+### gr.inc
+- dev.gr.inc (no DNS)
+- platform.dev.gr.inc (34.49.160.55)
+
+### uber.com
+- componentc.uber.com (no DNS)
+- themixm.mx.dev.uber.com (no DNS)
+
 ## 2026-12-02
 
 ### cua.ai
