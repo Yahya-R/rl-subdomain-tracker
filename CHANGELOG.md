@@ -1,5 +1,28 @@
 # New subdomains
 
+## 2026-12-04
+
+### afterquery.com
+- compute.afterquery.com (64.239.109.65)
+
+### arimlabs.ai
+- llm.vectra.arimlabs.ai (8.232.50.75)
+
+### fleetai.com
+- api.experts.fleetai.com (54.236.107.89)
+- assets.experts.fleetai.com (13.226.38.90)
+- experts.fleetai.com (184.195.205.35)
+
+### goodstartlabs.com
+- dev-trials-hub.goodstartlabs.com (10.10.0.30)
+
+### originator.inc
+- artifacts-shared.originator.inc (172.67.75.187)
+
+### uber.com
+- sergee.dev.uber.com (no DNS)
+- spiked-equus-1g.dev.uber.com (no DNS)
+
 ## 2026-12-03
 
 ### gr.inc
