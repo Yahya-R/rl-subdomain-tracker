@@ -2,6 +2,30 @@
 
 ## 2026-12-04
 
+### arimlabs.ai
+- api.vectra.arimlabs.ai (136.82.214.109)
+- prod.vectra.arimlabs.ai (136.82.214.109)
+
+### gr.inc
+- api.gr.inc (34.160.223.52)
+
+### hud.ai
+- docs.rua.hud.ai (172.66.3.9)
+
+### reasoncore.ai
+- workspace.reasoncore.ai (153.52.255.37)
+
+### risedatalabs.com
+- dihya.samples.risedatalabs.com (77.112.82.187)
+
+### uber.com
+- adminsdeva.uber.com (no DNS)
+- audi-ram-wagon-b350-8i.dev.uber.com (no DNS)
+- leilin.dev.uber.com (no DNS)
+- scion-peacemaker-7o.dev.uber.com (no DNS)
+
+## 2026-12-04
+
 ### afterquery.com
 - compute.afterquery.com (64.239.109.65)
 

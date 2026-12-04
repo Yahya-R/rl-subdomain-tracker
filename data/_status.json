@@ -42,7 +42,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-04T10:52",
+  "last_scan": "2026-12-04T21:13",
   "failed_sources": [
    "certspotter"
   ]
@@ -984,7 +984,7 @@
  "ooakdata.com": {
   "sources": {
    "crtsh": 27,
-   "certspotter": 32,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": 3,
@@ -1001,8 +1001,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-04T10:50",
-  "failed_sources": []
+  "last_scan": "2026-12-04T21:11",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "originator.inc": {
   "sources": {
@@ -1331,7 +1333,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 500,
-   "wayback": null,
+   "wayback": 2,
    "rapiddns": 20,
    "c99": 0
   },
@@ -1345,10 +1347,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-04T10:52",
+  "last_scan": "2026-12-04T21:13",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "sepalai.com": {
@@ -1586,7 +1587,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 500,
-   "wayback": 2,
+   "wayback": null,
    "rapiddns": 66,
    "c99": 0
   },
@@ -1600,9 +1601,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-04T10:50",
+  "last_scan": "2026-12-04T21:11",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "ulam.ai": {
