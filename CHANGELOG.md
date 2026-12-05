@@ -3,6 +3,11 @@
 ## 2026-12-05
 
 ### uber.com
+- suzuki-fusion-1s.dev.uber.com (no DNS)
+
+## 2026-12-05
+
+### uber.com
 - collin3.dev.uber.com (no DNS)
 
 ## 2026-12-04
