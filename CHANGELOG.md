@@ -2,6 +2,22 @@
 
 ## 2026-12-06
 
+### mercor.com
+- agents.mercor.com (34.239.68.135)
+
+### patronus.ai
+- adobe.westeurope.azure.patronus.ai (209.92.170.55)
+- apps.dev.private.patronus.ai (no DNS)
+- falcon.rl.patronus.ai (no DNS)
+
+### uber.com
+- miandianwabangduchangqianga.mx.dev.uber.com (no DNS)
+
+### verita-ai.com
+- trust.verita-ai.com (104.18.27.175)
+
+## 2026-12-06
+
 ### uber.com
 - ouguanzuqiugonglue.mx.dev.uber.com (no DNS)
 
