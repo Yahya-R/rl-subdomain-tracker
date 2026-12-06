@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2026-12-06
+
+### uber.com
+- ouguanzuqiugonglue.mx.dev.uber.com (no DNS)
+
 ## 2026-12-05
 
 ### uber.com
