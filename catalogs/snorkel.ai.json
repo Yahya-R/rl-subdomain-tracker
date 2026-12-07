@@ -314,6 +314,11 @@
      "text": "Computer UseOSWorld 2.0Evaluates computer-use agents on 108 long-horizon workflows.By binary accuracy (500 steps)1Opus 5"
     },
     {
+     "url": "https://devweb26.snorkel.ai/leaderboard/revenuebench/",
+     "kind": "page",
+     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
+    },
+    {
      "url": "https://devweb26.snorkel.ai/leaderboard/senior-swe-bench/",
      "kind": "page",
      "text": "Software EngineeringSenior SWE-BenchEvaluates coding agents on senior-level software engineering tasks.Tasteful Solve Ra"
@@ -638,6 +643,11 @@
      "text": "Learn more about OSWorld 2.0"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/revenuebench/",
+     "kind": "page",
+     "text": "Learn more about RevenueBench"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/senior-swe-bench/",
      "kind": "page",
      "text": "Learn more about Senior SWE-bench"
@@ -750,7 +760,7 @@
     {
      "url": "https://snorkel.ai/models/gpt-6-1-sol",
      "kind": "page",
-     "text": "OpenAI Sep 29, 2026 GPT-6.1 Sol RANK BY BENCHMARK Agentic Coding 2.0 42.8% #3/16 SnorkelFinance 2.0 6.6% #14/16 SnorkelL"
+     "text": "OpenAI Sep 29, 2026 GPT-6.1 Sol RANK BY BENCHMARK Agentic Coding 2.0 42.8% #3/16 RevenueBench 25% #5/49 SnorkelFinance 2"
     },
     {
      "url": "https://snorkel.ai/models/muse-wonder",
@@ -760,7 +770,7 @@
     {
      "url": "https://snorkel.ai/models/opus-5-5",
      "kind": "page",
-     "text": "Anthropic Sep 22, 2026 Opus 5.5 RANK BY BENCHMARK Agentic Coding 2.0 40.4% #5/16 Agents\u2019 Last Exam v1.1 43.4% #6/20 Snor"
+     "text": "Anthropic Sep 22, 2026 Opus 5.5 RANK BY BENCHMARK Agentic Coding 2.0 40.4% #5/16 Agents\u2019 Last Exam v1.1 43.4% #6/20 Reve"
     },
     {
      "url": "https://snorkel.ai/talk-to-an-expert-expert-data-as-a-service/",
@@ -809,9 +819,9 @@
      "text": "arXiv Preprint2026OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks The best agent complete"
     },
     {
-     "url": "https://research.snorkel.ai/thoughts/checking-the-rubrics-rift-results-on-five-public-benchmarks/",
+     "url": "https://research.snorkel.ai/thoughts/eval-the-evals/",
      "kind": "page",
-     "text": "Nov 2026Checking the rubrics: RIFT results on five public benchmarks Rubrics were well worded, but half of the 147 tasks"
+     "text": "Nov 2026How should we eval the evals? Snorkel is launching the Open Benchmarks Red Team to audit and fix flaws in open b"
     },
     {
      "url": "https://senior-swe-bench.snorkel.ai/",
@@ -827,11 +837,6 @@
      "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
      "kind": "page",
      "text": "Sep 2026Library Design Bench With DARPA, National Science Foundation, Laude Institute"
-    },
-    {
-     "url": "https://snorkel.ai/leaderboard/terminal-bench-science/",
-     "kind": "page",
-     "text": "Aug 2026Terminal-Bench-Science With Stanford, Laude Institute, Harbor"
     },
     {
      "url": "https://snorkel.ai/leaderboard/terminal-bench/",
@@ -852,7 +857,7 @@
    "title": "Snorkel AI Security Portal | Powered by SafeBase",
    "links": [
     {
-     "url": "https://security.snorkel.ai/?itemUid=382f924d-54f3-43a8-a9df-c39e6c959958&source=click",
+     "url": "https://security.snorkel.ai/?itemName=documents&itemUid=382f924d-54f3-43a8-a9df-c39e6c959958&itemname=access_control&source=click",
      "kind": "page",
      "text": "REPORTSSecurity Whitepaper"
     }
@@ -1009,7 +1014,7 @@
     {
      "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
      "kind": "page",
-     "text": "Knowledge WorkAgents\u2019 Last Exam V1.1Evaluating AI agents on long-horizon, economically valuable professional workflows w"
+     "text": "Computer UseAgents\u2019 Last Exam V1.1Evaluating AI agents on long-horizon, economically valuable professional workflows wit"
     },
     {
      "url": "https://snorkel.ai/leaderboard/category/agenticcoding/",
@@ -1035,6 +1040,11 @@
      "url": "https://snorkel.ai/leaderboard/os-world-2-0/",
      "kind": "page",
      "text": "Computer UseOSWorld 2.0Evaluates computer-use agents on 108 long-horizon workflows.By Binary Accuracy (500 steps)1Opus 5"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/revenuebench/",
+     "kind": "page",
+     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
     },
     {
      "url": "https://snorkel.ai/leaderboard/senior-swe-bench/",
@@ -1219,7 +1229,7 @@
     {
      "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
      "kind": "page",
-     "text": "Knowledge WorkAgents\u2019 Last Exam V1.1Evaluating AI agents on long-horizon, economically valuable professional workflows w"
+     "text": "Computer UseAgents\u2019 Last Exam V1.1Evaluating AI agents on long-horizon, economically valuable professional workflows wit"
     },
     {
      "url": "https://snorkel.ai/leaderboard/category/agenticcoding/",
@@ -1245,6 +1255,11 @@
      "url": "https://snorkel.ai/leaderboard/os-world-2-0/",
      "kind": "page",
      "text": "Computer UseOSWorld 2.0Evaluates computer-use agents on 108 long-horizon workflows.By Binary Accuracy (500 steps)1Opus 5"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/revenuebench/",
+     "kind": "page",
+     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
     },
     {
      "url": "https://snorkel.ai/leaderboard/senior-swe-bench/",
@@ -1565,10 +1580,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/snorkel-wordle/",
    "kind": "page"
   },
@@ -1582,10 +1593,6 @@
   },
   {
    "url": "https://snorkel.ai/leaderboard/snorkel-finance/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/agentic-coding/",
    "kind": "page"
   },
   {
@@ -1617,23 +1624,11 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/snorkel-legal/",
    "kind": "page"
   },
   {
    "url": "https://snorkel.ai/leaderboard/agentic-coding-2/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-0/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
    "kind": "page"
   },
   {
@@ -1653,10 +1648,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-4-0/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/os-world-2-0/",
    "kind": "page"
   },
@@ -1673,11 +1664,39 @@
    "kind": "page"
   },
   {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-1/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-4-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/agentic-coding/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite/",
+   "kind": "page"
+  },
+  {
    "url": "https://snorkel.ai/leaderboard/agents-last-exam-v1/",
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-1/",
+   "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/revenuebench/",
    "kind": "page"
   },
   {

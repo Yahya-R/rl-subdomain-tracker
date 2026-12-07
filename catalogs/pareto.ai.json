@@ -1,6 +1,6 @@
 {
  "domain": "pareto.ai",
- "live_hosts": 40,
+ "live_hosts": 38,
  "pages": [
   {
    "host": "api-staging.pareto.ai",
@@ -112,7 +112,7 @@
   {
    "host": "gym-factory.pareto.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Flibrary_name%253DAuth0%2526hd%253Dpareto.ai&dsh=S-1573297494%3A1796067851369880&client_id=854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com&hd=pareto.ai&o2v=1&redirect_uri=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com%2Flogin%2Fcallback&response_type=code&scope=email+profile&service=lso&state=MDcPKxO082GPE5-xpvrlEfprl6ES_9Sv&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPKnnzVY_eKYhyxZHIPgCMrgBJwrZr7F5LMv34ZHurx2C7rpu8BUN4JBC6Z7OJ9bjJgn4deQE75Zbp2ifXZnyw3_KX1Y0F-6E7--eTYeLDw5czorH3jPp3rXr1UjbbqkSPGlkdnuaycf2bTvel7Q62eSlMGaaoo60icKnHAhxncz7Fm_aFcFv3kh7_HdyNN_VqC4itrPAnmOsMvvRs3L-chDca6ZHOqVgLt1UERYZAJHddAo6jwbD8StM9DjCkWIncWPB0u7seC81nvSHmnRscCKRqfKmJZRUosKzJDfU8IvShoVposZHnaHh6_6Q-QbX051Cy1MIrkJdH1B3djGtcXLqR3wA8EImliL5N7DUzRWaFCrlNMtcfgtZItOxqWZ4JzRHRkJeiYtMUBFN9PR5jd8D-CD2cQseze5v__OlEC0VYDpsQg4MvcCs4u8pwLYL674AM8fO5pUI-8UrATP4sF2lSvdsPcbrTVJ9sQEI3Z-70vXd5soritoqxfYcJBI76NoSFf%26flowName%3DGeneralOAuthFlow%26as%3DS-1573297494%253A1796067851369880%26client_id%3D854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com&rart=ANgoxccmj2egWEy1mofzGfqTQEAh6_L1N2If5AM21DN_o5qCzkrTTnpFZhEbiQl2CFB1_sppe0RgT7F2NRdlHMeYLaXmXs7Lgl5UvVdrgDyiHG1-SBJMZoE",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Flibrary_name%253DAuth0%2526hd%253Dpareto.ai&dsh=S641294080%3A1796674345035840&client_id=854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com&hd=pareto.ai&o2v=1&redirect_uri=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com%2Flogin%2Fcallback&response_type=code&scope=email+profile&service=lso&state=7nBAIm6p7V6m5XTbLe9n-Le0NlkcVDwa&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOSXDsjKvVh8cVcdhelZJ8f2oIo638EbC3nwarmdF8i-sRhYCc4JFv6dZQsZSXXgqh6J5Vqyg0wkDLgYLLTIuqOKSyUS9O5vuNNhoJjvHpysNj-ISxXVV7DYVyaVIyav6zPLZAgeV-gkGj9RDfNQmXi4y2PGJLSSlbd_AyJxcKOco0L853BnUP0zQu7EwqrdtpTZn22Wt8udnr4rFP0vWednut7umH54vS0Lkpnpr1HfYcPowRAH-eduj_NoOrCgQAqb88B8_ISAe4UioIX2pez3_Pjqku0qyqHHBL58NgrXZnp49jU4_puH_E1xFJgfjdpPvKXY_qSe3rwZy9WtJRbmr6iVAcBlkSW9uIsWxWOHc11R92HJZPt2wFirkZWPs9XSYz_5ue3--vk0bB6iyskBW0ElpxIB-zdyXuyvHY-EASsXwqyW40W-_ts34_4U0ry8sPh1hepCGEfjB24eSzxvPkfaOYluSojFgCnp7S6MSZbp6ekJ2AbG6wFhl0rRfPHW7rh%26flowName%3DGeneralOAuthFlow%26as%3DS641294080%253A1796674345035840%26client_id%3D854906245304-abnep0l4gkipk8ej35vjf9g7rl510lbf.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fpareto-internal-tools-sso.us.auth0.com&rart=ANgoxcd34zgdipP7M-Yl0_BisehYuwQof_fK2gGJUhKXXsk6Lpyb9xYtPHbdvTFfp1QOQgY7Ovx-xL-ULrYoy7epfBMdthx24qMCXCGoJynh1roT9rr1X9U",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -142,13 +142,6 @@
   {
    "host": "ots.pareto.ai",
    "status": "robots.txt disallows"
-  },
-  {
-   "host": "pareto.ai",
-   "status": "ok",
-   "url": "https://pareto.ai/",
-   "title": "Pareto AI | Expert data for AGI",
-   "links": []
   },
   {
    "host": "research.pareto.ai",
@@ -208,23 +201,7 @@
   {
    "host": "www.forte.preview.pareto.ai",
    "status": "no response"
-  },
-  {
-   "host": "www.pareto.ai",
-   "status": "ok",
-   "url": "https://pareto.ai/",
-   "title": "Pareto AI | Expert data for AGI",
-   "links": []
   }
  ],
- "sitemap_hits": [
-  {
-   "url": "https://pareto.ai/blog/designing-robust-human-studies-for-ai-safety-evaluations",
-   "kind": "page"
-  },
-  {
-   "url": "https://pareto.ai/blog/the-ultimate-guide-to-retrieval-augmented-generation-rag",
-   "kind": "page"
-  }
- ]
+ "sitemap_hits": []
 }

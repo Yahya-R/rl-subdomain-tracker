@@ -1,6 +1,6 @@
 {
  "domain": "hud.ai",
- "live_hosts": 36,
+ "live_hosts": 37,
  "pages": [
   {
    "host": "accounts.hud.ai",
@@ -9,15 +9,15 @@
   {
    "host": "admin.beta.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.beta.hud.ai%252F%26nonce%3D7b6b4f445aa3f7d0bedbe7bb181596fc1faba1b83567263702a398e4ad66e7fe",
-   "title": "Login \u2013 Vercel",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=354afc177f4ef1ab654ecd438645312fb3a9f608b3e62c684248d771605441d9213d98074624ef70e44a3092cdf489d5e2d48d89edd1cbd8e51c4bf3ca603bf94e119d575f3876a2d5fba5ff6277b7fec44441fa010147a9d322fa3db2259dab08a8eccc6a3306fd112d3a738cd5395592050f76b3578914ebd2fee81ec972bf3c1b32ea104bd213bb30298e6fe232b31f9dd55844d2a82a7654ac1d4b4907140807f37f9350f67cea89796ba89d25ccf48c9a3c3fae0a02d86dfcb22418b5401a9700a5db99b61fb4044c59615e18a0c940ddd15c8df414ecdd0766c0537b654c147ec16849fe148c8dc04a80eae5677d5c7d1df7ff297a063820a7dca398a02b4de30bfb627374ed8456d1ede1611946290999620394b724d9bee3bd812fbbc981c720f3b5b261d084f445593b0444bb979203f43202739aafd5a0656e473168b6cb9fee6b8a8a9239e7e5a477dfe31767a02a1a111afefe7b7b3922bedcc7e14214e69683a58d96355865af572f4995791376",
+   "title": "",
    "links": []
   },
   {
    "host": "admin.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.hud.ai%252F%26nonce%3Dfd9467cd16065d23560c71c07236b061f2bf9ff3750178294a8337796f983ad8",
-   "title": "Login \u2013 Vercel",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=9855c777595027319c1e64bb016397781ede28c67548053949e9adb5f07c04d1cebb6ed4dec2bc8b69166348e16eea8c436b7e308df31b15c62d7cc573d8daf74d5d13d60e0cec181cedd39eb64faf146850dcd922639e5ec4e3a2152027ca1db8a7a3ff5c2f42c443000ee0697d71cf46fa907c6ef2de52d1378f3af2a17000ca98e80103c13684b7d9dadc1519716acbba7125fe73983b9d1a4a67fa297694b90353f326cf1a2360e8671512aee93b3931759c65c49386e0f6ee18f3180f4ad807b298b77ec01aad03f9f5b71dfd66a5cca5f2e4844b0bc60712a9054abdb11ba5193ff2f9076296236ab7fed84533c08da5250a6c40576f124224b9c899a519b85fd520b109d30b4004b7bcf2e8f81ffcace40ebb728383f41bb64ea8fcfc0d8f882a36a498928dfda58062c8e69ef702f048aff174e80c27f8a69012817b5745c3f538d6e85e774856ef2d3487c5e4b342fe553909c53ea9b7a2b769688866c26ee16510aab396e575e8d6c75b",
+   "title": "",
    "links": []
   },
   {
@@ -27,8 +27,8 @@
   {
    "host": "admin.staging.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fadmin.staging.hud.ai%252F%26nonce%3D4672d25771707d3f14a9c0da9e84266e5dd35428f5839f29efcc32b943c3bb88",
-   "title": "Login \u2013 Vercel",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=7f2238953bfe6f4921ec752427dd5f36ace29206ee2c8d8c1ee6d911db16ff6d499d2696669661d0184f8e20beb3973e90263556f67f73a04282ac3671e6ccab8562f3d8c3517e3fe18980f268093f64a8421c563173b61331a684ab2bdf11e99fb394e906b99a3c3b57cd56bf0294ed1f0a2919e0a0ea94b5fb1e6a5ae24abbf70e9d0491391412cd47bcb6a837a5bea4d1f43a02a84ef1bf0fcd303439c1b83dafe1abde3a5401a8df786c2c4fa173314eabe5df1640c4aa01f7aa5e9d8af3a1d50c8dd55b6d1d2a6ea167eb13d11b6b0d1d0a5ab0fd71fe4dbefd8d139df4f58aafb394a241be102e85eb0f3aa34e71721737cec5164f86a772ba822b6773830246cd6e1059a391aa0adb0a0f534bdef448cc55fd0c2391baf95f0e1b41965ea4f26c7bab8244e39899df3e15eb33253db2f9c6fe2229ba3bc066bcdde451e48b0f490c5c265e8e046429de14a9802dc7d2a9e7d87f588402c25f879290368736eeef93edaaf690efe6da40797403a374a64fc5d8a9",
+   "title": "",
    "links": []
   },
   {
@@ -115,6 +115,19 @@
    ]
   },
   {
+   "host": "docs.rua.hud.ai",
+   "status": "ok",
+   "url": "https://docs.rua.hud.ai/start",
+   "title": "rua docs - robot agents on HUD",
+   "links": [
+    {
+     "url": "https://github.com/hud-evals/rua/blob/main/skills/rua/SKILL.md",
+     "kind": "hosted",
+     "text": "skill file"
+    }
+   ]
+  },
+  {
    "host": "dvst.hud.ai",
    "status": "ok",
    "url": "https://datavendor.ai/",
@@ -135,8 +148,8 @@
   {
    "host": "forge.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fforge.hud.ai%252F%26nonce%3Db84fbad1224c66639734d3a6cde70f8b197d0d2835596ea9942f5023480d30f7",
-   "title": "Login \u2013 Vercel",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=d03a82ce7e117cc585718e4b4e32ebef9580a0617e904b68471411d55eae8345d9a745cb4d55c6fbe9aec01f35958c35484ea82600b79fced5a5481bd438ca628f221416f57d5f20b463f229d698b08912199f16a66fb0161cd12dbcfd12678f0fe5158ff959c7b3ff3961c4bf671b35db06681ac071957d2677cb46954eb550270c679f4cd93e35c276cb38d4256d0659ac965f054b9025253be5624f8d55ed86254fa0c10af9a0cd01a15ce1403ab1f8a4442d9284c5ab4394470e0f661063d4ddef909b6f6c9ff1a917f10725c5446c8cf9251216be00ec4b28da532e0c18342e4175189593ab1ef12b92be9c3ebff7a66c41782c28bcbe3ceee2879d357b50b1da4c7b8e11409675aa3e3ca8c2b2452aa68e9ce6f497a64fb50c140a467c296f63ade90ca4874728aec7509cb23130ea0bb187fcd8a713940253636e37bf188574c0994fb69b78040376ffdf5abb0bd5035757f871b4975674345a46b449954632a9da0cf035bb51db9a2037a0",
+   "title": "",
    "links": []
   },
   {
@@ -204,7 +217,13 @@
    "status": "ok",
    "url": "https://rua.hud.ai/",
    "title": "rua",
-   "links": []
+   "links": [
+    {
+     "url": "https://github.com/hud-evals/rua",
+     "kind": "hosted",
+     "text": "pip install rua"
+    }
+   ]
   },
   {
    "host": "shop.hud.ai",
@@ -213,8 +232,8 @@
   {
    "host": "staging.hud.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.hud.ai%252F%26nonce%3D230731c01e88e2d00d42e78935f34cfda7c824e6c7e857c5c7cc02b1c730f600",
-   "title": "Login \u2013 Vercel",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=6e92d39035265fe8436af2b7ebac1a80e88a3b9d2cb58b2f337fb4b3f6a3a65735f7cb64de7d4f67e2e4fd8d0166b29123c539037d5fb749674be806178a94a5202689e0f0cc939bd2ac89ae8cb1091570ff14f8590a4df07705f70dc54913b153423e1870966fe41319a62d06891abca4fd31a7ddc190fa3ceb8d33c495bd8ee4f5d1ec1ea716c83b2904b6bd6a302de28922545a935c7b8d89fbe284683a45fed402ba152e7d1cb475e55146607dcea28d717f2617889e74d3c18c7221047d6c8944ee2b3eea8dacd94f9902037256f9fe00606b09779db720cc8dd194e012cc81769ecb88a07ac4cf0c7c27d2384bd6726b244dfdbed8f4d9413be32b787a82d0c520fdee045841da9fc0586a97d961e4e78246ba61e93c58a4cab577e9619d02c326d8d06d8e1cfaaa750677288faa420023a859f39e62432ec3ad4a1b4192b7253715a356daefbecf7542e532b06405d1186c61d363c77fa51fd1ddae3c33f05b325e7a22d624110b8ce0743fa831",
+   "title": "",
    "links": []
   },
   {
@@ -305,6 +324,10 @@
   }
  ],
  "sitemap_hits": [
+  {
+   "url": "https://www.hud.ai/blog/rl-environments-and-the-state-of-the-data-market",
+   "kind": "page"
+  },
   {
    "url": "https://www.hud.ai/research/recon-benchmark-researching-individuals",
    "kind": "page"

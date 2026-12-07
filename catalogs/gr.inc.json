@@ -1,7 +1,11 @@
 {
  "domain": "gr.inc",
- "live_hosts": 19,
+ "live_hosts": 21,
  "pages": [
+  {
+   "host": "api.gr.inc",
+   "status": "no response"
+  },
   {
    "host": "cdn-media.gr.inc",
    "status": "no response"
@@ -60,6 +64,10 @@
   },
   {
    "host": "midtraining-data.gr.inc",
+   "status": "no response"
+  },
+  {
+   "host": "platform.dev.gr.inc",
    "status": "no response"
   },
   {

@@ -1,6 +1,6 @@
 {
  "domain": "latch.bio",
- "live_hosts": 54,
+ "live_hosts": 52,
  "pages": [
   {
    "host": "aboro.latch.bio",
@@ -58,10 +58,6 @@
    "status": "no response"
   },
   {
-   "host": "clipper-viz-server.latch.bio",
-   "status": "no response"
-  },
-  {
    "host": "conference.latch.bio",
    "status": "ok",
    "url": "https://conference.latch.bio/",
@@ -96,12 +92,11 @@
    "status": "no response"
   },
   {
-   "host": "deseq2-viz-server.latch.bio",
-   "status": "no response"
-  },
-  {
    "host": "docs.latch.bio",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://docs.latch.bio/",
+   "title": "",
+   "links": []
   },
   {
    "host": "factorial.latch.bio",

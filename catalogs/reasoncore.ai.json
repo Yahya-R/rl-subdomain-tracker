@@ -1,6 +1,6 @@
 {
  "domain": "reasoncore.ai",
- "live_hosts": 4,
+ "live_hosts": 5,
  "pages": [
   {
    "host": "benchmarks.reasoncore.ai",
@@ -34,6 +34,13 @@
    "status": "ok",
    "url": "https://reasoncore.ai/",
    "title": "ReasonCore AI \u2013 Scaling trusted expertise into smarter AI.",
+   "links": []
+  },
+  {
+   "host": "workspace.reasoncore.ai",
+   "status": "ok",
+   "url": "https://workspace.reasoncore.ai/",
+   "title": "QSentry \u00b7 A ReasonCore workspace",
    "links": []
   },
   {

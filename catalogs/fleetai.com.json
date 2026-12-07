@@ -1,6 +1,6 @@
 {
  "domain": "fleetai.com",
- "live_hosts": 35,
+ "live_hosts": 32,
  "pages": [
   {
    "host": "admin.fleet-platform.fleetai.com",
@@ -15,23 +15,12 @@
    "status": "no response"
   },
   {
-   "host": "api.fledex-dev.fleet-platform.fleetai.com",
-   "status": "no response"
-  },
-  {
-   "host": "api.fledex.fleet-platform.fleetai.com",
+   "host": "api.experts.fleetai.com",
    "status": "no response"
   },
   {
    "host": "api.fleetai.com",
    "status": "no response"
-  },
-  {
-   "host": "api.galaxy.fleetai.com",
-   "status": "ok",
-   "url": "https://api.galaxy.fleetai.com/",
-   "title": "Antigravity Orbit",
-   "links": []
   },
   {
    "host": "app-explorer.fleet-platform.fleetai.com",
@@ -59,19 +48,16 @@
    "links": []
   },
   {
+   "host": "assets.experts.fleetai.com",
+   "status": "no response"
+  },
+  {
    "host": "auth.fleetai.com",
    "status": "no response"
   },
   {
    "host": "book.fleetai.com",
    "status": "no response"
-  },
-  {
-   "host": "bootstrap.fleetai.com",
-   "status": "ok",
-   "url": "https://bootstrap.fleetai.com/",
-   "title": "",
-   "links": []
   },
   {
    "host": "collector.fleetai.com",
@@ -100,6 +86,10 @@
    "links": []
   },
   {
+   "host": "experts.fleetai.com",
+   "status": "no response"
+  },
+  {
    "host": "fleetai.com",
    "status": "ok",
    "url": "https://fleetai.com/",
@@ -114,13 +104,6 @@
    "links": []
   },
   {
-   "host": "galaxy.fleetai.com",
-   "status": "ok",
-   "url": "https://galaxy.fleetai.com/",
-   "title": "Antigravity Orbit",
-   "links": []
-  },
-  {
    "host": "instance-telemetry.fleet-platform.fleetai.com",
    "status": "ok",
    "url": "https://instance-telemetry.fleet-platform.fleetai.com/login?next=%2F",
@@ -132,13 +115,6 @@
    "status": "ok",
    "url": "https://mdm.fleetai.com/",
    "title": "Fleet",
-   "links": []
-  },
-  {
-   "host": "orbit.fleetai.com",
-   "status": "ok",
-   "url": "https://orbit.fleetai.com/",
-   "title": "Antigravity Orbit",
    "links": []
   },
   {
@@ -209,6 +185,22 @@
  "sitemap_hits": [
   {
    "url": "https://fleetai.com/careers/management-consultant-ai-evaluation",
+   "kind": "page"
+  },
+  {
+   "url": "https://fleetai.com/careers/implementation-delivery-pm-ai-evaluation",
+   "kind": "page"
+  },
+  {
+   "url": "https://fleetai.com/careers/people-ops-contractor-operations-specialist-ai-evaluation",
+   "kind": "page"
+  },
+  {
+   "url": "https://fleetai.com/careers/it-operations-access-governance-specialist-ai-evaluation",
+   "kind": "page"
+  },
+  {
+   "url": "https://fleetai.com/careers/security-compliance-grc-specialist-ai-evaluation",
    "kind": "page"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "domain": "risedatalabs.com",
- "live_hosts": 26,
+ "live_hosts": 28,
  "pages": [
   {
    "host": "accounts.comet.risedatalabs.com",
@@ -56,6 +56,13 @@
    "links": []
   },
   {
+   "host": "dihya.samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://dihya.samples.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
    "host": "doom.risedatalabs.com",
    "status": "ok",
    "url": "https://doom.risedatalabs.com/auth/signin",
@@ -98,7 +105,7 @@
   {
    "host": "experts.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3Db04512804c54d74bfc022cd5bf701d8c43e3d32edbd6c41d8a148648a4172423",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3D48abf58737bf70dd8c13650e5c3ee3ebfa670b6e966fe2f381e5732c1428a5a8",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -153,7 +160,7 @@
   {
    "host": "staging-annotations.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D0b70d9c59ad56aaee1d50829da61fd58b3f617703424c8ed1d332d80bb8d0b63",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D1779aa4f919e185d8415c87309a7c806dbbb26d27152f6ad5b66e90e5d3e888f",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -167,7 +174,7 @@
   {
    "host": "staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3D3c2abd840180a2a1d0f2004283d0a0c346cd9e3dfd19c572f685e68136430f6c",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3Dcc7d17fe7a8b787b0ad2a6c55d22a5e7eafd9aabb8704e03dcaee078f95ddce5",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -188,7 +195,7 @@
   {
    "host": "team.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3D2d73508a7d4f412324961dc243c229fea187aedbdb7e90294bb03b61a9eadd9d",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3Da4d24696529fc3067219552c54c7b9ac4a097b92f24c57c2c010352a0c710565",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -218,6 +225,13 @@
      "text": "Explore RL environments"
     }
    ]
+  },
+  {
+   "host": "xray.samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://xray.samples.risedatalabs.com/",
+   "title": "Xray",
+   "links": []
   }
  ],
  "sitemap_hits": [

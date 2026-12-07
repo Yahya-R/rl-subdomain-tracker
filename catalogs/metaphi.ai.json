@@ -84,6 +84,11 @@
      "text": "MainframeGym"
     },
     {
+     "url": "https://metaphi.ai/data/codeval",
+     "kind": "page",
+     "text": "Data"
+    },
+    {
      "url": "https://metaphi.ai/ots",
      "kind": "page",
      "text": "RL environments"
@@ -121,6 +126,11 @@
      "text": "Benchmarks"
     },
     {
+     "url": "https://metaphi.ai/data/codeval",
+     "kind": "page",
+     "text": "Data"
+    },
+    {
      "url": "https://metaphi.ai/ots",
      "kind": "page",
      "text": "RL environments"
@@ -140,5 +150,46 @@
    "status": "no response"
   }
  ],
- "sitemap_hits": []
+ "sitemap_hits": [
+  {
+   "url": "https://metaphi.ai/data/codeval",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/companygym",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/enterpriseswe",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/mainframegym",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/lh-bench",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/companygym/deck",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/enterpriseswe/backend",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/benchmarks/mainframegym/batch",
+   "kind": "page"
+  },
+  {
+   "url": "https://metaphi.ai/essays/static-benchmarks",
+   "kind": "page"
+  }
+ ]
 }

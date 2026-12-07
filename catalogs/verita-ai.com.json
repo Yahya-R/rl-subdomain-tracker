@@ -1,6 +1,6 @@
 {
  "domain": "verita-ai.com",
- "live_hosts": 48,
+ "live_hosts": 49,
  "pages": [
   {
    "host": "a.alpha.verita-ai.com",
@@ -204,6 +204,13 @@
   {
    "host": "team.verita-ai.com",
    "status": "no response"
+  },
+  {
+   "host": "trust.verita-ai.com",
+   "status": "ok",
+   "url": "https://trust.verita-ai.com/",
+   "title": "verita-ai.com Trust Center",
+   "links": []
   },
   {
    "host": "updates.verita-ai.com",

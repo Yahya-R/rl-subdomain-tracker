@@ -1,9 +1,105 @@
 {
  "domain": "patronus.ai",
- "live_hosts": 27,
+ "live_hosts": 61,
  "pages": [
   {
+   "host": "adobe.australiaeast.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.canadacentral.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.southindia.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.switzerlandnorth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.uksouth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.westeurope.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "adobe.westus3.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.australiaeast.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.canadacentral.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.southindia.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.switzerlandnorth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.uksouth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.westeurope.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.adobe.westus3.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
    "host": "api.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.australiaeast.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.canadacentral.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.southindia.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.switzerlandnorth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.uksouth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.westeurope.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "app.adobe.westus3.azure.patronus.ai",
    "status": "no response"
   },
   {
@@ -109,15 +205,51 @@
    "links": []
   },
   {
+   "host": "echoserver.adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
    "host": "link.relay.sandbox.patronus.ai",
    "status": "no response"
   },
   {
    "host": "minibatch.patronus.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S203325292%3A1796067743550047&client_id=813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fminibatch.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=BXf1YNDVZ2mWlRoz1SN7b8rJ2w0292KfyBhZQH0HbZbHMIaqAQ9m3k1bWfj%2FmDNmAdFQBB8hfxoYbxqo8ixMrum8utdwwA0yGrrdV8kXyQguxLtFOKhqee%2BWy1vh4VLeCjxa9B7AG3cbTWsHuBIZcWaprcJOsfmD5HZ3E%2FDo%2BTPDAZB6zjorzFniF6J%2FTiisxIaSjlVSdOuBSpRQC4MWfQe0%2F9AjwzGVi5UjJdyp5JN%2Bw3m8BQ%3D%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPtDta_yQgno1uHaklfY4BeFplWc085J9strRltU3vn0eGRN1nvwC82Hl6blQBTC7waCFtu2is2ffKDjqFKAwX9CX1NyXtFQ8MpqQG3IJLJO6lQmy2bXGQNE1cf8qOgh67v6JZA8dGc7fdgZLIcU_XYyffNrsAbUYTpmGfNcqKezhYq_vyGLbv_mjo437K4Ifr1OMqyAXGyVXu_JCiCS6EGVGWYfURNxWe18TZWUyQUcc0GkmHiyEuiE4WXMf1TpfHHHCBBmiOK1ozLCmnhfwbdP6zVV1_7TfmB6IlGF9FGRNKVwmUliH15ndXRNSzxrfrRVCBPNd0yl9fK9k5KjKBF14eDHnSxr34WYWADHYEzdh0sdYo8v_ZK47Qx3-7pu8rNMVx7ye-MrJaS21KmW7dkoQD2fCz3wm7A8JzHe6lD4fDpvYYeiI-FqDksFfJjsS67AB_kuR4JMUmFBal-tINmUBDD-IBC5LZQDQ-nLyOeqIgmfUI%26flowName%3DGeneralOAuthFlow%26as%3DS203325292%253A1796067743550047%26client_id%3D813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fminibatch.patronus.ai&rart=ANgoxceBQ0bmBRutN3w3jUJ7iryq762l3UbjLTAI3rKPtH5ZKdvQwDuvakIz8dfD7kJ8bRblgiUhnaTms493gYbiM9ZBqWcO0CzzzDMr1arqn3vvJuyk5mM",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1877475176%3A1796674234448791&client_id=813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fminibatch.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=zI1GdUYjqSvkdAbIkABBbyR3%2BIBu6WWLgyZprSwcw%2FyFG%2BdQefSTIWMlGLCHpfPPO9ukgwzUvwUhEJmIAMno2tGrSK25GN2wTjLguwZFfo30hWFhTz4e3wf9blwfE9XAQk2WJmOWQT%2FK1k1F6CuxY9VTMSz%2FEegfmvXZFdaeT1pqHamBNRl8lKhCwh7YieKmh8bqN8AzJ5oYdcDNPSI%2FBReoxSl0lJxfVEW8LgzGSa2Nl3HHPw%3D%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPwTx4zXc1E2Fr_zdKPv480nicziaw_29-UoULjhgHKoJ3QH38Qyf9ggMEm9AqE7dRXxe8dIYHQGrFwV1ogxkn6-lmpnRgC8Ku4Uiq-jXnKmNLtcvYYGYSCgUYs0aj-Rr8Gr1P8o4DLKsDV4r1_Z-ha2FQYvelY-YP3u0wMx_uWdTDfeUMkdJa_71PYURtqhnIicgizEXt5Gu6--lCG_NfkPUWkGJ41_6KZglSckBaQdmxfzM5wZy4X-N9jovZkLsd6O1RHVxWH4V6GBD4ZnSC6JaNG789oyy-d47Tb4mTnoksfazM-TZaqxe08jUBnjRxhSkaQmlYNFoDPd79kGp4ZQAtWPw-zGJG2VE3k0-kyYPnDf5CVKlXu8DSvFtODvAYbPg9dgAEE1lsr6JncOSKB1r3eJDQxcfsbq4sBF2vlNDIEK0KHW_EdmFpJIjptlipMnHHPf37hLLsFGXgWKrAHwHFNwRyEs7y-9ueVqS1CqJsDZzs%26flowName%3DGeneralOAuthFlow%26as%3DS-1877475176%253A1796674234448791%26client_id%3D813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fminibatch.patronus.ai&rart=ANgoxcdkTbxvlGtCvN9n4gLQvRb5qWkNpRt3NqPmpKY3ouVdB3hm11mtZnISAvQeeY9AbX01mXNHI9Uz5d_ewkhafOoyuV5FLZli7gHxc1IWNhOX8GRUKYY",
    "title": "Sign in - Google Accounts",
    "links": []
+  },
+  {
+   "host": "otel.adobe.australiaeast.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.canadacentral.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.southindia.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.switzerlandnorth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.uksouth.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.westeurope.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
+   "host": "otel.adobe.westus3.azure.patronus.ai",
+   "status": "no response"
   },
   {
    "host": "otel.patronus.ai",
@@ -157,7 +289,7 @@
   {
    "host": "rewrite.minibatch.patronus.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1726925014%3A1796067744512052&client_id=813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Frewrite.minibatch.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=MzcEmjF6UWX6jS0W4LXheok%2FhSktbzKwMfUNJr%2Bi%2Fmi4aZVl5BMfKdMmZBzATt9PcfbVZFmO7UdGU6t8wG%2Bkpa9bdCfUnAWl5MsfcYu8F6lT7lCIt3DN7bodz%2BP4An2PYdB%2FmNi4G4%2Bv0fqYS5L10xxh0ccCw0srRCZlp0%2BJ9KNvelNslyPskwAPFSP8Trk%2B9ScmcLlrc7uzO61C%2BnBbXNxw10KYUKCFyxE8%2FBJLGWKIT4t7JQ%3D%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMPA32t96wlPj0OakBaDXz59HijHt80rIRUhfmI20XoHsT22-XgPBjz0Hny1sv6vHi1lA1iQV8fwxepz5g3BCloiqrcgd3oHVqtXdIRhW794MIzi0f7Seht3MZvlaAKgWe0y0WzQDkeBXysedyq0LqxndTxI3tC8yKVVyKQICCBKK356slwCori9eh4UqmvXrHtACpHXZLw8m-B3utjQRUDUCPfNG3r1bZmZEVaa_yDsm5Ru4wEPOGiI3zYS5IURdYtb1RnTC1sKwOCywDaDnH3AEIjG9iNt-AKi1s2QGTjqq0QLMWYzgbgTeDzb5KS9TdWLhj4BF2hi3KVHbY2jROANTz3D6FHaQ0kYRLYDAn172NMBAvTsjQppLb_Fp5eZ5kE9aVbkd_Rf7PvR1DnTTVaU_DDboSOwsELr1MQUkJ_jLanVLUVRrFRNqYQGNbQvzt33RifYC81fgkE0GYKXXMJKO9i7hoq4q9GThdFyggUGDzYfNw%26flowName%3DGeneralOAuthFlow%26as%3DS-1726925014%253A1796067744512052%26client_id%3D813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Frewrite.minibatch.patronus.ai&rart=ANgoxcd1UuxjSQKQ-dKMV-muH_dnXSX6XiQQmfe3BaE7lkFsz9yFoxIwXAQvwzE3W84npykeeB3BMGk25rl1kPSdKO9gKHHkXfMASXchDx0sJy3bZDSRkzE",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S523560786%3A1796674235642213&client_id=813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Frewrite.minibatch.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=OqFov%2B2kwr3rt6L44xsOm8MkqYH8UoRUXW5FSoVfS9A8PmmFIKryJmeIB1LQhH93z5BQgI12SL%2FFRL773MkQda%2FmUehyXPcGhAARMFtVsnE6AXgAUnPte1VLQcMd1Z8qpvpEIZeYC%2F%2FDMjPfxiNigV9YuPs5SW0LR3k%2BfLgGOg5NbX3gFd2iK82IxaKpnkaTuboKI6OuBnNTRIqPQyKs9LOAqgm6HSS0%2F%2Bjm7CPSz4nq6j2I8A%3D%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPie065F2C3SoG267WnOG8Tx2bZBUK5SGe5g4xx65XiDJt2tbewgX9YxN2YAETIbvgOWWd-O0NcaAhZM7X-Hk70xHC9CgQeCU0_ptmLwdYktVH86bz7CCuuKYKe-yMoLRi6KIJTo3XGr3zjkujmG4n-zLU_NqrjqZyMrgOXk-DamEYWakF1Cuh3xsv1DFntBxKrFWBch4DpFPLuUlNf_QZNNPVYwrZ3wcCmtxlijpPFV2Yd8cmrdWcge0qps3LPpywo1t2pfybnwkmwH2PFZilQPGryNnOxyV5pIWxMsc9yQanVjBMUKwd5TK4huBMZP5IPUHZYefk2-ONEG8R-wy1Lz98y9qLdrsEHGm2eagKNlV2O10_gw_oeOwvlkaAprpO_0UDOwpHDxYhbRlu1FZJGtqepiQDZhjANzguJcwSv_3CQ04Km9U4-JGaZu_I0URovBP3z7DkFz193uGtRL9PBEf9CQvUjMc-TT6HyFcQv0n0ika0%26flowName%3DGeneralOAuthFlow%26as%3DS523560786%253A1796674235642213%26client_id%3D813456545680-sme1e66sok65o7on48tii7k0c3eq9iqc.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Frewrite.minibatch.patronus.ai&rart=ANgoxcdE2yURvxEER4mSSht-zdyBrFS6Mdz-bVh96X2GTGPksT2TWJK5BmY6h540Qd8jFxkhr2-whNSC-7XCnflXiuqnczFg5T6lJ50wA7WfjkcvMywIaGo",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -168,7 +300,7 @@
   {
    "host": "solar.rl.patronus.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fhd%253Dpatronus.ai&dsh=S1311968357%3A1796067744840739&client_id=1096597295162-5ksgsfh72gpeacfj7mhv2qod0au1vl71.apps.googleusercontent.com&hd=patronus.ai&o2v=2&redirect_uri=https%3A%2F%2Fsolar.rl.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=CZsVeAJBQh%2FItCQ%2FpwfQ25BAwdnnCEqNWi0zX9nvhRBHcTLmh6ZRszDqsXEmMBQtvXcoSPYVIJJx4lOhMd3Op0AlmhOTwxs5B8m0YXc77JiT%2Bo6Vu3%2BhFYC%2BGNvZliTR75AhxJoZ3SOj%2FzEcUoozGVkzSFFK10WvNRbcHxjfAK6dHPNDUYrilTZq7WFw4y8Z9Ik4JkdVhiJ2au0VBvW7fzGiqrVcRWDdmw8N2f15pjK75Wk7bcAQ&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMWYlEHckUiKShVPIQHxGLyOPtqLWZVDrefZEfUYGCD5nORpaZ9QDxzhSqFYldxYa-uBuIPJG1QTmyylH1z6hBeVH8H3jCgJQixMdtBy55O5GsY2i01J1dqqUzNH3PSgWjm8iwS-MsYWu3lRPVHr-AuMDvYXkgE3UEh-s3aFKk5UFTXHaGual2y4wqzzeRcKSAICymNWmGRa-WVP2ajMeqHQiJeNJTxmusu_JB2Fv-HF7gkk2hBsEdcfMXY_u9dhh-kaz2scN8y_T2DvlmTfeSgxqrb1sSb4VLgESVtQutr_OMiirR3GRBU2alu_PZSV1S7OgGMuIbXigSJm9jUGBwcr8V2D7qElXxptUPKv9ht6R2S4O3xzusAAYnNpSNJfPboDNM9_P2v35gYwsybatzqiuY4M5QYVz5MNY8XZ3-pwh-aG7XFp1XWBB28s4ic4aQ3AUFc3B1y3aKaq1pvg7FDuZc75yR3hauB_qwx_EIhe9QOrXo%26flowName%3DGeneralOAuthFlow%26as%3DS1311968357%253A1796067744840739%26client_id%3D1096597295162-5ksgsfh72gpeacfj7mhv2qod0au1vl71.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsolar.rl.patronus.ai&rart=ANgoxcdIiTxOiBR3WGF8U3Md2YZGIRTrR2kWM1u8FiCNYTIPxp_PTclXHnHJmGqT9JC14TkKAdlsrn2bz2XHt8f6x_r6135Y2JclOLc32w--YK1YGChN4YQ",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fhd%253Dpatronus.ai&dsh=S-686775676%3A1796674236203699&client_id=1096597295162-5ksgsfh72gpeacfj7mhv2qod0au1vl71.apps.googleusercontent.com&hd=patronus.ai&o2v=2&redirect_uri=https%3A%2F%2Fsolar.rl.patronus.ai%2Foauth2%2Fidpresponse&response_type=code&scope=openid+email+profile&service=lso&state=fQtqIUwtaXMcGZ4xR6eBseJrs1HKb9vH9tmRoqKA%2BkQh2MJzZIwdHt%2F2BtSadqaDlk7L7hxUH3TLYsUmcGjBbSiA5VK2DROMvqk7wcQrJO%2FBYFYU1fp6VVHBptrKJbT7kmeQMMAuxHv%2B%2FVjewRFKoYObOEGpHpNgVhBDkbG3EN27y7dF8ragPNmcUa4DqdV33vXan87BBMMz4FFMkfmx5YyfuJRhOw%2B180NNr8RN1%2B2VIcm9PUfR&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAN8PQVECItiUUH0cXMAkuzsoIZfFYqYpOSyGnPsIQ9oQ5bAL3KCwO0-dTKelqJdiQ_6RkQMIO5MbnMJEerj-wLRDQ5ACdWZBDeifYoSu3UUregzZg85drL858WfYbLNSb1T_g-wE_AXMeqU6UAKFLe7nw3QX0N-pe8TN9fBLSmVXoulSvfEx8GFdP4wmP-DD2bQXb8JMHwviyR0zf5Xs3E0QPNK1zIz1Ejq8cZyzssrOrmPHdJWt7BLNdO82oP5M8Ay8_xgceO3OjMjGLyPckG4zEgM_-Pgla5eUaruoB5CtmHCzTXJRrqPl2cm5iY5DBppCc_NGu2y6WJNWRwHNxUEmNPFdYrMtcF-KDstQb2aVyyNlSIejNZnW744j5JqSzBTXJGkc4HHn3T2m2gPyCwizuuPfUfTQA6owjEAjf9NtNA6jD8mJQRsuEW_FMkPNGXhTN56RdUgB-XuqzROaiSaKnXB47T3Fc7Jh9SSYqvI9XBab6g%26flowName%3DGeneralOAuthFlow%26as%3DS-686775676%253A1796674236203699%26client_id%3D1096597295162-5ksgsfh72gpeacfj7mhv2qod0au1vl71.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsolar.rl.patronus.ai&rart=ANgoxcfnpXxZLZynKkopAG5bJP9o0YX1-gmYf1pPMlFv99nMoSRD3CkQ720zCSbGoIWUyUzrEwpaQIV_o0aBWsx3Iu8bCMspxiLp3tugysTXtR52r2ltVDE",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -177,9 +309,13 @@
    "status": "no response"
   },
   {
+   "host": "vouch.adobe.eastus2.azure.patronus.ai",
+   "status": "no response"
+  },
+  {
    "host": "wiki.rl.patronus.ai",
    "status": "ok",
-   "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fpages%2Fauth%3Fnonce%3D124cf8c5-cce9-49af-b78c-613d7321ce84%26page_id%3D79086602%26path%3DLw",
+   "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fpages%2Fauth%3Fnonce%3D0143b1a4-8053-4433-a17d-796bea260a4e%26page_id%3D79086602%26path%3DLw",
    "title": "Sign in to GitHub \u00b7 GitHub",
    "links": [
     {
@@ -272,6 +408,10 @@
    "kind": "page"
   },
   {
+   "url": "https://www.patronus.ai/benchmarks",
+   "kind": "page"
+  },
+  {
    "url": "https://www.patronus.ai/blog/figmatrace-a-comprehensive-training-dataset-for-figma-design-workflows",
    "kind": "page"
   },
@@ -324,7 +464,7 @@
    "kind": "page"
   },
   {
-   "url": "https://www.patronus.ai/careers/expert-software-engineer-ai-evaluation",
+   "url": "https://www.patronus.ai/benchmarks/envil",
    "kind": "page"
   },
   {

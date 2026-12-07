@@ -1,11 +1,7 @@
 {
  "domain": "deeptune.com",
- "live_hosts": 5,
+ "live_hosts": 4,
  "pages": [
-  {
-   "host": "app.deeptune.com",
-   "status": "no response"
-  },
   {
    "host": "deeptune.com",
    "status": "ok",

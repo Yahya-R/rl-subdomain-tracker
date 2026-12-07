@@ -227,12 +227,12 @@
    "host": "connect.pre.dev",
    "status": "ok",
    "url": "https://pre.dev/",
-   "title": "pre.dev | Long Horizon Coding Agent",
+   "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
      "url": "https://pre.dev/",
      "kind": "page",
-     "text": "Pricing"
+     "text": "[pricing]"
     }
    ]
   },
@@ -280,17 +280,12 @@
    "host": "docs.pre.dev",
    "status": "ok",
    "url": "https://docs.pre.dev/overview",
-   "title": "pre.dev documentation - pre.dev",
+   "title": "pre.dev docs - pre.dev",
    "links": [
     {
-     "url": "https://docs.pre.dev/api-reference/ai-gateway.openapi.json",
-     "kind": "file",
-     "text": "AI Gateway"
-    },
-    {
-     "url": "https://docs.pre.dev/api-reference/openapi.json",
-     "kind": "file",
-     "text": "REST API"
+     "url": "https://docs.pre.dev/coding-agent/integrations/env-vars",
+     "kind": "page",
+     "text": "Keys and environment variables"
     },
     {
      "url": "https://docs.pre.dev/coding-agent/plans-and-credits",
@@ -527,12 +522,12 @@
    "host": "pre.dev",
    "status": "ok",
    "url": "https://pre.dev/",
-   "title": "pre.dev | Long Horizon Coding Agent",
+   "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
      "url": "https://pre.dev/",
      "kind": "page",
-     "text": "Pricing"
+     "text": "[pricing]"
     }
    ]
   },
@@ -594,7 +589,7 @@
   {
    "host": "speedread.pre.dev",
    "status": "ok",
-   "url": "http://speedread.pre.dev/",
+   "url": "https://speedread.pre.dev/",
    "title": "SpeedRead \u2014 Read Faster",
    "links": []
   },
@@ -630,12 +625,12 @@
    "host": "try.pre.dev",
    "status": "ok",
    "url": "https://pre.dev/",
-   "title": "pre.dev | Long Horizon Coding Agent",
+   "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
      "url": "https://pre.dev/",
      "kind": "page",
-     "text": "Pricing"
+     "text": "[pricing]"
     }
    ]
   },
@@ -674,12 +669,12 @@
    "host": "www.pre.dev",
    "status": "ok",
    "url": "https://pre.dev/",
-   "title": "pre.dev | Long Horizon Coding Agent",
+   "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
      "url": "https://pre.dev/",
      "kind": "page",
-     "text": "Pricing"
+     "text": "[pricing]"
     }
    ]
   },
