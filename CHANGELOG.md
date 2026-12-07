@@ -2,6 +2,15 @@
 
 ## 2026-12-07
 
+### uber.com
+- aeolian.mx.dev.uber.com (no DNS)
+- charter-dashboard-staging.uber.com (no DNS)
+- dev-emea.uber.com (no DNS)
+- omaha.cfe.uber.com (no DNS)
+- windsor.cfe.uber.com (no DNS)
+
+## 2026-12-07
+
 ### patronus.ai
 - adobe.australiaeast.azure.patronus.ai (209.92.170.55)
 - adobe.canadacentral.azure.patronus.ai (209.92.170.55)
