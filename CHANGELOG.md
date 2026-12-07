@@ -1,5 +1,16 @@
 # New subdomains
 
+## 2026-12-07
+
+### patronus.ai
+- adobe.australiaeast.azure.patronus.ai (209.92.170.55)
+- adobe.canadacentral.azure.patronus.ai (209.92.170.55)
+- adobe.eastus2.azure.patronus.ai (209.92.170.55)
+- adobe.southindia.azure.patronus.ai (209.92.170.55)
+- adobe.switzerlandnorth.azure.patronus.ai (209.92.170.55)
+- adobe.uksouth.azure.patronus.ai (209.92.170.55)
+- adobe.westus3.azure.patronus.ai (209.92.170.55)
+
 ## 2026-12-06
 
 ### mercor.com
