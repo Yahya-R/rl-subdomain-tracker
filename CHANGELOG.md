@@ -2,6 +2,29 @@
 
 ## 2026-12-08
 
+### turing.com
+- db.dev.agios.turing.com (104.21.38.196)
+- gdpval-worker-beta-pr-940.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-943.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-944.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-961.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-962.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-965.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-967.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-972.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-976.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-987.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-999.rd.atlas.turing.com (no DNS)
+- harbor-eval-dispatch-staging.rd.atlas.turing.com (34.36.15.212)
+- harbor-eval-trial-claude-staging.rd.atlas.turing.com (34.36.15.212)
+- harbor-eval-trial-google-staging.rd.atlas.turing.com (34.36.15.212)
+- harbor-eval-trial-openai-staging.rd.atlas.turing.com (34.36.15.212)
+- harbor-eval-trial-xai-staging.rd.atlas.turing.com (34.36.15.212)
+- headcount-staging.turing.com (8.233.226.160)
+- timetracking.stem.turing.com (8.232.157.250)
+
+## 2026-12-08
+
 ### hud.ai
 - forge-api.hud.ai (44.254.153.184)
 
