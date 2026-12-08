@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2026-12-08
+
+### hud.ai
+- forge-api.hud.ai (44.254.153.184)
+
 ## 2026-12-07
 
 ### uber.com
