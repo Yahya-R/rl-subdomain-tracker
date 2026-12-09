@@ -1,5 +1,17 @@
 # New subdomains
 
+## 2026-12-09
+
+### bespokelabs.ai
+- us-central1.judgment.bespokelabs.ai (no DNS)
+
+### turing.com
+- gdpval-worker-beta-pr-1001.rd.atlas.turing.com (no DNS)
+
+### uber.com
+- devopsdev.uber.com (no DNS)
+- smount-coma.mx.dev.uber.com (no DNS)
+
 ## 2026-12-08
 
 ### turing.com
