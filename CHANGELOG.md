@@ -1,5 +1,38 @@
 # New subdomains
 
+## 2026-12-10
+
+### datacurve.ai
+- pr-264.mira-machine.datacurve.ai (104.21.20.75)
+- pr-265.mira-machine.datacurve.ai (172.67.191.226)
+
+### joinhandshake.com
+- hip-console.joinhandshake.com (8.232.75.172)
+- workspace.joinhandshake.com (8.233.202.150)
+
+### micro1.ai
+- api.prod-search.kai.micro1.ai (100.61.248.189)
+- dagster-dev.forms.merit.micro1.ai (3.220.153.253)
+
+### normal.ai
+- pr-12.preview.normal.ai (no DNS)
+- pr-3608.preview.normal.ai (104.26.12.239)
+- pr-3925.preview.normal.ai (no DNS)
+- pr-4051.preview.normal.ai (104.26.13.239)
+- pr-4212.preview.normal.ai (no DNS)
+- pr-4233.preview.normal.ai (no DNS)
+- pr-4242.preview.normal.ai (no DNS)
+- pr-4243.preview.normal.ai (no DNS)
+- pr-4244.preview.normal.ai (no DNS)
+- pr-4245.preview.normal.ai (no DNS)
+- pr-4247.preview.normal.ai (no DNS)
+- preview.normal.ai (104.26.12.239)
+
+### originator.inc
+- enterprise-admin.originator.inc (104.26.9.62)
+- enterprise-console.originator.inc (172.67.75.187)
+- enterprise-mcp.originator.inc (172.67.75.187)
+
 ## 2026-12-09
 
 ### bespokelabs.ai
