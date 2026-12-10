@@ -1,175 +1,175 @@
 {
  "01-02-chore-bump-devdependencies.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-03-fix-tailwind-class-bugs-hidden-by-eslint-disable-comments.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-05-fix-invalid-tailwind-classes-in-elements.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "01-05-fix-more-invalid-tailwind-classes-across-components.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-06-add-llm-proxy-api-key-template-variable.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-06-feat-add-reasoning-effort-parameter-support-for-openai-co.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "01-06-feat-world-bench-improve-trajectory-viewer-and-add-trajec.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "01-06-fix-add-customer-visibility-warning-to-display-task-data.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "01-06-fix-add-descriptions-to-copy-options-in-project-dashboard.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-06-fix-add-tooltip-to-dense-mode-button-explaining-its-purpo.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-06-fix-add-warning-when-multiple-teams-are-required-for-proj.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-06-fix-clarify-gold-standard-display-probability-labels.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-06-fix-show-progress-in-auto-pause-indicator.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-07-refactor-simplify-sidekiq-redis-config-to-use-redis-url.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "01-07-remove-10-more-safe-components-from-react-compiler-ignore.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-07-remove-11-safe-components-from-react-compiler-ignore-list.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-12-upgrade-bundler-to-4-0-3.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "01-13-feat-add-contents-accessor-for-file-upload-template-refer.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "01-14-feat-llm-proxy-add-thinking-budget-override-for-anthropic.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "01-14-upgrade-node-js-to-v24-13-0-lts.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-15-chore-remove-docker-container-validation-item-type.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "01-15-feat-add-s3-storage-option-for-large-free-response-text.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-26-chore-deps-upgrade-graphql-codegen-cli-to-6-1-1.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-28-chore-remove-unnecessary-require-statements.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "01-28-read-ruby-version-from-ruby-version-in-docker-builds.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "01-28-use-bundler-s-native-ruby-file-directive.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "01-30-feat-templateeditor-find-and-replace.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "02-03-add-websocketclientconcern-for-reusable-websocket-connect.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "02-03-feat-world-bench-prefer-project-id-over-task-response-id.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
@@ -625,20 +625,20 @@
  },
  "api-a.beta.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "api-d.beta.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "api-d.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "api-do.beta.surgehq.ai": {
@@ -655,20 +655,20 @@
  },
  "app-canary.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
  "app-llmproxy.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "app.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "apple-custom-tools-context.preview.surgehq.ai": {
@@ -679,7 +679,7 @@
  },
  "arena.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -697,13 +697,13 @@
  },
  "auction-commerce-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "auth-beta.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -721,20 +721,20 @@
  },
  "auth.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
  "beantownglobe-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "bedrock-proxy.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "bet-max-time.preview.surgehq.ai": {
@@ -751,7 +751,7 @@
  },
  "beta-aws.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -763,7 +763,7 @@
  },
  "beta-llmproxy.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
@@ -781,14 +781,14 @@
  },
  "beta.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "beta.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "betazxk.surgehq.ai": {
@@ -991,8 +991,8 @@
  },
  "calendar.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "3.210.225.139",
+  "last_seen": "2026-12-10",
+  "ip": "54.92.182.137",
   "live": true
  },
  "careers.surgehq.ai": {
@@ -1009,43 +1009,43 @@
  },
  "cdn-ag-beta.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "cdn-ag.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "cdn-cc-beta.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "cdn-cc.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "cdn-ift.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "cdn-pa.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
  "cdn-puf.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
@@ -1075,7 +1075,7 @@
  },
  "chez-paul-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
@@ -2347,7 +2347,7 @@
  },
  "demos.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -2377,13 +2377,13 @@
  },
  "drdante-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "embeddings.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "98.84.224.111",
   "live": true
  },
@@ -2413,8 +2413,8 @@
  },
  "familyconnect-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "feat-add-amazon-nova-api-support-via-zebra-proxy.preview.surgehq.ai": {
@@ -2521,7 +2521,7 @@
  },
  "files.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
@@ -2623,8 +2623,8 @@
  },
  "havenmentalhealth-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "header-ui.preview.surgehq.ai": {
@@ -2635,8 +2635,8 @@
  },
  "hellohealth-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "image-workers.preview.surgehq.ai": {
@@ -2683,7 +2683,7 @@
  },
  "jobhub-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
@@ -2731,8 +2731,8 @@
  },
  "manifold.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "18.208.88.157",
+  "last_seen": "2026-12-10",
+  "ip": "98.84.224.111",
   "live": true
  },
  "mattdeshaw-auth-e2e-fix.preview.surgehq.ai": {
@@ -2947,7 +2947,7 @@
  },
  "notebooks.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -2965,8 +2965,8 @@
  },
  "ots.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "216.150.1.129",
+  "last_seen": "2026-12-10",
+  "ip": "216.150.1.193",
   "live": true
  },
  "pgbouncer-monitoring.preview.surgehq.ai": {
@@ -3013,19 +3013,19 @@
  },
  "preview-envs-topic-only.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "preview.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
  "prod-aws.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -3037,7 +3037,7 @@
  },
  "prod-heroku.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -3355,7 +3355,7 @@
  },
  "rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -3811,8 +3811,8 @@
  },
  "setup-previews-workflow.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "sfendell-12490-followup.preview.surgehq.ai": {
@@ -3913,8 +3913,8 @@
  },
  "status.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "stephane-llm-span-per-call.preview.surgehq.ai": {
@@ -3925,8 +3925,8 @@
  },
  "storybook.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "13.32.164.96",
+  "last_seen": "2026-12-10",
+  "ip": "3.162.125.108",
   "live": true
  },
  "style-remove-underline-on-hover-and-update-link-colors.preview.surgehq.ai": {
@@ -3937,13 +3937,13 @@
  },
  "surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "198.202.211.1",
   "live": true
  },
  "t.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "",
   "live": false
  },
@@ -3967,7 +3967,7 @@
  },
  "test-preview-env.preview.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.14.90",
   "live": true
  },
@@ -4021,8 +4021,8 @@
  },
  "thetravelbrand-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.14.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.15.90",
   "live": true
  },
  "timbauman-disablestirrup.preview.surgehq.ai": {
@@ -4093,7 +4093,7 @@
  },
  "udummy-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
@@ -4147,14 +4147,14 @@
  },
  "wahoo-com.rl-env-web.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "104.18.15.90",
   "live": true
  },
  "worker-slack-mcp.beta.surgehq.ai": {
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-08",
-  "ip": "104.18.15.90",
+  "last_seen": "2026-12-10",
+  "ip": "104.18.14.90",
   "live": true
  },
  "www.05-08-chore-gems-vendor-proprietary-sidekiq-gems.preview.surgehq.ai": {
@@ -4387,7 +4387,7 @@
  },
  "www.surgehq.ai": {
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "ip": "198.202.211.1",
   "live": true
  },
