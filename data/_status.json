@@ -19,7 +19,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:08",
+  "last_scan": "2026-12-11T10:34",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -190,10 +190,10 @@
  "aviro.ai": {
   "sources": {
    "crtsh": 7,
-   "certspotter": 7,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 4,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -207,14 +207,16 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:10",
+  "last_scan": "2026-12-11T10:35",
   "failed_sources": [
-   "subdomain_center"
+   "certspotter",
+   "subdomain_center",
+   "wayback"
   ]
  },
  "benchflow.ai": {
   "sources": {
-   "crtsh": 162,
+   "crtsh": 163,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
@@ -232,7 +234,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:11",
+  "last_scan": "2026-12-11T10:35",
   "failed_sources": [
    "certspotter",
    "subdomain_center"
@@ -526,7 +528,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:11",
+  "last_scan": "2026-12-11T10:36",
   "failed_sources": [
    "certspotter",
    "subdomain_center"
@@ -538,7 +540,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 1,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -552,10 +554,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:11",
+  "last_scan": "2026-12-11T10:37",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "exabite.ai": {
@@ -639,7 +642,7 @@
  },
  "gr.inc": {
   "sources": {
-   "crtsh": 13,
+   "crtsh": 14,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
@@ -657,7 +660,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:11",
+  "last_scan": "2026-12-11T10:36",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -711,7 +714,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:07",
+  "last_scan": "2026-12-11T10:34",
   "failed_sources": [
    "certspotter",
    "subdomain_center"
@@ -1037,7 +1040,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 3,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1051,10 +1054,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:09",
+  "last_scan": "2026-12-11T10:34",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "originator.inc": {
@@ -1198,7 +1202,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 6,
+   "wayback": null,
    "rapiddns": 1,
    "c99": 0
   },
@@ -1212,10 +1216,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:10",
+  "last_scan": "2026-12-11T10:35",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "pre.dev": {
@@ -1297,7 +1302,7 @@
  },
  "quesma.com": {
   "sources": {
-   "crtsh": 14,
+   "crtsh": 15,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
@@ -1315,7 +1320,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:07",
+  "last_scan": "2026-12-11T10:33",
   "failed_sources": [
    "certspotter",
    "subdomain_center"
@@ -1327,7 +1332,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 2,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1341,10 +1346,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:10",
+  "last_scan": "2026-12-11T10:35",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "refresh.dev": {
@@ -1666,7 +1672,7 @@
  },
  "uber.com": {
   "sources": {
-   "crtsh": 276,
+   "crtsh": 278,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
@@ -1684,7 +1690,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:06",
+  "last_scan": "2026-12-11T10:33",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
