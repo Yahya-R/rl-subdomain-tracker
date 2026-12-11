@@ -1,5 +1,59 @@
 # New subdomains
 
+## 2026-12-11
+
+### cua.ai
+- billing.staging.cua.ai (32.189.60.4)
+
+### normal.ai
+- kpi.normal.ai (104.26.13.239)
+- pr-2910.preview.normal.ai (104.26.12.239)
+- pr-3990.preview.normal.ai (no DNS)
+- pr-4066.preview.normal.ai (104.26.13.239)
+- pr-4096.preview.normal.ai (104.26.13.239)
+- pr-4136.preview.normal.ai (104.26.12.239)
+- pr-4204.preview.normal.ai (no DNS)
+- pr-4210.preview.normal.ai (no DNS)
+- pr-4253.preview.normal.ai (172.67.73.63)
+- pr-4255.preview.normal.ai (no DNS)
+- pr-4262.preview.normal.ai (no DNS)
+- pr-4277.preview.normal.ai (no DNS)
+- pr-4284.preview.normal.ai (no DNS)
+- pr-4288.preview.normal.ai (no DNS)
+- pr-4300.preview.normal.ai (172.67.73.63)
+- pr-4305.preview.normal.ai (no DNS)
+- pr-4313.preview.normal.ai (104.26.13.239)
+- pr-4320.preview.normal.ai (no DNS)
+- pr-4332.preview.normal.ai (172.67.73.63)
+- pr-4334.preview.normal.ai (no DNS)
+- pr-4343.preview.normal.ai (104.26.13.239)
+- pr-4345.preview.normal.ai (104.26.13.239)
+- pr-4350.preview.normal.ai (no DNS)
+- pr-4351.preview.normal.ai (104.26.13.239)
+- pr-4365.preview.normal.ai (no DNS)
+- pr-4374.preview.normal.ai (no DNS)
+- pr-4379.preview.normal.ai (104.26.12.239)
+- pr-4380.preview.normal.ai (104.26.13.239)
+- pr-4381.preview.normal.ai (no DNS)
+- pr-4384.preview.normal.ai (104.26.13.239)
+- pr-4385.preview.normal.ai (104.26.13.239)
+- pr-4398.preview.normal.ai (172.67.73.63)
+- pr-4409.preview.normal.ai (172.67.73.63)
+- pr-4419.preview.normal.ai (104.26.13.239)
+- pr-4423.preview.normal.ai (104.26.13.239)
+- pr-4426.preview.normal.ai (104.26.12.239)
+- pr-4429.preview.normal.ai (no DNS)
+- pr-4438.preview.normal.ai (104.26.12.239)
+- pr-4441.preview.normal.ai (172.67.73.63)
+- pr-4442.preview.normal.ai (104.26.13.239)
+- pr-4443.preview.normal.ai (104.26.12.239)
+- pr-4444.preview.normal.ai (104.26.12.239)
+
+### originator.inc
+- artifacts-intake.originator.inc (172.67.75.187)
+- foundry.meadow.data.originator.inc (104.26.9.62)
+- ori.meadow.data.originator.inc (104.26.9.62)
+
 ## 2026-12-10
 
 ### datacurve.ai
