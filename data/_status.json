@@ -456,7 +456,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 1,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -470,10 +470,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:55",
+  "last_scan": "2026-12-11T10:22",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "dmodel.ai": {
@@ -561,7 +562,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": null,
+   "wayback": 1,
    "rapiddns": 0,
    "c99": 0
   },
@@ -575,11 +576,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:59",
+  "last_scan": "2026-12-11T10:26",
   "failed_sources": [
    "certspotter",
-   "subdomain_center",
-   "wayback"
+   "subdomain_center"
   ]
  },
  "fleetai.com": {
@@ -628,7 +628,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:56",
+  "last_scan": "2026-12-11T10:23",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -664,7 +664,7 @@
  },
  "halluminate.ai": {
   "sources": {
-   "crtsh": 54,
+   "crtsh": 55,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
@@ -682,7 +682,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:00",
+  "last_scan": "2026-12-11T10:27",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -866,7 +866,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:56",
+  "last_scan": "2026-12-11T10:22",
   "failed_sources": [
    "certspotter",
    "subdomain_center"
@@ -918,7 +918,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:58",
+  "last_scan": "2026-12-11T10:24",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -927,11 +927,11 @@
  },
  "mercor.com": {
   "sources": {
-   "crtsh": 673,
-   "certspotter": 84,
+   "crtsh": 691,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 159,
+   "wayback": null,
    "rapiddns": 3,
    "c99": 0
   },
@@ -945,9 +945,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:57",
+  "last_scan": "2026-12-11T10:23",
   "failed_sources": [
-   "subdomain_center"
+   "certspotter",
+   "subdomain_center",
+   "wayback"
   ]
  },
  "metaphi.ai": {
@@ -1152,7 +1154,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:56",
+  "last_scan": "2026-12-11T10:23",
   "failed_sources": [
    "certspotter",
    "subdomain_center",
@@ -1265,10 +1267,10 @@
  "proximal.ai": {
   "sources": {
    "crtsh": 5,
-   "certspotter": null,
+   "certspotter": 4,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 3,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1282,10 +1284,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T20:00",
+  "last_scan": "2026-12-11T10:27",
   "failed_sources": [
-   "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "quesma.com": {
@@ -1423,7 +1425,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": null,
+   "wayback": 16,
    "rapiddns": 1,
    "c99": 0
   },
@@ -1437,11 +1439,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:59",
+  "last_scan": "2026-12-11T10:26",
   "failed_sources": [
    "certspotter",
-   "subdomain_center",
-   "wayback"
+   "subdomain_center"
   ]
  },
  "snorkel.ai": {
@@ -1450,7 +1451,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 19,
+   "wayback": null,
    "rapiddns": 3,
    "c99": 0
   },
@@ -1464,10 +1465,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:57",
+  "last_scan": "2026-12-11T10:24",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "surgehq.ai": {
@@ -1717,7 +1719,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": null,
-   "wayback": 5,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1731,10 +1733,11 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-10T19:59",
+  "last_scan": "2026-12-11T10:26",
   "failed_sources": [
    "certspotter",
-   "subdomain_center"
+   "subdomain_center",
+   "wayback"
   ]
  },
  "vetto.ai": {
