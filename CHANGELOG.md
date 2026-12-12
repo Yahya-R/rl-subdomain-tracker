@@ -1,5 +1,11 @@
 # New subdomains
 
+## 2026-12-12
+
+### fleetai.com
+- api.staging.experts.fleetai.com (184.195.205.35)
+- staging.experts.fleetai.com (184.195.205.35)
+
 ## 2026-12-11
 
 ### cua.ai
