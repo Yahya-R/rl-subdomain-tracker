@@ -486,9 +486,9 @@
  "edotenv.com": {
   "sources": {
    "crtsh": 1,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": null,
+   "certspotter": 1,
+   "hackertarget": 1,
+   "subdomain_center": 0,
    "wayback": 1,
    "rapiddns": 0,
    "c99": 0
@@ -503,18 +503,15 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-11T10:36",
-  "failed_sources": [
-   "certspotter",
-   "subdomain_center"
-  ]
+  "last_scan": "2026-12-13T00:07",
+  "failed_sources": []
  },
  "emulated.so": {
   "sources": {
    "crtsh": 3,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": null,
+   "certspotter": 3,
+   "hackertarget": 3,
+   "subdomain_center": 0,
    "wayback": null,
    "rapiddns": 0,
    "c99": 0
@@ -529,10 +526,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-11T10:37",
+  "last_scan": "2026-12-13T00:09",
   "failed_sources": [
-   "certspotter",
-   "subdomain_center",
    "wayback"
   ]
  },
@@ -615,10 +610,10 @@
  "gr.inc": {
   "sources": {
    "crtsh": 14,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": null,
-   "wayback": null,
+   "certspotter": 23,
+   "hackertarget": 21,
+   "subdomain_center": 4,
+   "wayback": 3,
    "rapiddns": 0,
    "c99": 0
   },
@@ -632,12 +627,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-11T10:36",
-  "failed_sources": [
-   "certspotter",
-   "subdomain_center",
-   "wayback"
-  ]
+  "last_scan": "2026-12-13T00:07",
+  "failed_sources": []
  },
  "halluminate.ai": {
   "sources": {
@@ -695,10 +686,10 @@
  "hud.ai": {
   "sources": {
    "crtsh": 44,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": null,
-   "wayback": null,
+   "certspotter": 31,
+   "hackertarget": 39,
+   "subdomain_center": 34,
+   "wayback": 9,
    "rapiddns": 6,
    "c99": 0
   },
@@ -712,12 +703,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-11T10:37",
-  "failed_sources": [
-   "certspotter",
-   "subdomain_center",
-   "wayback"
-  ]
+  "last_scan": "2026-12-13T00:10",
+  "failed_sources": []
  },
  "idler.ai": {
   "sources": {
@@ -844,10 +831,10 @@
  "markovstudios.com": {
   "sources": {
    "crtsh": 6,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": null,
-   "wayback": 3,
+   "certspotter": 5,
+   "hackertarget": 4,
+   "subdomain_center": 2,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -861,10 +848,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-11T10:38",
+  "last_scan": "2026-12-13T00:10",
   "failed_sources": [
-   "certspotter",
-   "subdomain_center"
+   "wayback"
   ]
  },
  "mechanize.work": {
