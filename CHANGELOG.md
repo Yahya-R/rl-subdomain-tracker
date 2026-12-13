@@ -2,6 +2,25 @@
 
 ## 2026-12-13
 
+### afterquery.com
+- accounts.services.afterquery.com (104.18.34.146)
+- clerk.services.afterquery.com (104.18.34.146)
+- mask.internal.afterquery.com (no DNS)
+
+### datacurve.ai
+- foundry-use1.datacurve.ai (172.67.191.226)
+- foundry-usw2.datacurve.ai (172.67.191.226)
+
+### dmodel.ai
+- catalog.dmodel.ai (3.149.17.237)
+
+### scale.com
+- acme-poc.corp.scale.com (54.200.135.122)
+- agent-relay-slingbots-dev-events.scale.com (172.64.146.61)
+- corp.scale.com (192.0.2.1)
+
+## 2026-12-13
+
 ### gr.inc
 - infer.crusoe.gr.inc (216.86.170.38)
 - prom.crusoe.gr.inc (216.86.170.38)
