@@ -1,5 +1,21 @@
 # New subdomains
 
+## 2026-12-13
+
+### gr.inc
+- infer.crusoe.gr.inc (216.86.170.38)
+- prom.crusoe.gr.inc (216.86.170.38)
+
+### normal.ai
+- pr-2477.preview.normal.ai (172.67.73.63)
+- pr-3907.preview.normal.ai (104.26.13.239)
+
+### patronus.ai
+- qc.falcon.rl.patronus.ai (54.236.97.114)
+
+### vetto.ai
+- offsite2026.vetto.ai (76.76.21.93)
+
 ## 2026-12-12
 
 ### fleetai.com
