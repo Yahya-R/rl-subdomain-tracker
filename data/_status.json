@@ -924,7 +924,7 @@
  },
  "micro1.ai": {
   "sources": {
-   "crtsh": 238,
+   "crtsh": null,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 146,
@@ -942,9 +942,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-13T13:59",
+  "last_scan": "2026-12-14T06:54",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "crtsh"
   ]
  },
  "normal.ai": {

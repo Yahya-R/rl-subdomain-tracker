@@ -1,5 +1,19 @@
 # New subdomains
 
+## 2026-12-14
+
+### deeptune.ai
+- code.deeptune.ai (104.21.45.24)
+
+### tastelabs.com
+- design-system.tastelabs.com (136.68.239.207)
+- review-gate.cf.tastelabs.com (172.66.152.147)
+- sts.cf.tastelabs.com (104.20.16.112)
+
+### uber.com
+- bastion01-dca8o.prod.uber.com (no DNS)
+- umitvag1c.dev.uber.com (no DNS)
+
 ## 2026-12-13
 
 ### afterquery.com
