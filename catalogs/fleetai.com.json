@@ -1,6 +1,6 @@
 {
  "domain": "fleetai.com",
- "live_hosts": 32,
+ "live_hosts": 34,
  "pages": [
   {
    "host": "admin.fleet-platform.fleetai.com",
@@ -23,8 +23,26 @@
    "status": "no response"
   },
   {
-   "host": "app-explorer.fleet-platform.fleetai.com",
+   "host": "api.staging.experts.fleetai.com",
    "status": "no response"
+  },
+  {
+   "host": "app-explorer.fleet-platform.fleetai.com",
+   "status": "ok",
+   "url": "https://fleet.ai/login?next=%2Fauth%2Ffactory%2Fauthorize%3Fstate%3DBXcyViMB6rzOcdyJfjFL5qLzREqSrLxmn5YNPydrc3g%26code_challenge%3DAUw3RfYQY9eC9IksTmnna3cDaRcaF3sm75Ii-q2hAyA",
+   "title": "Sign in",
+   "links": [
+    {
+     "url": "https://fleet.ai/benchmarks",
+     "kind": "page",
+     "text": "Explore our latest benchmarksLatest benchmarksLearn more"
+    },
+    {
+     "url": "https://fleet.ai/datasets",
+     "kind": "page",
+     "text": "Datasets4"
+    }
+   ]
   },
   {
    "host": "app.fleetai.com",
@@ -62,8 +80,8 @@
   {
    "host": "collector.fleetai.com",
    "status": "ok",
-   "url": "https://collector.fleetai.com/",
-   "title": "Coming soon \u00b7 Fleet",
+   "url": "https://data.fleet.ai/",
+   "title": "Review data \u00b7 Fleet",
    "links": []
   },
   {
@@ -134,6 +152,10 @@
    "url": "https://security.fleetai.com/",
    "title": "Fleet AI, Inc. Trust Center",
    "links": []
+  },
+  {
+   "host": "staging.experts.fleetai.com",
+   "status": "no response"
   },
   {
    "host": "staging.fleetai.com",

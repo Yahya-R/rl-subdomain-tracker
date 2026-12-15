@@ -1,6 +1,6 @@
 {
  "domain": "vetto.ai",
- "live_hosts": 95,
+ "live_hosts": 96,
  "pages": [
   {
    "host": "anetto.vetto.ai",
@@ -258,6 +258,13 @@
    "status": "no response"
   },
   {
+   "host": "offsite2026.vetto.ai",
+   "status": "ok",
+   "url": "https://work.vetto.ai/login?returnUrl=https%3A%2F%2Foffsite2026.vetto.ai%2F",
+   "title": "Vetto",
+   "links": []
+  },
+  {
    "host": "onyx.vetto.ai",
    "status": "ok",
    "url": "https://onyx.vetto.ai/",
@@ -342,14 +349,14 @@
   {
    "host": "sandbox.arena.vetto.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsandbox.arena.vetto.ai%252F%26nonce%3D1bd6dcbfc0ef62f25cd1819d766369e5cf63e154deadf8fc0ab5fe3ae6b21005",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsandbox.arena.vetto.ai%252F%26nonce%3D82ee405893cac59b1c357ccf8b428d9ac6c708ccee818e9407b7ef5669d7db22",
    "title": "Login \u2013 Vercel",
    "links": []
   },
   {
    "host": "sandbox.atlas.vetto.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsandbox.atlas.vetto.ai%252F%26nonce%3Debea7c54e75d016f84b56166aee669b52750bf2d453768b7c309cd2aad881a7e",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsandbox.atlas.vetto.ai%252F%26nonce%3D2126deb581d3198b4c905da6740ff2d3e046aa6897c35b89e069b84edea27651",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -440,13 +447,23 @@
   {
    "host": "vetto.ai",
    "status": "ok",
-   "url": "https://vetto.ai/companies/",
+   "url": "https://vetto.ai/",
    "title": "Vetto \u2014 Data is an interface",
    "links": [
     {
-     "url": "https://vetto.ai/companies/leaderboards/",
+     "url": "https://vetto.ai/blog/",
      "kind": "page",
-     "text": "leaderboards"
+     "text": "All posts and leaderboards"
+    },
+    {
+     "url": "https://vetto.ai/blog/hard-fair-valid-benchmarks/",
+     "kind": "page",
+     "text": "The Difficulty of Creating Hard, Fair, and Valid Benchmarks"
+    },
+    {
+     "url": "https://vetto.ai/leaderboards/",
+     "kind": "page",
+     "text": "Leaderboards"
     }
    ]
   },
@@ -491,52 +508,62 @@
   {
    "host": "www.vetto.ai",
    "status": "ok",
-   "url": "https://vetto.ai/companies/",
+   "url": "https://vetto.ai/",
    "title": "Vetto \u2014 Data is an interface",
    "links": [
     {
-     "url": "https://vetto.ai/companies/leaderboards/",
+     "url": "https://vetto.ai/blog/",
      "kind": "page",
-     "text": "leaderboards"
+     "text": "All posts and leaderboards"
+    },
+    {
+     "url": "https://vetto.ai/blog/hard-fair-valid-benchmarks/",
+     "kind": "page",
+     "text": "The Difficulty of Creating Hard, Fair, and Valid Benchmarks"
+    },
+    {
+     "url": "https://vetto.ai/leaderboards/",
+     "kind": "page",
+     "text": "Leaderboards"
     }
    ]
   }
  ],
  "sitemap_hits": [
   {
-   "url": "https://vetto.ai/companies/hard-fair-valid-benchmarks/",
+   "url": "https://vetto.ai/blog/hard-fair-valid-benchmarks/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-gullibench/",
+   "url": "https://vetto.ai/leaderboards/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-plot-twist-bench/",
+   "url": "https://vetto.ai/leaderboards/gullibench/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-programbench-vetted/",
+   "url": "https://vetto.ai/leaderboards/plot-twist-bench/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-slopcode-vetted/",
+   "url": "https://vetto.ai/leaderboards/programbench-vetted/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-terminal-tasks-v2/",
+   "url": "https://vetto.ai/leaderboards/slopcode-vetted/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-terminal-tasks/",
+   "url": "https://vetto.ai/leaderboards/terminal-tasks-v2/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboard-vetto-science-bench/",
+   "url": "https://vetto.ai/leaderboards/terminal-tasks/",
    "kind": "page"
   },
   {
-   "url": "https://vetto.ai/companies/leaderboards/",
+   "url": "https://vetto.ai/leaderboards/vetto-science-bench/",
    "kind": "page"
   }
  ]

@@ -1,7 +1,25 @@
 {
  "domain": "dmodel.ai",
- "live_hosts": 3,
+ "live_hosts": 4,
  "pages": [
+  {
+   "host": "catalog.dmodel.ai",
+   "status": "ok",
+   "url": "https://catalog.dmodel.ai/",
+   "title": "Off-the-Shelf Catalog \u00b7 dmodel",
+   "links": [
+    {
+     "url": "https://catalog.dmodel.ai/",
+     "kind": "page",
+     "text": "dmodelOff-the-Shelf"
+    },
+    {
+     "url": "https://catalog.dmodel.ai/login",
+     "kind": "page",
+     "text": "Log in"
+    }
+   ]
+  },
   {
    "host": "dmodel.ai",
    "status": "ok",
@@ -11,10 +29,7 @@
   },
   {
    "host": "fleet.dmodel.ai",
-   "status": "ok",
-   "url": "https://fleet.dmodel.ai/",
-   "title": "Fleet",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "www.dmodel.ai",

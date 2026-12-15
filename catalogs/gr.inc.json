@@ -1,6 +1,6 @@
 {
  "domain": "gr.inc",
- "live_hosts": 21,
+ "live_hosts": 23,
  "pages": [
   {
    "host": "api.gr.inc",
@@ -59,6 +59,10 @@
    "status": "no response"
   },
   {
+   "host": "infer.crusoe.gr.inc",
+   "status": "no response"
+  },
+  {
    "host": "infer.gr.inc",
    "status": "no response"
   },
@@ -72,6 +76,10 @@
   },
   {
    "host": "pretraining-data.gr.inc",
+   "status": "no response"
+  },
+  {
+   "host": "prom.crusoe.gr.inc",
    "status": "no response"
   },
   {

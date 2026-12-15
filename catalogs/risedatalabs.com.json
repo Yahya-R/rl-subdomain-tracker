@@ -105,7 +105,7 @@
   {
    "host": "experts.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3D48abf58737bf70dd8c13650e5c3ee3ebfa670b6e966fe2f381e5732c1428a5a8",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3D53f93e3b0a159c107f7b818ac53e3a90f33e3382483a0902a000fb4c0c281547",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -154,13 +154,18 @@
      "url": "https://risedatalabs.com/products/tool-calling-rl-environments",
      "kind": "page",
      "text": "Explore RL environments"
+    },
+    {
+     "url": "https://www.kaggle.com/benchmarks/rise-data-labs/ai-slop-slides/arena",
+     "kind": "page",
+     "text": "Cast your vote on Kaggle (opens in a new tab)"
     }
    ]
   },
   {
    "host": "staging-annotations.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D1779aa4f919e185d8415c87309a7c806dbbb26d27152f6ad5b66e90e5d3e888f",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D68ccc2055aac9b20204ecb915b708ed3be274ef28f9950bb46433244a3858709",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -174,7 +179,7 @@
   {
    "host": "staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3Dcc7d17fe7a8b787b0ad2a6c55d22a5e7eafd9aabb8704e03dcaee078f95ddce5",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3Decdae48e2328829790f3a4180a48c2ad1e37be4f45ead1ea1eb6d0c135e56169",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -195,7 +200,7 @@
   {
    "host": "team.staging.risedatalabs.com",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3Da4d24696529fc3067219552c54c7b9ac4a097b92f24c57c2c010352a0c710565",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3D23554ec8f4edee22480e8c98af0676f33deb4067d3430a91b0fc946ef68f6b81",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -223,6 +228,11 @@
      "url": "https://risedatalabs.com/products/tool-calling-rl-environments",
      "kind": "page",
      "text": "Explore RL environments"
+    },
+    {
+     "url": "https://www.kaggle.com/benchmarks/rise-data-labs/ai-slop-slides/arena",
+     "kind": "page",
+     "text": "Cast your vote on Kaggle (opens in a new tab)"
     }
    ]
   },

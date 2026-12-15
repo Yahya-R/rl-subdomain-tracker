@@ -1,6 +1,6 @@
 {
  "domain": "hud.ai",
- "live_hosts": 37,
+ "live_hosts": 34,
  "pages": [
   {
    "host": "accounts.hud.ai",
@@ -9,25 +9,27 @@
   {
    "host": "admin.beta.hud.ai",
    "status": "ok",
-   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=354afc177f4ef1ab654ecd438645312fb3a9f608b3e62c684248d771605441d9213d98074624ef70e44a3092cdf489d5e2d48d89edd1cbd8e51c4bf3ca603bf94e119d575f3876a2d5fba5ff6277b7fec44441fa010147a9d322fa3db2259dab08a8eccc6a3306fd112d3a738cd5395592050f76b3578914ebd2fee81ec972bf3c1b32ea104bd213bb30298e6fe232b31f9dd55844d2a82a7654ac1d4b4907140807f37f9350f67cea89796ba89d25ccf48c9a3c3fae0a02d86dfcb22418b5401a9700a5db99b61fb4044c59615e18a0c940ddd15c8df414ecdd0766c0537b654c147ec16849fe148c8dc04a80eae5677d5c7d1df7ff297a063820a7dca398a02b4de30bfb627374ed8456d1ede1611946290999620394b724d9bee3bd812fbbc981c720f3b5b261d084f445593b0444bb979203f43202739aafd5a0656e473168b6cb9fee6b8a8a9239e7e5a477dfe31767a02a1a111afefe7b7b3922bedcc7e14214e69683a58d96355865af572f4995791376",
-   "title": "",
+   "url": "https://www.hud.ai/sign-in?redirect_url=https%3A%2F%2Fadmin.beta.hud.ai%2F",
+   "title": "Sign in | HUD",
    "links": []
   },
   {
    "host": "admin.hud.ai",
    "status": "ok",
-   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=9855c777595027319c1e64bb016397781ede28c67548053949e9adb5f07c04d1cebb6ed4dec2bc8b69166348e16eea8c436b7e308df31b15c62d7cc573d8daf74d5d13d60e0cec181cedd39eb64faf146850dcd922639e5ec4e3a2152027ca1db8a7a3ff5c2f42c443000ee0697d71cf46fa907c6ef2de52d1378f3af2a17000ca98e80103c13684b7d9dadc1519716acbba7125fe73983b9d1a4a67fa297694b90353f326cf1a2360e8671512aee93b3931759c65c49386e0f6ee18f3180f4ad807b298b77ec01aad03f9f5b71dfd66a5cca5f2e4844b0bc60712a9054abdb11ba5193ff2f9076296236ab7fed84533c08da5250a6c40576f124224b9c899a519b85fd520b109d30b4004b7bcf2e8f81ffcace40ebb728383f41bb64ea8fcfc0d8f882a36a498928dfda58062c8e69ef702f048aff174e80c27f8a69012817b5745c3f538d6e85e774856ef2d3487c5e4b342fe553909c53ea9b7a2b769688866c26ee16510aab396e575e8d6c75b",
-   "title": "",
-   "links": []
-  },
-  {
-   "host": "admin.legacy.hud.ai",
-   "status": "no response"
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/admin.hud.ai?kid=5fe6f8ca3d4824c291c6a9d47b60aeb874cb75dd41bfd596105b8e747b859437&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjVmZTZmOGNhM2Q0ODI0YzI5MWM2YTlkNDdiNjBhZWI4NzRjYjc1ZGQ0MWJmZDU5NjEwNWI4ZTc0N2I4NTk0MzciLCJob3N0bmFtZSI6ImFkbWluLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3MzAzMTU2LCJuYmYiOjE3OTczMDI4NTYsImlhdCI6MTc5NzMwMjg1NiwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6ImZhOTFiNTQyN2E2OTUzMWZiYzY4NGU1OTQ4ZjhkMjk3ZTQ0NDNkNmJhN2I0YTZkYTVmMWI1MGM5YzIxOWIyZjEifQ.g8fKUQHP8Ynzlr1WVCV627sivNsAUBo9rS41SbVKvuxXgLBx7FT1gXCthsPIIuvYUdLj_DN7BGW2ggRkQ5pyiLuvAhKY8NKCyVSk-E1QzeSdZU1SsV5mIoOKrRNsKwqMRX-mxEYksZUJ0L1M59IsYRThobzk4xAiK_phci8nVFY08NUY4Yq6IdOnQZVUTXLOQUdoJkWe0GwpfZOzBZn36dx1Egqgxk8yqsTS8bQhMYzbAD_BB05DKWIbmnYqhccjkTtTv70OZF_ZhbEFZOSOxioscfdt6jgM9NPMBt2RNJnTfokB31lU3Bej4e_sbR2BeoVmuk8NZyuXdq99EsPszQ&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
+   "links": [
+    {
+     "url": "https://accounts.google.com/o/oauth2/auth?client_id=68733786766-vdthm5agoig552fhuf7uvvr725pu9htf.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fhud-evals.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=f1ad96a228e8d7c113ca217c1ed52378ddc2e5b02ba12a484db0bc94feafd274.JTdCJTIyaWF0JTIyJTNBMTc5NzMwMjg1NiUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJodWQtZXZhbHMuY2xvdWRmbGFyZWFjY2Vzcy5jb20lMjIlMkMlMjJob3N0bmFtZSUyMiUzQSUyMmFkbWluLmh1ZC5haSUyMiUyQyUyMnJlZGlyZWN0VVJMJTIyJTNBJTIyJTJGJTIyJTJDJTIyYXVkJTIyJTNBJTIyNWZlNmY4Y2EzZDQ4MjRjMjkxYzZhOWQ0N2I2MGFlYjg3NGNiNzVkZDQxYmZkNTk2MTA1YjhlNzQ3Yjg1OTQzNyUyMiUyQyUyMmlzU2FtZVNpdGVOb25lQ29tcGF0aWJsZSUyMiUzQXRydWUlMkMlMjJpc0lEUFRlc3QlMjIlM0FmYWxzZSUyQyUyMmlzUmVmcmVzaCUyMiUzQWZhbHNlJTJDJTIybm9uY2UlMjIlM0ElMjJuNFpONkE1dVh2NnE0STl4ZiUyMiUyQyUyMmlkcElkJTIyJTNBJTIyMDU3NjMxYTgtOGMzOC00ZDdhLTk2YzUtNTBhZDMyZTc5ZmRiJTIyJTJDJTIyc2VydmljZV90b2tlbl9zdGF0dXMlMjIlM0FmYWxzZSUyQyUyMmF1dGhfc3RhdHVzJTIyJTNBJTIyTk9ORSUyMiUyQyUyMmlzX3dhcnAlMjIlM0FmYWxzZSUyQyUyMmlzX2dhdGV3YXklMjIlM0FmYWxzZSUyQyUyMm10bHNfYXV0aCUyMiUzQSU3QiUyMmNlcnRfaXNzdWVyX2RuJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9zZXJpYWwlMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X2lzc3Vlcl9za2klMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X3ByZXNlbnRlZCUyMiUzQWZhbHNlJTJDJTIyY29tbW9uX25hbWUlMjIlM0ElMjIlMjIlMkMlMjJhdXRoX3N0YXR1cyUyMiUzQSUyMk5PTkUlMjIlN0QlMkMlMjJhcHBTZXNzaW9uSGFzaCUyMiUzQSUyMmZhOTFiNTQyN2E2OTUzMWZiYzY4NGU1OTQ4ZjhkMjk3ZTQ0NDNkNmJhN2I0YTZkYTVmMWI1MGM5YzIxOWIyZjElMjIlMkMlMjJhdHRlbXB0SWQlMjIlM0ElMjJlYzcwNDQ5ZC01NzhmLTRhNzUtOTZiYS00MTA5ODc0MmM0ZDklMjIlMkMlMjJhdHRlbXB0UmVwcm9tcHQlMjIlM0FmYWxzZSU3RA%253D%253D&scope=email+profile+openid",
+     "kind": "page",
+     "text": "Google \u30fb Use hud.ai email only"
+    }
+   ]
   },
   {
    "host": "admin.staging.hud.ai",
    "status": "ok",
-   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=7f2238953bfe6f4921ec752427dd5f36ace29206ee2c8d8c1ee6d911db16ff6d499d2696669661d0184f8e20beb3973e90263556f67f73a04282ac3671e6ccab8562f3d8c3517e3fe18980f268093f64a8421c563173b61331a684ab2bdf11e99fb394e906b99a3c3b57cd56bf0294ed1f0a2919e0a0ea94b5fb1e6a5ae24abbf70e9d0491391412cd47bcb6a837a5bea4d1f43a02a84ef1bf0fcd303439c1b83dafe1abde3a5401a8df786c2c4fa173314eabe5df1640c4aa01f7aa5e9d8af3a1d50c8dd55b6d1d2a6ea167eb13d11b6b0d1d0a5ab0fd71fe4dbefd8d139df4f58aafb394a241be102e85eb0f3aa34e71721737cec5164f86a772ba822b6773830246cd6e1059a391aa0adb0a0f534bdef448cc55fd0c2391baf95f0e1b41965ea4f26c7bab8244e39899df3e15eb33253db2f9c6fe2229ba3bc066bcdde451e48b0f490c5c265e8e046429de14a9802dc7d2a9e7d87f588402c25f879290368736eeef93edaaf690efe6da40797403a374a64fc5d8a9",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=3061dd17f94ed68d8d19f5e3d1ed7a046daf406429ef4fcab2f218360a0ce9ab872f746cf286fe62985206574c930cc7ad2469631d593f588dc5656429281475647679087d8d4447e1692e47ee867f00329cc60b4269901c4e80ac6dbca175dd32a6ca6720769e5490e7abe2a2d3cc308f071d060aecebe9316428dd8981fe22ac1b00be823895458398c793597a1702ed1c68aa42e85bacdb5f1817bb845ad05fc040d38bc4432944148305c4b12a1814203332c2f487c2ca0d850f4b0be5f640284e83e59a4c17b30821a5ab8ea375467b2b952a5a65f486213c99aa4e81f80107b1dbd4814f4d0e8abb1ca8f72122b9be9861a422fc1509ed57a548b5febdeec18e1798a129b4c9a1a0d3470cdf83328c9c74705f0eeb39094bec72c73a18e73772768d8c685958e8ecf41a588f7e322b9cbf0c3309c9c1ce1bf0eac1eef7b89e907d7c932220a2037b8d0379bc31cce2e72ce325930b74fe526f06b3fa39e230044a50509c0c6a0bce219c1edf1b6a4283a2347641",
    "title": "",
    "links": []
   },
@@ -48,11 +50,31 @@
   },
   {
    "host": "beta.hud.ai",
-   "status": "no response"
-  },
-  {
-   "host": "clerk.beta.hud.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://beta.hud.ai/",
+   "title": "HUD \u2014 The art of dataGitHubXDiscord",
+   "links": [
+    {
+     "url": "https://beta.hud.ai/environments",
+     "kind": "page",
+     "text": "Environments"
+    },
+    {
+     "url": "https://github.com/hud-evals/hud-python",
+     "kind": "hosted",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://www.linkedin.com/company/hud-evals/",
+     "kind": "page",
+     "text": ""
+    },
+    {
+     "url": "https://x.com/hud_evals",
+     "kind": "page",
+     "text": "X"
+    }
+   ]
   },
   {
    "host": "clerk.hud.ai",
@@ -82,9 +104,15 @@
   {
    "host": "dir.hud.ai",
    "status": "ok",
-   "url": "https://dir.hud.ai/sign-in",
-   "title": "Sign in \u00b7 HUD Directory",
-   "links": []
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/dir.hud.ai?kid=06820ded7180498764cc746e4caed31b40ee983ca398986e9a953e4913abd70c&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjA2ODIwZGVkNzE4MDQ5ODc2NGNjNzQ2ZTRjYWVkMzFiNDBlZTk4M2NhMzk4OTg2ZTlhOTUzZTQ5MTNhYmQ3MGMiLCJob3N0bmFtZSI6ImRpci5odWQuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5NzMwMzE1NiwibmJmIjoxNzk3MzAyODU2LCJpYXQiOjE3OTczMDI4NTYsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiIzNWQzNGEzMmExNmUwMWE5ZDcxNDY1MzAwNDViODRkNmY0Zjc5MWFkNzJmYTFlZWRiOWU2OTYxMzBmOWQ5MDhlIn0.RBOegWzdVMBIlVGE02-jrJVsgT6cDRYBVPzWZTs37uIxi8VR6-i_EEWce6BElojxiMmNlzN7ibOxpu3swOkSEbXexNuT4sXAIy2Zic637Yytf5MocD4JnllYoOPxiFCjqSuDnu07EZlym1Tok9e0FbyGak49soL_TG7syKarC-9Oy6N5yIIklcnb34mec25b1MyOelqb1YEcCV76JaxhgquB0ffYmd0J1z4pA_0QhJFk1nYY2TYo9RvjbapRGRRiYK9NtMQcfwOLf1_MlFgKPDIInWbGQX1HOZgzjNQnbDunVFCqBToKGmbTMaMkmNd6o0mX2AjAsXSyzHjxzzkTLg&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
+   "links": [
+    {
+     "url": "https://accounts.google.com/o/oauth2/auth?client_id=68733786766-vdthm5agoig552fhuf7uvvr725pu9htf.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fhud-evals.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=93a9c5eb29a418390f28c500e0295d8e02663ec17c8f5f840191d40a53a471fc.JTdCJTIyaWF0JTIyJTNBMTc5NzMwMjg1NyUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJodWQtZXZhbHMuY2xvdWRmbGFyZWFjY2Vzcy5jb20lMjIlMkMlMjJob3N0bmFtZSUyMiUzQSUyMmRpci5odWQuYWklMjIlMkMlMjJyZWRpcmVjdFVSTCUyMiUzQSUyMiUyRiUyMiUyQyUyMmF1ZCUyMiUzQSUyMjA2ODIwZGVkNzE4MDQ5ODc2NGNjNzQ2ZTRjYWVkMzFiNDBlZTk4M2NhMzk4OTg2ZTlhOTUzZTQ5MTNhYmQ3MGMlMjIlMkMlMjJpc1NhbWVTaXRlTm9uZUNvbXBhdGlibGUlMjIlM0F0cnVlJTJDJTIyaXNJRFBUZXN0JTIyJTNBZmFsc2UlMkMlMjJpc1JlZnJlc2glMjIlM0FmYWxzZSUyQyUyMm5vbmNlJTIyJTNBJTIybmNId3dhOWVMODRWdTJjVnElMjIlMkMlMjJpZHBJZCUyMiUzQSUyMjA1NzYzMWE4LThjMzgtNGQ3YS05NmM1LTUwYWQzMmU3OWZkYiUyMiUyQyUyMnNlcnZpY2VfdG9rZW5fc3RhdHVzJTIyJTNBZmFsc2UlMkMlMjJhdXRoX3N0YXR1cyUyMiUzQSUyMk5PTkUlMjIlMkMlMjJpc193YXJwJTIyJTNBZmFsc2UlMkMlMjJpc19nYXRld2F5JTIyJTNBZmFsc2UlMkMlMjJtdGxzX2F1dGglMjIlM0ElN0IlMjJjZXJ0X2lzc3Vlcl9kbiUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfc2VyaWFsJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9pc3N1ZXJfc2tpJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9wcmVzZW50ZWQlMjIlM0FmYWxzZSUyQyUyMmNvbW1vbl9uYW1lJTIyJTNBJTIyJTIyJTJDJTIyYXV0aF9zdGF0dXMlMjIlM0ElMjJOT05FJTIyJTdEJTJDJTIyYXBwU2Vzc2lvbkhhc2glMjIlM0ElMjIzNWQzNGEzMmExNmUwMWE5ZDcxNDY1MzAwNDViODRkNmY0Zjc5MWFkNzJmYTFlZWRiOWU2OTYxMzBmOWQ5MDhlJTIyJTJDJTIyYXR0ZW1wdElkJTIyJTNBJTIyZDRkMTllMjMtMGYwNy00Y2Y4LWExNTktNjczOWMxN2QyZGUxJTIyJTJDJTIyYXR0ZW1wdFJlcHJvbXB0JTIyJTNBZmFsc2UlN0Q%253D&scope=email+profile+openid",
+     "kind": "page",
+     "text": "Google \u30fb Use hud.ai email only"
+    }
+   ]
   },
   {
    "host": "docs.hud.ai",
@@ -146,23 +174,28 @@
    ]
   },
   {
+   "host": "forge-api.hud.ai",
+   "status": "no response"
+  },
+  {
    "host": "forge.hud.ai",
    "status": "ok",
-   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=d03a82ce7e117cc585718e4b4e32ebef9580a0617e904b68471411d55eae8345d9a745cb4d55c6fbe9aec01f35958c35484ea82600b79fced5a5481bd438ca628f221416f57d5f20b463f229d698b08912199f16a66fb0161cd12dbcfd12678f0fe5158ff959c7b3ff3961c4bf671b35db06681ac071957d2677cb46954eb550270c679f4cd93e35c276cb38d4256d0659ac965f054b9025253be5624f8d55ed86254fa0c10af9a0cd01a15ce1403ab1f8a4442d9284c5ab4394470e0f661063d4ddef909b6f6c9ff1a917f10725c5446c8cf9251216be00ec4b28da532e0c18342e4175189593ab1ef12b92be9c3ebff7a66c41782c28bcbe3ceee2879d357b50b1da4c7b8e11409675aa3e3ca8c2b2452aa68e9ce6f497a64fb50c140a467c296f63ade90ca4874728aec7509cb23130ea0bb187fcd8a713940253636e37bf188574c0994fb69b78040376ffdf5abb0bd5035757f871b4975674345a46b449954632a9da0cf035bb51db9a2037a0",
-   "title": "",
-   "links": []
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/forge.hud.ai?kid=ede552ffa4ea2ca89faae21654989f0870795d4238dd4b339499b64ba0c95e0b&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImVkZTU1MmZmYTRlYTJjYTg5ZmFhZTIxNjU0OTg5ZjA4NzA3OTVkNDIzOGRkNGIzMzk0OTliNjRiYTBjOTVlMGIiLCJob3N0bmFtZSI6ImZvcmdlLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3MzAzMTU3LCJuYmYiOjE3OTczMDI4NTcsImlhdCI6MTc5NzMwMjg1NywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjkwOTc2NGVkYTg1Yzc2MGIxZDA0YmM0YTcyNzIxOTUyNTM0Y2NiYzEzYmY0ZjRiNTc5ZWU3MDRmMjY4M2ZhNDAifQ.Plcno66IvcT7AtxCye9pbf28siQZTcL9_62_1CJOtix4l5lQTyJVl62KOpJ7Kf4btiXB38u6cu3FFWGjKhLtJmV6JXjfLB_w5bDifZosydOTa8k1ULT8rL1TumGTryBIr6TipMLKCe6H90BIq3XDXs5UXGAFHoCXinFcIiH5mlgTmaBj7eHrw9hM8jbWUNvAcNeSAfTZhhT5LkIJDzEaROEnE4IQngaqVjGzatweRzRWQ80fUjRIu7oBbw4cn8fTAeGxhqDZmMjJA5E6c41FDQ3mp2Fw5obYC-cfCbIU3-ecVQbAVbtzQPsvmtpOmyvU4E9aW8HeLtAOyThAXloEMg&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
+   "links": [
+    {
+     "url": "https://accounts.google.com/o/oauth2/auth?client_id=68733786766-vdthm5agoig552fhuf7uvvr725pu9htf.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fhud-evals.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=ded3db1440adae17a7f39d47437aeded6d676ea97e3ba845952fbf99764f135c.JTdCJTIyaWF0JTIyJTNBMTc5NzMwMjg1OCUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJodWQtZXZhbHMuY2xvdWRmbGFyZWFjY2Vzcy5jb20lMjIlMkMlMjJob3N0bmFtZSUyMiUzQSUyMmZvcmdlLmh1ZC5haSUyMiUyQyUyMnJlZGlyZWN0VVJMJTIyJTNBJTIyJTJGJTIyJTJDJTIyYXVkJTIyJTNBJTIyZWRlNTUyZmZhNGVhMmNhODlmYWFlMjE2NTQ5ODlmMDg3MDc5NWQ0MjM4ZGQ0YjMzOTQ5OWI2NGJhMGM5NWUwYiUyMiUyQyUyMmlzU2FtZVNpdGVOb25lQ29tcGF0aWJsZSUyMiUzQXRydWUlMkMlMjJpc0lEUFRlc3QlMjIlM0FmYWxzZSUyQyUyMmlzUmVmcmVzaCUyMiUzQWZhbHNlJTJDJTIybm9uY2UlMjIlM0ElMjJuc3FtSkt6bDZLT1FKS1RzayUyMiUyQyUyMmlkcElkJTIyJTNBJTIyMDU3NjMxYTgtOGMzOC00ZDdhLTk2YzUtNTBhZDMyZTc5ZmRiJTIyJTJDJTIyc2VydmljZV90b2tlbl9zdGF0dXMlMjIlM0FmYWxzZSUyQyUyMmF1dGhfc3RhdHVzJTIyJTNBJTIyTk9ORSUyMiUyQyUyMmlzX3dhcnAlMjIlM0FmYWxzZSUyQyUyMmlzX2dhdGV3YXklMjIlM0FmYWxzZSUyQyUyMm10bHNfYXV0aCUyMiUzQSU3QiUyMmNlcnRfaXNzdWVyX2RuJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9zZXJpYWwlMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X2lzc3Vlcl9za2klMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X3ByZXNlbnRlZCUyMiUzQWZhbHNlJTJDJTIyY29tbW9uX25hbWUlMjIlM0ElMjIlMjIlMkMlMjJhdXRoX3N0YXR1cyUyMiUzQSUyMk5PTkUlMjIlN0QlMkMlMjJhcHBTZXNzaW9uSGFzaCUyMiUzQSUyMjkwOTc2NGVkYTg1Yzc2MGIxZDA0YmM0YTcyNzIxOTUyNTM0Y2NiYzEzYmY0ZjRiNTc5ZWU3MDRmMjY4M2ZhNDAlMjIlMkMlMjJhdHRlbXB0SWQlMjIlM0ElMjI3MDhiZWVkNC1hNGU3LTRkYTctOTJjMS02ZDBmNmM4MWVhYmIlMjIlMkMlMjJhdHRlbXB0UmVwcm9tcHQlMjIlM0FmYWxzZSU3RA%253D%253D&scope=email+profile+openid",
+     "kind": "page",
+     "text": "Google \u30fb Use hud.ai email only"
+    }
+   ]
   },
   {
    "host": "hud.ai",
    "status": "ok",
    "url": "https://www.hud.ai/",
-   "title": "HUD \u2014 Build RL environments | HUDGitHubXDiscord",
+   "title": "HUD \u2014 The art of dataGitHubXDiscord",
    "links": [
-    {
-     "url": "https://docs.hud.ai/v6/core/training",
-     "kind": "page",
-     "text": "Evaluations(opens in new tab)"
-    },
     {
      "url": "https://github.com/hud-evals/hud-python",
      "kind": "hosted",
@@ -190,10 +223,6 @@
    "status": "no response"
   },
   {
-   "host": "legacy.hud.ai",
-   "status": "no response"
-  },
-  {
    "host": "mcp.hud.ai",
    "status": "no response"
   },
@@ -204,9 +233,15 @@
   {
    "host": "recruiting.hud.ai",
    "status": "ok",
-   "url": "https://recruiting.hud.ai/",
-   "title": "Recruiting | HUD",
-   "links": []
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/recruiting.hud.ai?kid=b831e2e1421fb244727d9f621ebadbb686629ee307872bdbbcd74ee645d255fa&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImI4MzFlMmUxNDIxZmIyNDQ3MjdkOWY2MjFlYmFkYmI2ODY2MjllZTMwNzg3MmJkYmJjZDc0ZWU2NDVkMjU1ZmEiLCJob3N0bmFtZSI6InJlY3J1aXRpbmcuaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTczMDMxNTgsIm5iZiI6MTc5NzMwMjg1OCwiaWF0IjoxNzk3MzAyODU4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiMGFhN2YyNWY1YjUzN2QxYTkwZTA4ZTlhMzk0NDQxMzFiNWZmYmU0NjBhNjQwMGVkMGQ5N2YwZDNiOGRjOWNhZCJ9.Myyw5JTLokxX0C64MkFjzAYmF4JxUgEP2CRae4Vc4EwJzsw0CvR-vOiGNl4WTm4kUVektBflLlnd1tABP40jbatdk2HL6O43FBt-micTd_NTx0Rqn4IelOVBfe7DXamqPD2RoBSQ12Uu_26M72AJ1eFMuqKDcmK7IAeelCJstq8JzoPsxOJiWP-DRkHr8g8uzmrPupLEEo4gTF_EpxzMvLjucpGpebNiuVBtPGnYqzay5vGbDo5cPo61H_S6CeNsn3oS4WL4sYtAf_z6imEe-3T7Rl7gCBKwX0V4yePrJ9Cn4ZVgl2vWnx5jDlZwYnJg_vw7KlKjDdgx6wG0UCqRhg&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
+   "links": [
+    {
+     "url": "https://accounts.google.com/o/oauth2/auth?client_id=68733786766-vdthm5agoig552fhuf7uvvr725pu9htf.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fhud-evals.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=bd59c2825b3a33e1b0b9593881a33fd539b71d335c34d3157470cb5413961b99.JTdCJTIyaWF0JTIyJTNBMTc5NzMwMjg1OCUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJodWQtZXZhbHMuY2xvdWRmbGFyZWFjY2Vzcy5jb20lMjIlMkMlMjJob3N0bmFtZSUyMiUzQSUyMnJlY3J1aXRpbmcuaHVkLmFpJTIyJTJDJTIycmVkaXJlY3RVUkwlMjIlM0ElMjIlMkYlMjIlMkMlMjJhdWQlMjIlM0ElMjJiODMxZTJlMTQyMWZiMjQ0NzI3ZDlmNjIxZWJhZGJiNjg2NjI5ZWUzMDc4NzJiZGJiY2Q3NGVlNjQ1ZDI1NWZhJTIyJTJDJTIyaXNTYW1lU2l0ZU5vbmVDb21wYXRpYmxlJTIyJTNBdHJ1ZSUyQyUyMmlzSURQVGVzdCUyMiUzQWZhbHNlJTJDJTIyaXNSZWZyZXNoJTIyJTNBZmFsc2UlMkMlMjJub25jZSUyMiUzQSUyMm5FclUzTG1QRUM3WFZ2NXpKJTIyJTJDJTIyaWRwSWQlMjIlM0ElMjIwNTc2MzFhOC04YzM4LTRkN2EtOTZjNS01MGFkMzJlNzlmZGIlMjIlMkMlMjJzZXJ2aWNlX3Rva2VuX3N0YXR1cyUyMiUzQWZhbHNlJTJDJTIyYXV0aF9zdGF0dXMlMjIlM0ElMjJOT05FJTIyJTJDJTIyaXNfd2FycCUyMiUzQWZhbHNlJTJDJTIyaXNfZ2F0ZXdheSUyMiUzQWZhbHNlJTJDJTIybXRsc19hdXRoJTIyJTNBJTdCJTIyY2VydF9pc3N1ZXJfZG4lMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X3NlcmlhbCUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfaXNzdWVyX3NraSUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfcHJlc2VudGVkJTIyJTNBZmFsc2UlMkMlMjJjb21tb25fbmFtZSUyMiUzQSUyMiUyMiUyQyUyMmF1dGhfc3RhdHVzJTIyJTNBJTIyTk9ORSUyMiU3RCUyQyUyMmFwcFNlc3Npb25IYXNoJTIyJTNBJTIyMGFhN2YyNWY1YjUzN2QxYTkwZTA4ZTlhMzk0NDQxMzFiNWZmYmU0NjBhNjQwMGVkMGQ5N2YwZDNiOGRjOWNhZCUyMiUyQyUyMmF0dGVtcHRJZCUyMiUzQSUyMmQwYzNkOTg4LWVjMGQtNDkwNS05MzdlLWJlZGI2YjExODk4MiUyMiUyQyUyMmF0dGVtcHRSZXByb21wdCUyMiUzQWZhbHNlJTdE&scope=email+profile+openid",
+     "kind": "page",
+     "text": "Google \u30fb Use hud.ai email only"
+    }
+   ]
   },
   {
    "host": "rl.hud.ai",
@@ -232,16 +267,22 @@
   {
    "host": "staging.hud.ai",
    "status": "ok",
-   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=6e92d39035265fe8436af2b7ebac1a80e88a3b9d2cb58b2f337fb4b3f6a3a65735f7cb64de7d4f67e2e4fd8d0166b29123c539037d5fb749674be806178a94a5202689e0f0cc939bd2ac89ae8cb1091570ff14f8590a4df07705f70dc54913b153423e1870966fe41319a62d06891abca4fd31a7ddc190fa3ceb8d33c495bd8ee4f5d1ec1ea716c83b2904b6bd6a302de28922545a935c7b8d89fbe284683a45fed402ba152e7d1cb475e55146607dcea28d717f2617889e74d3c18c7221047d6c8944ee2b3eea8dacd94f9902037256f9fe00606b09779db720cc8dd194e012cc81769ecb88a07ac4cf0c7c27d2384bd6726b244dfdbed8f4d9413be32b787a82d0c520fdee045841da9fc0586a97d961e4e78246ba61e93c58a4cab577e9619d02c326d8d06d8e1cfaaa750677288faa420023a859f39e62432ec3ad4a1b4192b7253715a356daefbecf7542e532b06405d1186c61d363c77fa51fd1ddae3c33f05b325e7a22d624110b8ce0743fa831",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=3fd073313bd726a77b681567524a2fe5a08f5c89d2043a96537d7aad0616ec9dfc006b9a475b34868f94acbdf586fd2348c216a86a2b2e0e72e48dedd7fae075ad58f3b00b457d07dfaa05ff065cdeb7788a9802d1a55abb64b59b81011b475fa3834c3d1563aa20372bfc417d09e397bcdd324afaa7cf02a329f56bce8b9cbfa9b1a925b2374c04fafc9214a238c423d7c103da9114c23424dca74f307c1d249c96daaa6effe3c9dde53832d4a45ba5ef185fc67dc2e58e4397ad293960a34e008cbe7e947176126eb308de0db5c33734e75553843d42aac02e6d4ac6426f130c06bccec4b6a9591f8b34673a9f15f4b18724d4495d2286b4c9b3e8178f29b275e6245282fb8c25133534d55b41a55af175bd084622bf8ebb95ea1a0325601fa8a3ffe10a64f5076ac0e49cfd66716c570825c1c9518cfe9d3e56ca63302e58503a20d364d9c43855681bcac29d9ebe787419510d0f2ca91d9b083661e043316b6a4d4112f06789c61fbdf96b65363dc2",
    "title": "",
    "links": []
   },
   {
    "host": "team.hud.ai",
    "status": "ok",
-   "url": "https://team.hud.ai/",
-   "title": "HUD Team",
-   "links": []
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/team.hud.ai?kid=8023962fc6191bfea3153bed8b5ae04d657be9a20ca9b657060089bfe0e62bf3&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjgwMjM5NjJmYzYxOTFiZmVhMzE1M2JlZDhiNWFlMDRkNjU3YmU5YTIwY2E5YjY1NzA2MDA4OWJmZTBlNjJiZjMiLCJob3N0bmFtZSI6InRlYW0uaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTczMDMxNTgsIm5iZiI6MTc5NzMwMjg1OCwiaWF0IjoxNzk3MzAyODU4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiYmIwMTZhYmE5NDMzNjE5NjcyZDMzZjM1ZTNjMGRkMDc3MzMyNDg1OTdhNmQ1NjU5ZmQ1ZDdmNDRlNWY1NTlkOSJ9.jDZin_NVWHlZhj-NzcWKQbSfoc6cux7jDGAnqCFtFP3XHlgRLCq399A4cdu53yGgIpvTQN9SnaqJSISpTaR-bjIdOMO-rdaN_ysdoaGrrzKLuzzZc3FRxtKyD3VOr6Flekxi4Zdrw8LURGnCKEdIKw1lFFve1pD6cS7RQdvpUHPP8itDOgzwNfELK7Efi4lmTVN3wIIj_HMcOUEIEweMuHO1KoJM33BCqaHgT-RMmlbq3gM_sZC64kStWmEfFjfEz_nSF-FIbSANHe_4PC540S8Fyh7ThxUkYust0gR_2hNPBUF4w5znqELb3obKeUGq7BVgvOOFx0riwCNVW1OFag&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
+   "links": [
+    {
+     "url": "https://accounts.google.com/o/oauth2/auth?client_id=68733786766-vdthm5agoig552fhuf7uvvr725pu9htf.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fhud-evals.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=64cabb9878a698a5044f820299a020aa5e1a1f37811848e110b1923a05950012.JTdCJTIyaWF0JTIyJTNBMTc5NzMwMjg1OSUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJodWQtZXZhbHMuY2xvdWRmbGFyZWFjY2Vzcy5jb20lMjIlMkMlMjJob3N0bmFtZSUyMiUzQSUyMnRlYW0uaHVkLmFpJTIyJTJDJTIycmVkaXJlY3RVUkwlMjIlM0ElMjIlMkYlMjIlMkMlMjJhdWQlMjIlM0ElMjI4MDIzOTYyZmM2MTkxYmZlYTMxNTNiZWQ4YjVhZTA0ZDY1N2JlOWEyMGNhOWI2NTcwNjAwODliZmUwZTYyYmYzJTIyJTJDJTIyaXNTYW1lU2l0ZU5vbmVDb21wYXRpYmxlJTIyJTNBdHJ1ZSUyQyUyMmlzSURQVGVzdCUyMiUzQWZhbHNlJTJDJTIyaXNSZWZyZXNoJTIyJTNBZmFsc2UlMkMlMjJub25jZSUyMiUzQSUyMm5GWXhTNHcySk12NGVjQVU2JTIyJTJDJTIyaWRwSWQlMjIlM0ElMjIwNTc2MzFhOC04YzM4LTRkN2EtOTZjNS01MGFkMzJlNzlmZGIlMjIlMkMlMjJzZXJ2aWNlX3Rva2VuX3N0YXR1cyUyMiUzQWZhbHNlJTJDJTIyYXV0aF9zdGF0dXMlMjIlM0ElMjJOT05FJTIyJTJDJTIyaXNfd2FycCUyMiUzQWZhbHNlJTJDJTIyaXNfZ2F0ZXdheSUyMiUzQWZhbHNlJTJDJTIybXRsc19hdXRoJTIyJTNBJTdCJTIyY2VydF9pc3N1ZXJfZG4lMjIlM0ElMjIlMjIlMkMlMjJjZXJ0X3NlcmlhbCUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfaXNzdWVyX3NraSUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfcHJlc2VudGVkJTIyJTNBZmFsc2UlMkMlMjJjb21tb25fbmFtZSUyMiUzQSUyMiUyMiUyQyUyMmF1dGhfc3RhdHVzJTIyJTNBJTIyTk9ORSUyMiU3RCUyQyUyMmFwcFNlc3Npb25IYXNoJTIyJTNBJTIyYmIwMTZhYmE5NDMzNjE5NjcyZDMzZjM1ZTNjMGRkMDc3MzMyNDg1OTdhNmQ1NjU5ZmQ1ZDdmNDRlNWY1NTlkOSUyMiUyQyUyMmF0dGVtcHRJZCUyMiUzQSUyMmQzNmY2NzIwLTgyNzAtNDhhYi04ZjdiLWZhYjQzZmNiMTQxZiUyMiUyQyUyMmF0dGVtcHRSZXByb21wdCUyMiUzQWZhbHNlJTdE&scope=email+profile+openid",
+     "kind": "page",
+     "text": "Google \u30fb Use hud.ai email only"
+    }
+   ]
   },
   {
    "host": "telemetry.hud.ai",
@@ -253,19 +294,46 @@
   },
   {
    "host": "vendor.beta.hud.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://datavendor.ai/",
+   "title": "DataVendor | Monetize your data supplyGitHubGitLabBitbucketGitHubX",
+   "links": [
+    {
+     "url": "https://github.com/hud-evals",
+     "kind": "page",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://www.linkedin.com/company/hud-evals/",
+     "kind": "page",
+     "text": ""
+    }
+   ]
   },
   {
    "host": "vendor.hud.ai",
-   "status": "no response"
-  },
-  {
-   "host": "vendor.legacy.hud.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://datavendor.ai/",
+   "title": "DataVendor | Monetize your data supplyGitHubGitLabBitbucketGitHubX",
+   "links": [
+    {
+     "url": "https://github.com/hud-evals",
+     "kind": "page",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://www.linkedin.com/company/hud-evals/",
+     "kind": "page",
+     "text": ""
+    }
+   ]
   },
   {
    "host": "vendor.staging.hud.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://auth.vercel.com/sso/authorize?client_id=project_01ECAWF1882VZSQQH8NMWN3CVJ&connection=conn_01M92GYMF1TM1CPSABVSYNCP7Q&redirect_uri=https%3A%2F%2Fvercel.com%2Fapi%2Fauth%2Fsso%2Fcallback&response_type=code&state=c95eb7ddd050be03dafd46cef109d2ff9fcf675149c104dc6cfe0b96de0ae073cde00407f9e795df4837a3d53f87b5637ea67b12f4400e5c5c7672f9b4b527b0f779c6eb14284b4af6284eadc4664fa0df0c9155fbfe3cedf6816b14162a2a6b1acee5c4bea0db4484a0895a3a4d00b18c3f1a753870d6ed9cfbba2f935bdbcdd466ac8b55ed8f31d4cf53ed418a868b060e82c96f89d18fb046f4f86f03dddd7ac57862215ace2c2c9d33a5397be1aca7bd1ae9ead21a01a5c93df00e22a94d5b58ac6bdd0f47673b93a932d9a43e7a817b363f34ba4c1b9b119b360940efe3fce89362a6df961ed9394466c133469317e2f4a76c95871dcd7405bf892866786804890d0e8cc0d2beec1fba0258d9bdb697b0e6a6d39e7c84c95f279897a670434290422504df9f39542479d943ba14aa076d810d8c36ab385c885af14297e6f0cbd797522acdb3c78a323bea62041afb82e671ec0e7c81a6e2a193494256b2262930488b2a2762186b3012b34a2d07ee386e3bf5e2e10c",
+   "title": "",
+   "links": []
   },
   {
    "host": "wagmi.hud.ai",
@@ -289,13 +357,8 @@
    "host": "www.hud.ai",
    "status": "ok",
    "url": "https://www.hud.ai/",
-   "title": "HUD \u2014 Build RL environments | HUDGitHubXDiscord",
+   "title": "HUD \u2014 The art of dataGitHubXDiscord",
    "links": [
-    {
-     "url": "https://docs.hud.ai/v6/core/training",
-     "kind": "page",
-     "text": "Evaluations(opens in new tab)"
-    },
     {
      "url": "https://github.com/hud-evals/hud-python",
      "kind": "hosted",

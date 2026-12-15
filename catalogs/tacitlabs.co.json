@@ -6,16 +6,51 @@
    "host": "tacitlabs.co",
    "status": "ok",
    "url": "https://tacitlabs.co/",
-   "title": "Tacit Labs",
-   "links": []
+   "title": "Tacit Labs \u2014 Build models that move science forward",
+   "links": [
+    {
+     "url": "https://openai.com/index/introducing-life-sci-bench/",
+     "kind": "page",
+     "text": "LifeSciBenchEvaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences"
+    },
+    {
+     "url": "https://tacitlabs.co/benchmark-builder",
+     "kind": "page",
+     "text": "Benchmark BuilderBrowse sample tasks across the drug development pipeline"
+    }
+   ]
   },
   {
    "host": "www.tacitlabs.co",
    "status": "ok",
    "url": "https://www.tacitlabs.co/",
-   "title": "Tacit Labs",
-   "links": []
+   "title": "Tacit Labs \u2014 Build models that move science forward",
+   "links": [
+    {
+     "url": "https://openai.com/index/introducing-life-sci-bench/",
+     "kind": "page",
+     "text": "LifeSciBenchEvaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences"
+    },
+    {
+     "url": "https://www.tacitlabs.co/benchmark-builder",
+     "kind": "page",
+     "text": "Benchmark BuilderBrowse sample tasks across the drug development pipeline"
+    }
+   ]
   }
  ],
- "sitemap_hits": []
+ "sitemap_hits": [
+  {
+   "url": "https://tacitlabs.co/benchmark-builder",
+   "kind": "page"
+  },
+  {
+   "url": "https://tacitlabs.co/careers/software-engineer-evals-platform",
+   "kind": "page"
+  },
+  {
+   "url": "https://tacitlabs.co/careers/research-engineer-scientific-environments",
+   "kind": "page"
+  }
+ ]
 }

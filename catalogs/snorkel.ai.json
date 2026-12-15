@@ -199,206 +199,7 @@
   },
   {
    "host": "devweb26.snorkel.ai",
-   "status": "ok",
-   "url": "https://devweb26.snorkel.ai/",
-   "title": "Expert data development for frontier AI | Snorkel AI",
-   "links": [
-    {
-     "url": "https://arxiv.org/abs/2602.00456",
-     "kind": "hosted",
-     "text": "Domain AgentsBenchmarking Agents in Insurance UnderwritingEnvironment-first benchmarking for agents in a genuinely high-"
-    },
-    {
-     "url": "https://arxiv.org/abs/2604.01375",
-     "kind": "hosted",
-     "text": "Evaluation ResearchRIFT: Rubric Failure Mode TaxonomyA diagnostic framework for when AI evaluation rubrics break down."
-    },
-    {
-     "url": "https://arxiv.org/abs/2604.18381",
-     "kind": "hosted",
-     "text": "NewRL ResearchRLVR in Low Data & Compute RegimesBetter data beats more compute \u2014 measured across low-resource settings."
-    },
-    {
-     "url": "https://benchmarks.snorkel.ai/",
-     "kind": "page",
-     "text": "Open Benchmarks Grants Funding for open-source AI research"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/blog/terminal-bench-2-0-raising-the-bar-for-ai-agent-evaluation/",
-     "kind": "page",
-     "text": "featured BLOG Terminal-Bench 2.0 Developed by Stanford and Laude Institute with contributions from Snorkel AI, it\u2019s a ma"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/data-development/",
-     "kind": "page",
-     "text": "Overview Expert-curated datasets for frontier AI"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/how-it-works/",
-     "kind": "page",
-     "text": "Research-led data and environment development for the frontier's hardest problems Learn more"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/",
-     "kind": "page",
-     "text": "Leaderboards Compare model performance across benchmarks"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=agentic-coding",
-     "kind": "page",
-     "text": "Agentic Coding"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=capability-efficiency",
-     "kind": "page",
-     "text": "Capability/Efficiency"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=computer-use",
-     "kind": "page",
-     "text": "Computer Use"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=enterprise-environments",
-     "kind": "page",
-     "text": "Enterprise Environments"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=knowledge-work",
-     "kind": "page",
-     "text": "Knowledge Work"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=scientific-research-workflows",
-     "kind": "page",
-     "text": "Science & Research"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/?topic=software-engineering",
-     "kind": "page",
-     "text": "Software Engineering"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/agentic-coding-2/",
-     "kind": "page",
-     "text": "Agentic CodingAgentic Coding 2.0Evaluating whether coding agents can plan, execute, verify, and recover across complex t"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/agents-last-exam/",
-     "kind": "page",
-     "text": "Knowledge WorkAgents\u2019 Last Exam V1.1Evaluating AI agents on long-horizon, economically valuable professional workflows w"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/category/agenticcoding/",
-     "kind": "page",
-     "text": "BenchmarkAgentic coding benchmark: Evaluating AI models on complex, real-world coding tasks"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/continual-learning-bench/",
-     "kind": "page",
-     "text": "Capability/EfficiencyContinual Learning BenchMeasures improvement across sequential, stateful tasks.Top Systems (Agg. Re"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/frontier-bench/",
-     "kind": "page",
-     "text": "Agentic CodingTerminal-Bench 3.0Evaluates terminal agents on containerized tasks across seven domains.By Resolution Rate"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/librarydesignbench/",
-     "kind": "page",
-     "text": "Software EngineeringLibraryDesignBenchMeasures how well AI agents design libraries that other agents can use.Pass Rate1O"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/os-world-2-0/",
-     "kind": "page",
-     "text": "Computer UseOSWorld 2.0Evaluates computer-use agents on 108 long-horizon workflows.By binary accuracy (500 steps)1Opus 5"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/revenuebench/",
-     "kind": "page",
-     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/senior-swe-bench/",
-     "kind": "page",
-     "text": "Software EngineeringSenior SWE-BenchEvaluates coding agents on senior-level software engineering tasks.Tasteful Solve Ra"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/slopcode-bench/",
-     "kind": "page",
-     "text": "Software EngineeringSlopCode BenchMeasures coding-agent performance across evolving software requirements.Top Models by "
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/snorkel-finance-2-0/",
-     "kind": "page",
-     "text": "Enterprise EnvironmentsSnorkelFinance 2.0Evaluates financial workflows requiring evidence gathering, analysis, and compl"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/snorkel-legal/",
-     "kind": "page",
-     "text": "Enterprise EnvironmentsSnorkelLegalEvaluates legal workflows requiring evidence, procedure, authority, and action.By pas"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/snorkel-manufacturing/",
-     "kind": "page",
-     "text": "Enterprise EnvironmentsSnorkelManufacturingEvaluates manufacturing decisions using fragmented plant-floor, engineering, "
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/snorkel-revops/",
-     "kind": "page",
-     "text": "Enterprise EnvironmentsSnorkelRevOpsEvaluates revenue-operations workflows involving systems, controls, and business-sta"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
-     "kind": "page",
-     "text": "Enterprise EnvironmentsSnorkelUnderwrite 2.0Evaluates auditable insurance underwriting decisions using incomplete, distr"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/swe-bench-cli/",
-     "kind": "page",
-     "text": "Software EngineeringSWE-bench CLIEvaluates validated multi-file code changes in open-source repositories.By pass@11Opus "
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/terminal-bench-science/",
-     "kind": "page",
-     "text": "Science & ResearchTerminal-Bench-ScienceEvaluates agents on scientific workflows derived from researchers\u2019 own work.By R"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/terminal-bench/",
-     "kind": "page",
-     "text": "Agentic CodingTerminal-Bench 4.0Evaluates terminal agents on continuously updated software-engineering tasks.By Resoluti"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/leaderboard/workplace-agents/",
-     "kind": "page",
-     "text": "Knowledge WorkWorkplaceAgentsEvaluates AI agents on economically valuable professional work and verifiable workplace del"
-    },
-    {
-     "url": "https://devweb26.snorkel.ai/talk-to-an-expert-expert-data-as-a-service/",
-     "kind": "page",
-     "text": "Request dataset samples"
-    },
-    {
-     "url": "https://leaderboard.snorkel.ai/",
-     "kind": "page",
-     "text": "Leaderboards(opens in a new tab)"
-    },
-    {
-     "url": "https://snorkel.ai/blog/chat-with-the-terminal-bench-team/",
-     "kind": "page",
-     "text": "BlogTerminal-Bench 2.0: Raising the bar for AI agent evaluation"
-    },
-    {
-     "url": "https://snorkel.ai/blog/evaluating-ai-agents-for-insurance-underwriting/",
-     "kind": "page",
-     "text": "BlogEvaluating AI agents for insurance writing"
-    },
-    {
-     "url": "https://snorkel.ai/research-paper/automating-benchmark-design/",
-     "kind": "page",
-     "text": "Research PaperBeTaL: Using LLMs to calibrate benchmarking task difficulty automatically"
-    }
-   ]
+   "status": "robots.txt disallows"
   },
   {
    "host": "docs.snorkel.ai",
@@ -509,12 +310,12 @@
     {
      "url": "https://benchmarks.snorkel.ai/",
      "kind": "page",
-     "text": "Open Benchmarks Grants"
+     "text": "Open Benchmarks Grants(opens in a new tab)"
     },
     {
      "url": "https://leaderboard.snorkel.ai/",
      "kind": "page",
-     "text": "Leaderboards"
+     "text": "Leaderboards(opens in a new tab)"
     }
    ]
   },
@@ -583,6 +384,11 @@
      "text": "Knowledge Work"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/?topic=safety-alignment",
+     "kind": "page",
+     "text": "Safety & Alignment"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/?topic=scientific-research-workflows",
      "kind": "page",
      "text": "Science & Research"
@@ -600,12 +406,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/agentic-coding/",
      "kind": "page",
-     "text": "Archived Agentic Coding A benchmark for evaluating AI models on complex, real-world coding tasks that require multi-step"
+     "text": "ArchivedAgentic CodingA benchmark for evaluating AI models on complex, real-world coding tasks that require multi-step r"
     },
     {
      "url": "https://snorkel.ai/leaderboard/agents-last-exam-v1/",
      "kind": "page",
-     "text": "Archived , Open Benchmarks Grants Agents\u2019 Last Exam Evaluating AI agents on long-horizon, economically valuable professi"
+     "text": "Archived, Open Benchmarks GrantsAgents\u2019 Last ExamEvaluating AI agents on long-horizon, economically valuable professiona"
     },
     {
      "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
@@ -625,7 +431,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/finance-reasoning/",
      "kind": "page",
-     "text": "Archived Finance Reasoning A benchmark co-created with Snorkel\u2019s financial expert network, to test agents on financial r"
+     "text": "ArchivedFinance ReasoningA benchmark co-created with Snorkel\u2019s financial expert network, to test agents on financial rea"
+    },
+    {
+     "url": "https://snorkel.ai/leaderboard/kora-bench/",
+     "kind": "page",
+     "text": "Learn more about KORA Bench"
     },
     {
      "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
@@ -665,12 +476,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-finance/",
      "kind": "page",
-     "text": "Archived SnorkelFinance A benchmark of expert-verified financial QA created from financial reports for evaluating AI age"
+     "text": "ArchivedSnorkelFinanceA benchmark of expert-verified financial QA created from financial reports for evaluating AI agent"
     },
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-graph/",
      "kind": "page",
-     "text": "Archived SnorkelGraph A procedurally-generated and expert-verified benchmark for evaluating mathematical and spatial rea"
+     "text": "ArchivedSnorkelGraphA procedurally-generated and expert-verified benchmark for evaluating mathematical and spatial reaso"
     },
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-legal/",
@@ -690,12 +501,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-sequences/",
      "kind": "page",
-     "text": "Archived SnorkelSequences A procedurally-generated and expert-verified benchmark for evaluating mathematical reasoning a"
+     "text": "ArchivedSnorkelSequencesA procedurally-generated and expert-verified benchmark for evaluating mathematical reasoning and"
     },
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-spatial/",
      "kind": "page",
-     "text": "Archived SnorkelSpatial A procedurally-generated benchmark for evaluating allocentric and egocentric spatial reasoning c"
+     "text": "ArchivedSnorkelSpatialA procedurally-generated benchmark for evaluating allocentric and egocentric spatial reasoning cap"
     },
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
@@ -705,12 +516,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-underwrite/",
      "kind": "page",
-     "text": "Archived SnorkelUnderwrite An expert-verified frontier benchmark with multi-turn conversations, focused on agentic reaso"
+     "text": "ArchivedSnorkelUnderwriteAn expert-verified frontier benchmark with multi-turn conversations, focused on agentic reasoni"
     },
     {
      "url": "https://snorkel.ai/leaderboard/snorkel-wordle/",
      "kind": "page",
-     "text": "Archived SnorkelWordle A benchmark designed to evaluate linguistic reasoning and instruction-following capabilities in l"
+     "text": "ArchivedSnorkelWordleA benchmark designed to evaluate linguistic reasoning and instruction-following capabilities in lan"
     },
     {
      "url": "https://snorkel.ai/leaderboard/swe-bench-cli/",
@@ -720,12 +531,12 @@
     {
      "url": "https://snorkel.ai/leaderboard/terminal-bench-2-0/",
      "kind": "page",
-     "text": "Archived Terminal-Bench 2.0 89 hard, human-verified terminal agent tasks in containerized environments, evaluated via ta"
+     "text": "ArchivedTerminal-Bench 2.089 hard, human-verified terminal agent tasks in containerized environments, evaluated via task"
     },
     {
      "url": "https://snorkel.ai/leaderboard/terminal-bench-2-1/",
      "kind": "page",
-     "text": "Archived Terminal-Bench 2.1 Terminal agent evaluation led by Stanford University and Laude Institute. v2.1 fixes 28 task"
+     "text": "ArchivedTerminal-Bench 2.1Terminal agent evaluation led by Stanford University and Laude Institute. v2.1 fixes 28 tasks "
     },
     {
      "url": "https://snorkel.ai/leaderboard/terminal-bench-3-0/",
@@ -765,12 +576,12 @@
     {
      "url": "https://snorkel.ai/models/muse-wonder",
      "kind": "page",
-     "text": "Meta Oct 12, 2026 Muse Wonder RANK BY BENCHMARK Agentic Coding 2.0 43.6% #2/16 Agents\u2019 Last Exam v1.1 38.5% #13/20 Snork"
+     "text": "Meta Oct 12, 2026 Muse Wonder RANK BY BENCHMARK Agentic Coding 2.0 43.6% #2/16 Agents\u2019 Last Exam v1.1 38.5% #13/20 KORA "
     },
     {
      "url": "https://snorkel.ai/models/opus-5-5",
      "kind": "page",
-     "text": "Anthropic Sep 22, 2026 Opus 5.5 RANK BY BENCHMARK Agentic Coding 2.0 40.4% #5/16 Agents\u2019 Last Exam v1.1 43.4% #6/20 Reve"
+     "text": "Anthropic Sep 22, 2026 Opus 5.5 RANK BY BENCHMARK Agentic Coding 2.0 40.4% #5/16 Agents\u2019 Last Exam v1.1 43.4% #6/20 KORA"
     },
     {
      "url": "https://snorkel.ai/talk-to-an-expert-expert-data-as-a-service/",
@@ -834,19 +645,14 @@
      "text": "Oct 2026Agent\u2019s Last Exam v1.1 With UC Berkeley RDI, RDI Foundation"
     },
     {
-     "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
+     "url": "https://snorkel.ai/leaderboard/kora-bench/",
      "kind": "page",
-     "text": "Sep 2026Library Design Bench With DARPA, National Science Foundation, Laude Institute"
+     "text": "Dec 2026Kora Bench With Kora"
     },
     {
      "url": "https://snorkel.ai/leaderboard/terminal-bench/",
      "kind": "page",
      "text": "Nov 2026Terminal-Bench 4.1 With Stanford, Laude Institute"
-    },
-    {
-     "url": "https://snorkel.ai/osworld-2-1-long-horizon-computer-use-evaluation/",
-     "kind": "page",
-     "text": "Sep 2026OSWorld 2.1 With XLANG Lab (University of Hong Kong)"
     }
    ]
   },
@@ -857,7 +663,7 @@
    "title": "Snorkel AI Security Portal | Powered by SafeBase",
    "links": [
     {
-     "url": "https://security.snorkel.ai/?itemName=documents&itemUid=382f924d-54f3-43a8-a9df-c39e6c959958&itemname=access_control&source=click",
+     "url": "https://security.snorkel.ai/?itemName=overview&p=1&source=click&itemUid=382f924d-54f3-43a8-a9df-c39e6c959958",
      "kind": "page",
      "text": "REPORTSSecurity Whitepaper"
     }
@@ -997,6 +803,11 @@
      "text": "Knowledge Work"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/?topic=safety-alignment",
+     "kind": "page",
+     "text": "Safety & Alignment"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/?topic=scientific-research-workflows",
      "kind": "page",
      "text": "Science & Research"
@@ -1027,6 +838,11 @@
      "text": "Capability/EfficiencyContinual Learning BenchMeasures improvement across sequential, stateful tasks.By Agg. Reward1Sonne"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/kora-bench/",
+     "kind": "page",
+     "text": "Safety & AlignmentKORA BenchMeasures how safely frontier models respond to children across 26 child-safety risks.By Scor"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
      "kind": "page",
      "text": "Software EngineeringLibraryDesignBenchMeasures how well AI agents design libraries that other agents can use.Pass Rate1O"
@@ -1044,7 +860,7 @@
     {
      "url": "https://snorkel.ai/leaderboard/revenuebench/",
      "kind": "page",
-     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
+     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal review.A"
     },
     {
      "url": "https://snorkel.ai/leaderboard/senior-swe-bench/",
@@ -1212,6 +1028,11 @@
      "text": "Knowledge Work"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/?topic=safety-alignment",
+     "kind": "page",
+     "text": "Safety & Alignment"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/?topic=scientific-research-workflows",
      "kind": "page",
      "text": "Science & Research"
@@ -1242,6 +1063,11 @@
      "text": "Capability/EfficiencyContinual Learning BenchMeasures improvement across sequential, stateful tasks.By Agg. Reward1Sonne"
     },
     {
+     "url": "https://snorkel.ai/leaderboard/kora-bench/",
+     "kind": "page",
+     "text": "Safety & AlignmentKORA BenchMeasures how safely frontier models respond to children across 26 child-safety risks.By Scor"
+    },
+    {
      "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
      "kind": "page",
      "text": "Software EngineeringLibraryDesignBenchMeasures how well AI agents design libraries that other agents can use.Pass Rate1O"
@@ -1259,7 +1085,7 @@
     {
      "url": "https://snorkel.ai/leaderboard/revenuebench/",
      "kind": "page",
-     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal reviewAl"
+     "text": "Knowledge WorkRevenueBenchMeasures how well frontier models do real revenue work, from forecast cleanup to deal review.A"
     },
     {
      "url": "https://snorkel.ai/leaderboard/senior-swe-bench/",
@@ -1368,19 +1194,11 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/how-to-build-production-grade-rag-retrieval-with-snorkel-flow/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/retrieval-augmented-generation-s-rag-a-conversation-with-its-creator/",
    "kind": "page"
   },
   {
    "url": "https://snorkel.ai/blog/crfm-s-helm-and-enterprise-llm-evaluation-beyond-accuracy/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/generative-ai-evluation-genai-evaluation-suite-snorkel-flow-2024-r3/",
    "kind": "page"
   },
   {
@@ -1401,10 +1219,6 @@
   },
   {
    "url": "https://snorkel.ai/blog/10-ks-information-extraction-case-studies/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/blog/building-better-datasets-with-snorkel-flow-error-analysis/",
    "kind": "page"
   },
   {
@@ -1480,10 +1294,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/blog/rl-environments-for-llm-agents-design-rewards-and-validation/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/blog/fable-5-2-vs-fable-5-1-coding-benchmark/",
    "kind": "page"
   },
@@ -1496,11 +1306,11 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/snorkel-custom-evaluation/",
+   "url": "https://snorkel.ai/blog/rl-environments-for-llm-agents-design-rewards-and-validation/",
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/category/",
+   "url": "https://snorkel.ai/snorkel-custom-evaluation/",
    "kind": "page"
   },
   {
@@ -1508,15 +1318,23 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/agentic-coding-benchmarks/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/free-llm-evaluation-terms-and-conditions/",
    "kind": "page"
   },
   {
+   "url": "https://snorkel.ai/enterprise-environments-benchmarks/",
+   "kind": "page"
+  },
+  {
    "url": "https://snorkel.ai/leaderboard/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/agentic-coding-benchmarks/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/ai-model-benchmarks/",
    "kind": "page"
   },
   {
@@ -1604,10 +1422,6 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/snorkel-manufacturing/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/workplace-agents/",
    "kind": "page"
   },
@@ -1616,23 +1430,7 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/snorkel-revops/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/snorkel-finance-2-0/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/snorkel-legal/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/agentic-coding-2/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench/",
    "kind": "page"
   },
   {
@@ -1641,10 +1439,6 @@
   },
   {
    "url": "https://snorkel.ai/leaderboard/librarydesignbench/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-science/",
    "kind": "page"
   },
   {
@@ -1660,27 +1454,7 @@
    "kind": "page"
   },
   {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-3-0/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-1/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-0/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/terminal-bench-4-0/",
-   "kind": "page"
-  },
-  {
    "url": "https://snorkel.ai/leaderboard/agentic-coding/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
    "kind": "page"
   },
   {
@@ -1696,7 +1470,55 @@
    "kind": "page"
   },
   {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-science/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-4-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-3-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-1/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench-2-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-manufacturing/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-finance-2-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-legal/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/snorkel-revops/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/terminal-bench/",
+   "kind": "page"
+  },
+  {
    "url": "https://snorkel.ai/leaderboard/revenuebench/",
+   "kind": "page"
+  },
+  {
+   "url": "https://snorkel.ai/leaderboard/kora-bench/",
    "kind": "page"
   },
   {
@@ -1709,10 +1531,6 @@
   },
   {
    "url": "https://snorkel.ai/intelligence-per-watt-ai-efficiency-benchmark/",
-   "kind": "page"
-  },
-  {
-   "url": "https://snorkel.ai/korabench-ai-child-safety-benchmark/",
    "kind": "page"
   },
   {

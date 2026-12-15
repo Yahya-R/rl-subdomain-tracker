@@ -1,6 +1,6 @@
 {
  "domain": "deeptune.ai",
- "live_hosts": 10,
+ "live_hosts": 11,
  "pages": [
   {
    "host": "accounting-samples.deeptune.ai",
@@ -15,6 +15,10 @@
   },
   {
    "host": "api.studio.deeptune.ai",
+   "status": "no response"
+  },
+  {
+   "host": "code.deeptune.ai",
    "status": "no response"
   },
   {
@@ -35,7 +39,7 @@
   {
    "host": "mai-sample.deeptune.ai",
    "status": "ok",
-   "url": "https://deeptune.cloudflareaccess.com/cdn-cgi/access/login/mai-sample.deeptune.ai?kid=5bdb1cc2883aeaf97aee7521a8f6d0dbd99610b31872c434864fb601ac513afa&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6Ijg4MDgzZmI5NDQyOTgwZWFiNzlmZjZlY2NlNGMzZjc1Y2MyZGRkZjE5ZWIzZDMwZmVkODVjOWY1ZDI2MzhkOGEifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjViZGIxY2MyODgzYWVhZjk3YWVlNzUyMWE4ZjZkMGRiZDk5NjEwYjMxODcyYzQzNDg2NGZiNjAxYWM1MTNhZmEiLCJob3N0bmFtZSI6Im1haS1zYW1wbGUuZGVlcHR1bmUuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5NjY3NTA4MywibmJmIjoxNzk2Njc0NzgzLCJpYXQiOjE3OTY2NzQ3ODMsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiJmZmI4YWNiZjJlMzU3ZDBhMzYxMDAzODkxNjFjODIzN2EyOWE3M2M5NTFjMGI4ZjJkZGU5MzQ3MWM3YmFmMmZlIn0.jFQUVWYWNAQBUk0cw37vEafmzqDnb_5Sv4xgEnbaDLb9_7M5mE4OFUasK-E6I8-YMHlmUMCvjYu2cH5VJiWMk_fN6LcZ6OTvcS2KYafxRuITTmcEhIqLziI2ttCkiaqsdO1rFptgJyD6DPXRa8AI9zlqaxyMsU159nWR9-J9IC53dj28_TIGQXbwOuRCxckyNkcaBFMIBwveUX5UeYTjk5o3XYEbnhczt9oOvF_WcTZIGsMw_DzKjUqnTNCgbmox8Ee3Ppo61I1FiYpPCdnJMYz_-l2wKsSH76s1hniYmgxSQAIFZ6-U-ObixKHWSYK7JT5mCRX-HEUrt7DiydUFnA&redirect_url=%2F",
+   "url": "https://deeptune.cloudflareaccess.com/cdn-cgi/access/login/mai-sample.deeptune.ai?kid=5bdb1cc2883aeaf97aee7521a8f6d0dbd99610b31872c434864fb601ac513afa&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6Ijg4MDgzZmI5NDQyOTgwZWFiNzlmZjZlY2NlNGMzZjc1Y2MyZGRkZjE5ZWIzZDMwZmVkODVjOWY1ZDI2MzhkOGEifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjViZGIxY2MyODgzYWVhZjk3YWVlNzUyMWE4ZjZkMGRiZDk5NjEwYjMxODcyYzQzNDg2NGZiNjAxYWM1MTNhZmEiLCJob3N0bmFtZSI6Im1haS1zYW1wbGUuZGVlcHR1bmUuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5NzMwMzEwNSwibmJmIjoxNzk3MzAyODA1LCJpYXQiOjE3OTczMDI4MDUsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI1ZWIxMGVmYTE3YzFmYTBhMGQ4YjlkOGQwNDNmNGU0NTBhMDc1N2U1ZmYzNDcyN2NhMTc2NjhiODJjMzIyMGJmIn0.QhfYBvNEKcjk3-GrfZOWOOTrg2pQhqVb_hNFdkUDj0XCsCR_FUM-_iwWwC1W_qCNccTRpoJob7BFyDv2rCtvk_fVsa6MovXtRA_w2woFIXkN5RQGHKN5gytO1brr67ENKDytUBLHuNUu8_amy_HJuWPJVtdZnPDoz7n9Iv15_ImMnEnuECix6tmgcDlhhEbGXAeuf0c20COKI3qEepTQ8N1SxXeKYOMjuUw_CXB_fRvMRZWSs8L-IIROEgX0Cd8-IiapeCOa6-0vE_S-5Q3eXC81MlNvPPFW9X7KN_aRRJBwR6um0kQ7-4kGL1Kk7u0jc-KVnS-wDV4ya5HqQyWt2g&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },

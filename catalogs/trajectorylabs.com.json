@@ -1,14 +1,7 @@
 {
  "domain": "trajectorylabs.com",
- "live_hosts": 6,
+ "live_hosts": 5,
  "pages": [
-  {
-   "host": "astrolabe.trajectorylabs.com",
-   "status": "ok",
-   "url": "https://astrolabe.trajectorylabs.com/login/?next=%2F",
-   "title": "Sign in \u2014 Astrolabe",
-   "links": []
-  },
   {
    "host": "lyon.trajectorylabs.com",
    "status": "ok",
@@ -37,16 +30,6 @@
      "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
      "kind": "file",
      "text": "View system card"
-    },
-    {
-     "url": "https://jobs.ashbyhq.com/trajectory-labs/46c81b28-b2c7-4f2b-a1d3-4445868570fc",
-     "kind": "page",
-     "text": "Evals Lead, AI Red TeamingFull-time \u00b7 Berkeley, CA / Remote"
-    },
-    {
-     "url": "https://jobs.ashbyhq.com/trajectory-labs/ba756ba4-424b-4f2c-a8f4-8f0ae1a7ee75",
-     "kind": "page",
-     "text": "Head of EvalsFull-time \u00b7 Berkeley, CA / Remote"
     },
     {
      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
@@ -85,16 +68,6 @@
      "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
      "kind": "file",
      "text": "View system card"
-    },
-    {
-     "url": "https://jobs.ashbyhq.com/trajectory-labs/46c81b28-b2c7-4f2b-a1d3-4445868570fc",
-     "kind": "page",
-     "text": "Evals Lead, AI Red TeamingFull-time \u00b7 Berkeley, CA / Remote"
-    },
-    {
-     "url": "https://jobs.ashbyhq.com/trajectory-labs/ba756ba4-424b-4f2c-a8f4-8f0ae1a7ee75",
-     "kind": "page",
-     "text": "Head of EvalsFull-time \u00b7 Berkeley, CA / Remote"
     },
     {
      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",

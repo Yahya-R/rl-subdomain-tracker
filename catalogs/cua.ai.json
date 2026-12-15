@@ -1,6 +1,6 @@
 {
  "domain": "cua.ai",
- "live_hosts": 31,
+ "live_hosts": 32,
  "pages": [
   {
    "host": "accounts.cua.ai",
@@ -28,7 +28,7 @@
   {
    "host": "app.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3D45e5ad117a37372a4f8aaebe82c81c4ad20f3024c9e95564334dda398b618acb",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3D81e0dd0ab821296057d20e7ce028c3dc9345f835a2914574a0c66f8fb5ca5f68",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -41,6 +41,10 @@
   },
   {
    "host": "auth.staging.cua.ai",
+   "status": "no response"
+  },
+  {
+   "host": "billing.staging.cua.ai",
    "status": "no response"
   },
   {
@@ -197,7 +201,7 @@
   {
    "host": "home.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3Dcd0ff5937b7603fe336efc215ca354cc2cb88f1d8f99e0466ff6d654356301f1",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3Ddaa1851de969fe45ab0a90144cde6550d65bbfcced657b60d2175c608d0e41dd",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -209,7 +213,7 @@
    "host": "hoy.cua.ai",
    "status": "ok",
    "url": "https://hoy.cua.ai/",
-   "title": "Hoy by Cua: request access",
+   "title": "Hoy by Cua: isolated macOS environments for AI agents, evals and CI",
    "links": []
   },
   {
@@ -457,7 +461,7 @@
   {
    "host": "spaces.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D621d4fc3cb052c46d59f355ef63bb3ec5a7f98db3ed8567a5412d67298736e82",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D187fc2c5d83ee101d2c938a1034e2fd8e1d7a10be40e95805ead2bdbed79aa06",
    "title": "Login \u2013 Vercel",
    "links": []
   },

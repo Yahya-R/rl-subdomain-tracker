@@ -1,6 +1,6 @@
 {
  "domain": "parsewave.ai",
- "live_hosts": 28,
+ "live_hosts": 20,
  "pages": [
   {
    "host": "admin.parsewave.ai",
@@ -11,6 +11,10 @@
   },
   {
    "host": "alexandria.parsewave.ai",
+   "status": "no response"
+  },
+  {
+   "host": "api.parsewave.ai",
    "status": "no response"
   },
   {
@@ -96,24 +100,10 @@
    "links": []
   },
   {
-   "host": "dev.gdpval.parsewave.ai",
-   "status": "ok",
-   "url": "https://dev.gdpval.parsewave.ai/gdpval-login",
-   "title": "Sign In - GDPVal",
-   "links": []
-  },
-  {
    "host": "docs.parsewave.ai",
    "status": "ok",
    "url": "https://docs.parsewave.ai/login?rd=/",
    "title": "Sign in - Parsewave Docs",
-   "links": []
-  },
-  {
-   "host": "gdpval.parsewave.ai",
-   "status": "ok",
-   "url": "https://gdpval.parsewave.ai/gdpval-login",
-   "title": "Sign In - GDPVal",
    "links": []
   },
   {
@@ -128,22 +118,6 @@
    "status": "no response"
   },
   {
-   "host": "mm-api.parsewave.ai",
-   "status": "no response"
-  },
-  {
-   "host": "mm-tasks-api.parsewave.ai",
-   "status": "no response"
-  },
-  {
-   "host": "mm-tasks.parsewave.ai",
-   "status": "no response"
-  },
-  {
-   "host": "mm.parsewave.ai",
-   "status": "no response"
-  },
-  {
    "host": "old.parsewave.ai",
    "status": "ok",
    "url": "https://old.parsewave.ai/",
@@ -155,10 +129,6 @@
      "text": "expert evaluations"
     }
    ]
-  },
-  {
-   "host": "panel.parsewave.ai",
-   "status": "no response"
   },
   {
    "host": "parsewave.ai",
@@ -200,14 +170,6 @@
   {
    "host": "sso.parsewave.ai",
    "status": "robots.txt disallows"
-  },
-  {
-   "host": "tb-api.parsewave.ai",
-   "status": "no response"
-  },
-  {
-   "host": "tb.parsewave.ai",
-   "status": "no response"
   },
   {
    "host": "winnie.parsewave.ai",
@@ -274,6 +236,22 @@
   },
   {
    "url": "https://parsewave.ai/benchmark-research/osworld-v2",
+   "kind": "page"
+  },
+  {
+   "url": "https://parsewave.ai/hwbenchmark",
+   "kind": "page"
+  },
+  {
+   "url": "https://parsewave.ai/hwbenchmark/basalt",
+   "kind": "page"
+  },
+  {
+   "url": "https://parsewave.ai/hwbenchmark/cairn",
+   "kind": "page"
+  },
+  {
+   "url": "https://parsewave.ai/hwbenchmark/weir",
    "kind": "page"
   }
  ]

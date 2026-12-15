@@ -147,11 +147,6 @@
    "title": "pre.dev blog | Long Horizon Coding Agent",
    "links": [
     {
-     "url": "https://pre.dev/",
-     "kind": "page",
-     "text": "Pricing"
-    },
-    {
      "url": "https://pre.dev/blog/most-frontier-coding-tasks-are-useless-for-rl-part-2/",
      "kind": "page",
      "text": "Labs Most \u201cFrontier\u201d Coding Tasks Are Useless for RL [Part 2] How do long-horizon RL environments actually scale coding "
@@ -175,6 +170,11 @@
      "url": "https://pre.dev/blog/we-made-claude-code-2x-faster-and-1-8x-cheaper-in-chrome/",
      "kind": "page",
      "text": "Benchmarks We made Claude Code 2x faster and 1.8x cheaper in Chrome Same agent, same model, same Chrome. Swapping Claude"
+    },
+    {
+     "url": "https://pre.dev/pricing",
+     "kind": "page",
+     "text": "Pricing"
     }
    ]
   },
@@ -230,7 +230,7 @@
    "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
-     "url": "https://pre.dev/",
+     "url": "https://pre.dev/pricing",
      "kind": "page",
      "text": "[pricing]"
     }
@@ -280,7 +280,7 @@
    "host": "docs.pre.dev",
    "status": "ok",
    "url": "https://docs.pre.dev/overview",
-   "title": "pre.dev docs - pre.dev",
+   "title": "pre.dev docs: a coding harness for any model - pre.dev",
    "links": [
     {
      "url": "https://docs.pre.dev/coding-agent/integrations/env-vars",
@@ -525,7 +525,7 @@
    "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
-     "url": "https://pre.dev/",
+     "url": "https://pre.dev/pricing",
      "kind": "page",
      "text": "[pricing]"
     }
@@ -588,10 +588,7 @@
   },
   {
    "host": "speedread.pre.dev",
-   "status": "ok",
-   "url": "https://speedread.pre.dev/",
-   "title": "SpeedRead \u2014 Read Faster",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "sportsmanagementschool.pre.dev",
@@ -628,7 +625,7 @@
    "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
-     "url": "https://pre.dev/",
+     "url": "https://pre.dev/pricing",
      "kind": "page",
      "text": "[pricing]"
     }
@@ -672,7 +669,7 @@
    "title": "pre.dev | Intelligence Compounds in Code",
    "links": [
     {
-     "url": "https://pre.dev/",
+     "url": "https://pre.dev/pricing",
      "kind": "page",
      "text": "[pricing]"
     }
