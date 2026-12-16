@@ -8,7 +8,7 @@
  "accounts.delivery.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "172.64.153.110",
+  "ip": "104.18.34.146",
   "live": true
  },
  "accounts.forge.afterquery.com": {
@@ -32,7 +32,7 @@
  "accounts.security.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "172.64.153.110",
+  "ip": "104.18.34.146",
   "live": true
  },
  "accounts.services.afterquery.com": {
@@ -44,13 +44,13 @@
  "accounts.whitebox.afterquery.com": {
   "first_seen": "2026-11-13",
   "last_seen": "2026-12-16",
-  "ip": "172.64.153.110",
+  "ip": "104.18.34.146",
   "live": true
  },
  "afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.65",
+  "ip": "64.239.109.193",
   "live": true
  },
  "api.prod.aether.afterquery.com": {
@@ -67,8 +67,8 @@
  },
  "atrium.afterquery.com": {
   "first_seen": "2026-10-11",
-  "last_seen": "2026-12-14",
-  "ip": "64.239.109.65",
+  "last_seen": "2026-12-16",
+  "ip": "64.239.123.65",
   "live": true
  },
  "auth.aether.afterquery.com": {
@@ -98,7 +98,7 @@
  "breachforces.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.1",
+  "ip": "64.239.123.65",
   "live": true
  },
  "candidates.afterquery.com": {
@@ -116,7 +116,7 @@
  "clerk.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.193",
+  "ip": "64.239.109.1",
   "live": true
  },
  "clerk.delivery.afterquery.com": {
@@ -128,7 +128,7 @@
  "clerk.forge.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "104.18.34.146",
+  "ip": "172.64.153.110",
   "live": true
  },
  "clerk.inference.afterquery.com": {
@@ -140,7 +140,7 @@
  "clerk.quill.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "172.64.153.110",
+  "ip": "104.18.34.146",
   "live": true
  },
  "clerk.security.afterquery.com": {
@@ -152,7 +152,7 @@
  "clerk.services.afterquery.com": {
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-16",
-  "ip": "104.18.34.146",
+  "ip": "172.64.153.110",
   "live": true
  },
  "clerk.whitebox.afterquery.com": {
@@ -169,8 +169,8 @@
  },
  "compute.afterquery.com": {
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-14",
-  "ip": "64.239.109.65",
+  "last_seen": "2026-12-16",
+  "ip": "64.239.123.129",
   "live": true
  },
  "core.afterquery.com": {
@@ -187,7 +187,7 @@
  },
  "data.afterquery.com": {
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "ip": "64.239.123.129",
   "live": true
  },
@@ -212,7 +212,7 @@
  "docs.afterquery.com": {
   "first_seen": "2026-10-13",
   "last_seen": "2026-12-16",
-  "ip": "66.33.60.129",
+  "ip": "76.76.21.61",
   "live": true
  },
  "e.experts.afterquery.com": {
@@ -224,7 +224,7 @@
  "egg.reviewer.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.65",
+  "ip": "64.239.109.193",
   "live": true
  },
  "ender-test-research.afterquery.com": {
@@ -260,13 +260,19 @@
  "fd-api.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.123.193",
+  "ip": "64.239.123.1",
   "live": true
  },
  "goopy.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
   "ip": "35.227.204.194",
+  "live": true
+ },
+ "inference.afterquery.com": {
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "ip": "76.76.21.21",
   "live": true
  },
  "mask.internal.afterquery.com": {
@@ -284,19 +290,19 @@
  "pay.afterquery.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-16",
-  "ip": "64.239.123.193",
+  "ip": "64.239.123.65",
   "live": true
  },
  "quality-check.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.123.193",
+  "ip": "64.239.123.1",
   "live": true
  },
  "sec.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.123.129",
+  "ip": "64.239.123.193",
   "live": true
  },
  "security.afterquery.com": {
@@ -313,14 +319,14 @@
  },
  "team.afterquery.com": {
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-14",
-  "ip": "64.239.109.193",
+  "last_seen": "2026-12-16",
+  "ip": "64.239.109.65",
   "live": true
  },
  "test.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "216.150.1.1",
+  "ip": "216.150.1.129",
   "live": true
  },
  "tg.internal.afterquery.com": {
@@ -332,7 +338,7 @@
  "trust.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "76.76.21.123",
+  "ip": "66.33.60.129",
   "live": true
  },
  "turing-backend.afterquery.com": {
@@ -344,7 +350,7 @@
  "weave-demo-be.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.123.193",
+  "ip": "64.239.109.1",
   "live": true
  },
  "whitebox.afterquery.com": {
@@ -356,7 +362,7 @@
  "www.afterquery.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.129",
+  "ip": "64.239.123.65",
   "live": true
  },
  "www.auth.afterquery.com": {
@@ -368,7 +374,7 @@
  "www.pay.afterquery.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-16",
-  "ip": "64.239.109.65",
+  "ip": "64.239.123.193",
   "live": true
  }
 }
