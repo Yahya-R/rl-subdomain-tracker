@@ -2,6 +2,17 @@
 
 ## 2026-12-16
 
+### abundant.ai
+- trust.abundant.ai (104.21.56.158)
+
+### datacurve.ai
+- pr-391.mira-machine.datacurve.ai (172.67.191.226)
+
+### uber.com
+- christchurch.cfe.uber.com (no DNS)
+
+## 2026-12-16
+
 ### chakra.dev
 - samples.chakra.dev (216.150.1.1)
 
