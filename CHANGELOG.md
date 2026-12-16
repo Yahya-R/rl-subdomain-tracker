@@ -2,6 +2,26 @@
 
 ## 2026-12-16
 
+### afterquery.com
+- inference.afterquery.com (76.76.21.21)
+
+### datacurve.ai
+- pr-392.mira-machine.datacurve.ai (104.21.20.75)
+- pr-407.mira-machine.datacurve.ai (172.67.191.226)
+- pr-413.mira-machine.datacurve.ai (104.21.20.75)
+- pr-415.mira-machine.datacurve.ai (172.67.191.226)
+
+### pre.dev
+- agent-api.pre.dev (104.18.9.169)
+- agent-brain.pre.dev (104.18.9.169)
+- agent-web.pre.dev (104.18.9.169)
+
+### tastelabs.com
+- mcp.hdp.staging.tastelabs.com (34.8.139.170)
+- payment-center.tastemaker.pro.tastelabs.com (104.20.16.112)
+
+## 2026-12-16
+
 ### abundant.ai
 - trust.abundant.ai (104.21.56.158)
 
