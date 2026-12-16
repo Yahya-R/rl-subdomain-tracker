@@ -1,5 +1,30 @@
 # New subdomains
 
+## 2026-12-16
+
+### chakra.dev
+- samples.chakra.dev (216.150.1.1)
+
+### datacurve.ai
+- pr-323.mira-machine.datacurve.ai (172.67.191.226)
+- pr-326.mira-machine.datacurve.ai (172.67.191.226)
+- pr-328.mira-machine.datacurve.ai (172.67.191.226)
+- pr-342.mira-machine.datacurve.ai (104.21.20.75)
+- pr-344.mira-machine.datacurve.ai (104.21.20.75)
+- pr-365.mira-machine.datacurve.ai (172.67.191.226)
+- pr-370.mira-machine.datacurve.ai (172.67.191.226)
+- pr-372.mira-machine.datacurve.ai (104.21.20.75)
+- pr-382.mira-machine.datacurve.ai (104.21.20.75)
+- pr-383.mira-machine.datacurve.ai (172.67.191.226)
+
+### gr.inc
+- clerk.platform.gr.inc (172.64.153.110)
+- platform.gr.inc (34.160.223.52)
+
+### uber.com
+- arun39.dev.uber.com (no DNS)
+- tesla-interceptor-7e.dev.uber.com (no DNS)
+
 ## 2026-12-14
 
 ### deeptune.ai
