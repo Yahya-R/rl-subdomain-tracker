@@ -301,8 +301,8 @@
  "cua.ai": {
   "sources": {
    "crtsh": 791,
-   "certspotter": 30,
-   "hackertarget": 30,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 500,
    "wayback": 291,
    "rapiddns": 0,
@@ -318,8 +318,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:06",
-  "failed_sources": []
+  "last_scan": "2026-12-16T04:00",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "datacurve.ai": {
   "sources": {
@@ -725,8 +727,8 @@
  "incalmo.ai": {
   "sources": {
    "crtsh": 4,
-   "certspotter": 4,
-   "hackertarget": 3,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": null,
    "rapiddns": 0,
@@ -742,8 +744,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:05",
+  "last_scan": "2026-12-16T03:59",
   "failed_sources": [
+   "certspotter",
    "wayback"
   ]
  },
@@ -910,7 +913,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 3,
-   "wayback": 8,
+   "wayback": null,
    "rapiddns": 1,
    "c99": 0
   },
@@ -924,9 +927,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-14T06:54",
+  "last_scan": "2026-12-16T03:57",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "micro1.ai": {
@@ -949,7 +953,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-14T06:54",
+  "last_scan": "2026-12-16T04:01",
   "failed_sources": [
    "certspotter",
    "crtsh"
@@ -1288,8 +1292,8 @@
  "refresh.dev": {
   "sources": {
    "crtsh": 17,
-   "certspotter": 10,
-   "hackertarget": 11,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 49,
    "wayback": null,
    "rapiddns": 0,
@@ -1305,8 +1309,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:03",
+  "last_scan": "2026-12-16T03:59",
   "failed_sources": [
+   "certspotter",
    "wayback"
   ]
  },
@@ -1464,8 +1469,8 @@
  "tacitlabs.co": {
   "sources": {
    "crtsh": 2,
-   "certspotter": 2,
-   "hackertarget": 1,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": 2,
    "rapiddns": 0,
@@ -1481,8 +1486,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:07",
-  "failed_sources": []
+  "last_scan": "2026-12-16T04:01",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "tastelabs.com": {
   "sources": {
@@ -1611,9 +1618,9 @@
   "sources": {
    "crtsh": 5,
    "certspotter": 2,
-   "hackertarget": 4,
+   "hackertarget": 0,
    "subdomain_center": 5,
-   "wayback": null,
+   "wayback": 4,
    "rapiddns": 2,
    "c99": 0
   },
@@ -1627,10 +1634,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:09",
-  "failed_sources": [
-   "wayback"
-  ]
+  "last_scan": "2026-12-16T04:01",
+  "failed_sources": []
  },
  "verita-ai.com": {
   "sources": {
@@ -1687,10 +1692,10 @@
  "vmax.ai": {
   "sources": {
    "crtsh": 3,
-   "certspotter": 3,
-   "hackertarget": 2,
-   "subdomain_center": null,
-   "wayback": 1,
+   "certspotter": null,
+   "hackertarget": 0,
+   "subdomain_center": 2,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1704,9 +1709,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-15T05:09",
+  "last_scan": "2026-12-16T04:02",
   "failed_sources": [
-   "subdomain_center"
+   "certspotter",
+   "wayback"
   ]
  },
  "wirestock.io": {
