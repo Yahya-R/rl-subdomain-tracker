@@ -31,49 +31,49 @@
  },
  "adobe.australiaeast.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.canadacentral.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.eastus2.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.southindia.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.switzerlandnorth.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.uksouth.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.westeurope.azure.patronus.ai": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "adobe.westus3.azure.patronus.ai": {
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
@@ -152,7 +152,7 @@
  "api.patronus.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-17",
-  "ip": "98.88.167.20",
+  "ip": "34.201.190.1",
   "live": true
  },
  "app-cegid.azure.onprem.patronus.ai": {
@@ -247,20 +247,20 @@
  },
  "app.relay.sandbox.patronus.ai": {
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-13",
-  "ip": "108.138.246.116",
+  "last_seen": "2026-12-17",
+  "ip": "3.170.19.121",
   "live": true
  },
  "apps.dev.private.patronus.ai": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
  "atlas.patronus.ai": {
   "first_seen": "2026-11-11",
   "last_seen": "2026-12-17",
-  "ip": "184.197.155.90",
+  "ip": "23.21.72.95",
   "live": true
  },
  "auth.dev.patronus.ai": {
@@ -283,7 +283,7 @@
  },
  "auth0-poc.sandbox.patronus.ai": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "13.219.64.231",
   "live": true
  },
@@ -302,19 +302,19 @@
  "behavioral.rl.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "3.169.173.117",
+  "ip": "13.35.78.39",
   "live": true
  },
  "bonus.patronus.ai": {
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-13",
-  "ip": "18.244.214.64",
+  "last_seen": "2026-12-17",
+  "ip": "3.170.3.3",
   "live": true
  },
  "cdn.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "143.204.1.6",
+  "ip": "13.35.78.106",
   "live": true
  },
  "chat.patronus.ai": {
@@ -338,7 +338,7 @@
  "data.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "142.250.107.121",
+  "ip": "172.253.62.121",
   "live": true
  },
  "data.private.patronus.ai": {
@@ -380,7 +380,7 @@
  "docs.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "52.22.24.65",
+  "ip": "32.194.231.60",
   "live": true
  },
  "docs1.patronus.ai": {
@@ -392,7 +392,7 @@
  "dwm.patronus.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-17",
-  "ip": "3.230.213.122",
+  "ip": "54.160.2.88",
   "live": true
  },
  "echoserver.adobe.eastus2.azure.patronus.ai": {
@@ -433,7 +433,7 @@
  },
  "falcon.rl.patronus.ai": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "",
   "live": false
  },
@@ -488,7 +488,7 @@
  "minibatch.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "34.203.131.36",
+  "ip": "18.215.191.151",
   "live": true
  },
  "models.internal.patronus.ai": {
@@ -613,13 +613,13 @@
  },
  "poc-alb.sandbox.patronus.ai": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-13",
-  "ip": "18.211.184.46",
+  "last_seen": "2026-12-17",
+  "ip": "13.219.64.231",
   "live": true
  },
  "poc-int.sandbox.patronus.ai": {
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "ip": "100.48.197.50",
   "live": true
  },
@@ -643,8 +643,8 @@
  },
  "qc.falcon.rl.patronus.ai": {
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
-  "ip": "54.236.97.114",
+  "last_seen": "2026-12-17",
+  "ip": "100.49.94.170",
   "live": true
  },
  "research.patronus.ai": {
@@ -656,7 +656,7 @@
  "rewrite.minibatch.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "184.196.227.67",
+  "ip": "184.195.140.84",
   "live": true
  },
  "rl.patronus.ai": {
@@ -679,8 +679,8 @@
  },
  "solar.rl.patronus.ai": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-13",
-  "ip": "100.57.62.67",
+  "last_seen": "2026-12-17",
+  "ip": "44.219.198.254",
   "live": true
  },
  "speedrunbench.sandbox.patronus.ai": {
@@ -722,7 +722,7 @@
  "wiki.rl.patronus.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-17",
-  "ip": "185.199.109.153",
+  "ip": "185.199.108.153",
   "live": true
  },
  "www.admin-cegid.azure.onprem.patronus.ai": {
