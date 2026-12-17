@@ -2,6 +2,17 @@
 
 ## 2026-12-17
 
+### afterquery.com
+- mitra.tg.internal.afterquery.com (100.117.209.65)
+
+### emulated.so
+- partners.emulated.so (216.150.1.193)
+
+### reasoncore.ai
+- blender.reasoncore.ai (153.52.255.50)
+
+## 2026-12-17
+
 ### datacurve.ai
 - pr-441.mira-machine.datacurve.ai (104.21.20.75)
 - worker-pr-421.mira-machine.datacurve.ai (172.67.191.226)
