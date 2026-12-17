@@ -1,5 +1,12 @@
 # New subdomains
 
+## 2026-12-17
+
+### datacurve.ai
+- pr-441.mira-machine.datacurve.ai (104.21.20.75)
+- worker-pr-421.mira-machine.datacurve.ai (172.67.191.226)
+- worker-production.mira-machine.datacurve.ai (172.67.191.226)
+
 ## 2026-12-16
 
 ### afterquery.com
