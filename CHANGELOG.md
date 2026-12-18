@@ -2,6 +2,15 @@
 
 ## 2026-12-18
 
+### gr.inc
+- search.gr.inc (34.160.223.52)
+
+### uber.com
+- volkswagen-forte-4.dev.uber.com (no DNS)
+- yifangk.dev.uber.com (no DNS)
+
+## 2026-12-18
+
 ### turing.com
 - gdpval-worker-beta-pr-1011.rd.atlas.turing.com (136.68.81.194)
 - gdpval-worker-beta-pr-1021.rd.atlas.turing.com (no DNS)
