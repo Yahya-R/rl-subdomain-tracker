@@ -2,13 +2,13 @@
  "adm.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.86",
+  "ip": "3.167.99.22",
   "live": true
  },
  "admin.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.102",
+  "ip": "3.170.3.114",
   "live": true
  },
  "adminvh.micro1.ai": {
@@ -20,7 +20,7 @@
  "agora.cortex.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.42",
+  "ip": "13.227.65.32",
   "live": true
  },
  "ai-interviewer.micro1.ai": {
@@ -74,7 +74,7 @@
  "api-dev.forms.merit.micro1.ai": {
   "first_seen": "2026-10-25",
   "last_seen": "2026-12-18",
-  "ip": "100.29.244.101",
+  "ip": "35.168.164.88",
   "live": true
  },
  "api-dev.mercury.micro1.ai": {
@@ -86,7 +86,7 @@
  "api-dev.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "100.63.193.56",
+  "ip": "52.204.148.236",
   "live": true
  },
  "api-dev.robotics.micro1.ai": {
@@ -104,7 +104,13 @@
  "api-dev.titan.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "98.82.46.110",
+  "ip": "",
+  "live": false
+ },
+ "api-int-agent.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "3.215.238.202",
   "live": true
  },
  "api-llm-sequoia.realm.micro1.ai": {
@@ -163,7 +169,7 @@
  },
  "api.ai-recommendation.micro1.ai": {
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-18",
   "ip": "44.212.122.178",
   "live": true
  },
@@ -194,7 +200,7 @@
  "api.cdp.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "54.183.242.26",
+  "ip": "13.56.104.201",
   "live": true
  },
  "api.company.micro1.ai": {
@@ -253,7 +259,7 @@
  },
  "api.helix.micro1.ai": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "ip": "18.207.72.108",
   "live": true
  },
@@ -320,13 +326,13 @@
  "api.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "34.198.229.137",
+  "ip": "54.80.166.188",
   "live": true
  },
  "api.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.56",
+  "ip": "13.249.30.23",
   "live": true
  },
  "api.neptune.micro1.ai": {
@@ -343,7 +349,7 @@
  },
  "api.prod-search.kai.micro1.ai": {
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-18",
   "ip": "100.61.248.189",
   "live": true
  },
@@ -356,7 +362,7 @@
  "api.realm.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "32.193.130.134",
+  "ip": "100.50.213.228",
   "live": true
  },
  "api.realtime-ai-interview.micro1.ai": {
@@ -380,13 +386,13 @@
  "api.robotics.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "100.60.185.50",
+  "ip": "54.83.54.37",
   "live": true
  },
  "api.roots.micro1.ai": {
   "first_seen": "2026-10-15",
   "last_seen": "2026-12-18",
-  "ip": "52.1.15.95",
+  "ip": "3.220.251.216",
   "live": true
  },
  "api.shelf.micro1.ai": {
@@ -500,13 +506,13 @@
  "assets-cdn.zara.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.60",
+  "ip": "13.226.238.17",
   "live": true
  },
  "assets.micro1.ai": {
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-13",
-  "ip": "3.168.86.84",
+  "last_seen": "2026-12-18",
+  "ip": "3.167.56.116",
   "live": true
  },
  "astra.titan.micro1.ai": {
@@ -554,13 +560,13 @@
  "cdp.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.48",
+  "ip": "3.171.76.79",
   "live": true
  },
  "client.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.24",
+  "ip": "13.226.238.12",
   "live": true
  },
  "clientk.micro1.ai": {
@@ -577,8 +583,8 @@
  },
  "comm.micro1.ai": {
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-13",
-  "ip": "52.85.151.45",
+  "last_seen": "2026-12-18",
+  "ip": "13.226.238.72",
   "live": true
  },
  "community.micro1.ai": {
@@ -590,7 +596,7 @@
  "company.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.125",
+  "ip": "18.67.76.19",
   "live": true
  },
  "compiler.micro1.ai": {
@@ -620,7 +626,7 @@
  "core.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.95",
+  "ip": "18.165.83.89",
   "live": true
  },
  "core.research.merit.micro1.ai": {
@@ -632,13 +638,13 @@
  "cortex.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.108",
+  "ip": "18.67.65.74",
   "live": true
  },
  "dagster-dev.forms.merit.micro1.ai": {
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
-  "ip": "3.220.153.253",
+  "last_seen": "2026-12-18",
+  "ip": "100.29.244.101",
   "live": true
  },
  "dagster-dev.merit.micro1.ai": {
@@ -662,25 +668,25 @@
  "dagster-prod.forms.merit.micro1.ai": {
   "first_seen": "2026-10-14",
   "last_seen": "2026-12-18",
-  "ip": "34.198.229.137",
+  "ip": "54.80.166.188",
   "live": true
  },
  "dagster-staging.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "52.204.148.236",
+  "ip": "100.63.193.56",
   "live": true
  },
  "dagster.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "34.198.229.137",
+  "ip": "54.80.166.188",
   "live": true
  },
  "data.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.43",
+  "ip": "3.162.103.109",
   "live": true
  },
  "dev-api.finance.micro1.ai": {
@@ -776,7 +782,7 @@
  "downloader.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.4",
+  "ip": "3.167.112.37",
   "live": true
  },
  "ecosystem.micro1.ai": {
@@ -800,13 +806,13 @@
  "fin.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.96",
+  "ip": "3.167.37.13",
   "live": true
  },
  "finance.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.86",
+  "ip": "3.171.61.93",
   "live": true
  },
  "flow-orchestration.micro1.ai": {
@@ -818,19 +824,19 @@
  "flow.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "54.243.179.43",
+  "ip": "3.223.218.229",
   "live": true
  },
  "fly-agent-demo.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.20",
+  "ip": "13.226.238.6",
   "live": true
  },
  "forms.merit.micro1.ai": {
   "first_seen": "2026-10-17",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.4",
+  "ip": "3.170.19.109",
   "live": true
  },
  "gpt-vetting-feedbacks.micro1.ai": {
@@ -860,13 +866,13 @@
  "health-experts.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "172.253.117.121",
+  "ip": "172.253.62.121",
   "live": true
  },
  "helix.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.79",
+  "ip": "3.171.100.84",
   "live": true
  },
  "hgs-recruiter.micro1.ai": {
@@ -878,7 +884,7 @@
  "horizon.robotics.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.193",
   "live": true
  },
  "horizon.titan.micro1.ai": {
@@ -896,13 +902,13 @@
  "humandata.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.95",
+  "ip": "18.160.18.13",
   "live": true
  },
  "intelligence.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.71",
+  "ip": "13.226.209.41",
   "live": true
  },
  "interview-api.micro1.ai": {
@@ -920,7 +926,7 @@
  "interview.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.5",
+  "ip": "3.167.88.21",
   "live": true
  },
  "interviewc.micro1.ai": {
@@ -932,7 +938,7 @@
  "jobs.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.17",
+  "ip": "3.170.19.89",
   "live": true
  },
  "jupiter.micro1.ai": {
@@ -944,7 +950,7 @@
  "kai.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.72",
+  "ip": "13.226.209.72",
   "live": true
  },
  "kb.micro1.ai": {
@@ -962,19 +968,19 @@
  "lab.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.193",
   "live": true
  },
  "library.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "76.76.21.98",
+  "ip": "76.76.21.123",
   "live": true
  },
  "link.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "91.197.243.143",
+  "ip": "207.174.61.1",
   "live": true
  },
  "livekit-template.interview.micro1.ai": {
@@ -1010,7 +1016,7 @@
  "lumi.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.11",
+  "ip": "108.138.64.46",
   "live": true
  },
  "m1-videos.cdn.micro1.ai": {
@@ -1046,7 +1052,7 @@
  "merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.127",
+  "ip": "13.226.209.19",
   "live": true
  },
  "micro1.ai": {
@@ -1054,6 +1060,12 @@
   "last_seen": "2026-12-18",
   "ip": "198.202.211.1",
   "live": true
+ },
+ "mist.titan.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "",
+  "live": false
  },
  "mocha.titan.micro1.ai": {
   "first_seen": "2026-10-05",
@@ -1075,44 +1087,44 @@
  },
  "new-qa.company.micro1.ai": {
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-13",
-  "ip": "18.238.192.91",
+  "last_seen": "2026-12-18",
+  "ip": "13.35.78.67",
   "live": true
  },
  "new-stage.admin.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.15",
+  "ip": "108.138.85.68",
   "live": true
  },
  "new-stage.client.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.107",
+  "ip": "18.165.98.23",
   "live": true
  },
  "new-stage.company.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.127",
+  "ip": "13.226.209.91",
   "live": true
  },
  "new-stage.downloader.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.83",
+  "ip": "18.67.65.87",
   "live": true
  },
  "new-stage.finance.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.29",
+  "ip": "18.67.76.45",
   "live": true
  },
  "new-stage.forms.merit.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.47",
+  "ip": "3.171.76.76",
   "live": true
  },
  "new-stage.intelligence.micro1.ai": {
@@ -1124,43 +1136,43 @@
  "new-stage.jobs.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.44",
+  "ip": "13.226.209.52",
   "live": true
  },
  "new-stage.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.71",
+  "ip": "52.85.193.121",
   "live": true
  },
  "new-stage.refer.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.99",
+  "ip": "18.160.46.93",
   "live": true
  },
  "new-stage.req.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.57",
+  "ip": "18.165.98.73",
   "live": true
  },
  "new-stage.talent.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.40",
+  "ip": "52.85.193.32",
   "live": true
  },
  "new-stage.tc.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.8",
+  "ip": "52.85.193.93",
   "live": true
  },
  "new-stage.ticketing.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.23",
+  "ip": "13.226.209.125",
   "live": true
  },
  "notify.expert.micro1.ai": {
@@ -1178,19 +1190,19 @@
  "ops.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.51",
+  "ip": "18.160.10.95",
   "live": true
  },
  "payroll.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.67",
+  "ip": "18.160.18.121",
   "live": true
  },
  "phoenix.titan.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "216.150.16.1",
+  "ip": "216.150.1.1",
   "live": true
  },
  "portal-api.micro1.ai": {
@@ -1199,16 +1211,70 @@
   "ip": "18.160.46.21",
   "live": true
  },
+ "pr1.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr2.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr3.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr4.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr5.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr6.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr7.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr8.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
+ "pr9.cdp.micro1.ai": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "ip": "184.169.130.158",
+  "live": true
+ },
  "pre-prod.forms.merit.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.41",
+  "ip": "3.170.19.34",
   "live": true
  },
  "pre-prod.merit.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.92",
+  "ip": "3.171.61.17",
   "live": true
  },
  "prism.micro1.ai": {
@@ -1262,7 +1328,7 @@
  "realm.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.6",
+  "ip": "13.226.238.109",
   "live": true
  },
  "realtime-ai-interview.micro1.ai": {
@@ -1286,13 +1352,13 @@
  "refer.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.47",
+  "ip": "3.167.112.6",
   "live": true
  },
  "req.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.106",
+  "ip": "18.165.98.39",
   "live": true
  },
  "research-fe.merit.micro1.ai": {
@@ -1322,7 +1388,7 @@
  "robotics.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.58",
+  "ip": "3.171.85.8",
   "live": true
  },
  "roots.micro1.ai": {
@@ -1340,7 +1406,7 @@
  "shelf.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.32",
+  "ip": "3.167.88.27",
   "live": true
  },
  "shopping.cortex.micro1.ai": {
@@ -1363,13 +1429,13 @@
  },
  "stage.academy.micro1.ai": {
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-13",
-  "ip": "13.249.74.17",
+  "last_seen": "2026-12-18",
+  "ip": "3.170.42.105",
   "live": true
  },
  "stage.agents.micro1.ai": {
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-18",
   "ip": "54.235.194.87",
   "live": true
  },
@@ -1382,19 +1448,19 @@
  "stage.cdp.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.119",
+  "ip": "3.162.112.60",
   "live": true
  },
  "stage.core.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.63",
+  "ip": "13.35.78.98",
   "live": true
  },
  "stage.data.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.99",
+  "ip": "18.160.41.15",
   "live": true
  },
  "stage.flow-orchestration.micro1.ai": {
@@ -1412,19 +1478,19 @@
  "stage.humandata.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.106",
+  "ip": "13.249.30.20",
   "live": true
  },
  "stage.kai.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.4",
+  "ip": "3.171.61.59",
   "live": true
  },
  "stage.ops.micro1.ai": {
   "first_seen": "2026-10-23",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.82",
+  "ip": "52.85.193.115",
   "live": true
  },
  "staging-api.lumi.micro1.ai": {
@@ -1435,26 +1501,26 @@
  },
  "staging.comm.micro1.ai": {
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-13",
-  "ip": "18.173.121.83",
+  "last_seen": "2026-12-18",
+  "ip": "52.85.193.53",
   "live": true
  },
  "staging.cortex.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.113",
+  "ip": "18.165.83.103",
   "live": true
  },
  "staging.realm.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "18.161.6.66",
+  "ip": "13.249.30.6",
   "live": true
  },
  "staging.robotics.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.88",
+  "ip": "18.67.76.35",
   "live": true
  },
  "staging.sunday.robotics.micro1.ai": {
@@ -1496,13 +1562,13 @@
  "talent.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.3",
+  "ip": "3.167.99.69",
   "live": true
  },
  "tc.micro1.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.123",
+  "ip": "18.165.98.104",
   "live": true
  },
  "telesto.titan.micro1.ai": {
@@ -1514,7 +1580,7 @@
  "ticketing.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.96",
+  "ip": "3.167.69.37",
   "live": true
  },
  "timer-rpk.kairo.micro1.ai": {
@@ -1538,7 +1604,7 @@
  "titan.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.125",
+  "ip": "13.249.30.9",
   "live": true
  },
  "trail.micro1.ai": {
@@ -1567,7 +1633,7 @@
  },
  "trust.micro1.ai": {
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "ip": "104.18.4.130",
   "live": true
  },
@@ -1616,13 +1682,13 @@
  "widget.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.56",
+  "ip": "3.171.100.97",
   "live": true
  },
  "www.admin.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.119",
+  "ip": "3.170.3.114",
   "live": true
  },
  "www.ai-interviewer.micro1.ai": {
@@ -1754,7 +1820,7 @@
  "www.client.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.113",
+  "ip": "13.226.238.57",
   "live": true
  },
  "www.community.micro1.ai": {
@@ -1808,7 +1874,7 @@
  "www.downloader.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.50",
+  "ip": "3.167.112.40",
   "live": true
  },
  "www.gpt-vetting-feedbacks.micro1.ai": {
@@ -1850,13 +1916,13 @@
  "www.interview.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "3.169.173.7",
+  "ip": "3.167.88.43",
   "live": true
  },
  "www.jobs.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.71",
+  "ip": "3.170.19.124",
   "live": true
  },
  "www.kb.micro1.ai": {
@@ -1922,7 +1988,7 @@
  "www.new-stage.client.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "3.175.34.98",
+  "ip": "18.165.98.32",
   "live": true
  },
  "www.payroll.micro1.ai": {
@@ -1940,7 +2006,7 @@
  "www.talent.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "3.163.24.3",
+  "ip": "3.167.99.28",
   "live": true
  },
  "www.titan.micro1.ai": {
@@ -1988,13 +2054,13 @@
  "www.zara.micro1.ai": {
   "first_seen": "2026-10-07",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.98",
+  "ip": "52.85.193.74",
   "live": true
  },
  "zara.micro1.ai": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-18",
-  "ip": "143.204.1.98",
+  "ip": "52.85.193.80",
   "live": true
  },
  "zion.micro1.ai": {
