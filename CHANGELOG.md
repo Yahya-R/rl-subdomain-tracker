@@ -1,5 +1,17 @@
 # New subdomains
 
+## 2026-12-18
+
+### turing.com
+- gdpval-worker-beta-pr-1011.rd.atlas.turing.com (136.68.81.194)
+- gdpval-worker-beta-pr-1021.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-1026.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-1031.rd.atlas.turing.com (no DNS)
+- tasks.stem.turing.com (136.68.247.252)
+
+### uber.com
+- dswa007.uber.com (no DNS)
+
 ## 2026-12-17
 
 ### afterquery.com
