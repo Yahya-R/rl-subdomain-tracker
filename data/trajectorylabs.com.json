@@ -260,8 +260,8 @@
  "dev8-platform.trajectorylabs.com": {
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
-  "ip": "44.238.232.135",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "dev8.staging.trajectorylabs.com": {
   "first_seen": "2026-10-07",
@@ -566,7 +566,7 @@
  "trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-19",
-  "ip": "104.18.12.25",
+  "ip": "104.18.13.25",
   "live": true
  },
  "viewer-ciproof.hawk.staging.trajectorylabs.com": {
@@ -722,7 +722,7 @@
  "www.trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-19",
-  "ip": "104.18.12.25",
+  "ip": "104.18.13.25",
   "live": true
  }
 }
