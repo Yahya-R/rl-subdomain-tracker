@@ -2,6 +2,17 @@
 
 ## 2026-12-19
 
+### datacurve.ai
+- polaris-e2e-7e2c4cee-8f1f-40f6-8ba3-a69358064871.datacurve.ai (104.21.20.75)
+
+### hud.ai
+- taskhub.hud.ai (104.26.12.157)
+
+### uber.com
+- cdn.us-west2-production-rtsp.cloud-native.uber.com (136.68.47.226)
+
+## 2026-12-19
+
 ### normal.ai
 - inbox.preview.normal.ai (104.26.12.239)
 
