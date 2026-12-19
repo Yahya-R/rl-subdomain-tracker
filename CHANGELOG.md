@@ -2,6 +2,21 @@
 
 ## 2026-12-19
 
+### normal.ai
+- inbox.preview.normal.ai (104.26.12.239)
+
+### originator.inc
+- chiron.originator.inc (104.26.9.62)
+- foundry.artifacts.data.originator.inc (104.26.8.62)
+- foundry.sol.data.originator.inc (104.26.8.62)
+- ori.artifacts.data.originator.inc (104.26.9.62)
+
+### uber.com
+- calendar.uber.com (no DNS)
+- seshank.dev.uber.com (no DNS)
+
+## 2026-12-19
+
 ### datacurve.ai
 - pr-442.mira-machine.datacurve.ai (172.67.191.226)
 - pr-444.mira-machine.datacurve.ai (104.21.20.75)
