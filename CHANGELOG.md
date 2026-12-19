@@ -1,5 +1,20 @@
 # New subdomains
 
+## 2026-12-19
+
+### datacurve.ai
+- pr-442.mira-machine.datacurve.ai (172.67.191.226)
+- pr-444.mira-machine.datacurve.ai (104.21.20.75)
+- pr-446.mira-machine.datacurve.ai (172.67.191.226)
+- pr-447.mira-machine.datacurve.ai (104.21.20.75)
+- pr-452.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-442.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-447.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-452.mira-machine.datacurve.ai (172.67.191.226)
+
+### trajectorylabs.com
+- dev8-platform.trajectorylabs.com (44.238.232.135)
+
 ## 2026-12-18
 
 ### micro1.ai
