@@ -77,10 +77,10 @@
  "andromede.ai": {
   "sources": {
    "crtsh": 100,
-   "certspotter": 7,
+   "certspotter": null,
    "hackertarget": 0,
-   "subdomain_center": 3,
-   "wayback": null,
+   "subdomain_center": null,
+   "wayback": 1,
    "rapiddns": 0,
    "c99": 0
   },
@@ -94,9 +94,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:20",
+  "last_scan": "2026-12-20T14:48",
   "failed_sources": [
-   "wayback"
+   "certspotter",
+   "subdomain_center"
   ]
  },
  "anthromind.com": {
@@ -875,7 +876,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 283,
-   "wayback": null,
+   "wayback": 160,
    "rapiddns": 3,
    "c99": 0
   },
@@ -889,10 +890,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:21",
+  "last_scan": "2026-12-20T14:49",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "metaphi.ai": {
@@ -1092,7 +1092,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:19",
+  "last_scan": "2026-12-20T14:48",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1391,7 +1391,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:19",
+  "last_scan": "2026-12-20T14:48",
   "failed_sources": [
    "certspotter"
   ]
@@ -1473,35 +1473,10 @@
  },
  "tastelabs.com": {
   "sources": {
-   "crtsh": 74,
+   "crtsh": 75,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 4,
-   "wayback": 7,
-   "rapiddns": 1,
-   "c99": 0
-  },
-  "proven": [
-   "c99",
-   "certspotter",
-   "crtsh",
-   "hackertarget",
-   "rapiddns",
-   "subdomain_center",
-   "wayback"
-  ],
-  "complete": true,
-  "last_scan": "2026-12-20T05:18",
-  "failed_sources": [
-   "certspotter"
-  ]
- },
- "thetasoftware.com": {
-  "sources": {
-   "crtsh": 3,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": 2,
    "wayback": null,
    "rapiddns": 1,
    "c99": 0
@@ -1516,10 +1491,35 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:17",
+  "last_scan": "2026-12-20T14:46",
   "failed_sources": [
    "certspotter",
    "wayback"
+  ]
+ },
+ "thetasoftware.com": {
+  "sources": {
+   "crtsh": 3,
+   "certspotter": null,
+   "hackertarget": 0,
+   "subdomain_center": 2,
+   "wayback": 2,
+   "rapiddns": 1,
+   "c99": 0
+  },
+  "proven": [
+   "c99",
+   "certspotter",
+   "crtsh",
+   "hackertarget",
+   "rapiddns",
+   "subdomain_center",
+   "wayback"
+  ],
+  "complete": true,
+  "last_scan": "2026-12-20T14:45",
+  "failed_sources": [
+   "certspotter"
   ]
  },
  "trajectorylabs.com": {
@@ -1549,11 +1549,11 @@
  },
  "turing.com": {
   "sources": {
-   "crtsh": 1738,
+   "crtsh": 1761,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 500,
-   "wayback": null,
+   "wayback": 2,
    "rapiddns": 28,
    "c99": 0
   },
@@ -1567,10 +1567,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:19",
+  "last_scan": "2026-12-20T14:47",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "uber.com": {
@@ -1655,7 +1654,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 8,
-   "wayback": null,
+   "wayback": 10,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1669,10 +1668,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-20T05:18",
+  "last_scan": "2026-12-20T14:46",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "vmax.ai": {
