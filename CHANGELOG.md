@@ -1,5 +1,11 @@
 # New subdomains
 
+## 2026-12-20
+
+### datacurve.ai
+- polaris-e2e-8b8c64f1-d9cb-4be2-b9a8-c40c8664f373.datacurve.ai (172.67.191.226)
+- worker-pr-464.mira-machine.datacurve.ai (104.21.20.75)
+
 ## 2026-12-19
 
 ### datacurve.ai
