@@ -3,6 +3,11 @@
 ## 2026-12-20
 
 ### datacurve.ai
+- worker-pr-466.mira-machine.datacurve.ai (172.67.191.226)
+
+## 2026-12-20
+
+### datacurve.ai
 - pr-464.mira-machine.datacurve.ai (172.67.191.226)
 
 ## 2026-12-20
