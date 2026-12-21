@@ -2,6 +2,12 @@
 
 ## 2026-12-21
 
+### datacurve.ai
+- pr-465.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-470.mira-machine.datacurve.ai (104.21.20.75)
+
+## 2026-12-21
+
 ### bespokelabs.ai
 - website-pilot.bespokelabs.ai (172.66.155.249)
 
