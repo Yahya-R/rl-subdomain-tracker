@@ -3,6 +3,20 @@
 ## 2026-12-20
 
 ### datacurve.ai
+- pr-470.mira-machine.datacurve.ai (172.67.191.226)
+
+### micro1.ai
+- ci.stage.agents.micro1.ai (184.195.84.62)
+- slack.stage.agents.micro1.ai (184.195.84.62)
+- stage.helix.micro1.ai (143.204.1.102)
+- stage.zara-search.micro1.ai (3.169.173.101)
+
+### uber.com
+- daewoo-scoupe-9q.dev.uber.com (no DNS)
+
+## 2026-12-20
+
+### datacurve.ai
 - worker-pr-466.mira-machine.datacurve.ai (172.67.191.226)
 
 ## 2026-12-20
