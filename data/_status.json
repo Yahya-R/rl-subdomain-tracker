@@ -226,10 +226,10 @@
  "bespokelabs.ai": {
   "sources": {
    "crtsh": 29,
-   "certspotter": null,
+   "certspotter": 29,
    "hackertarget": 32,
    "subdomain_center": 18,
-   "wayback": 10,
+   "wayback": null,
    "rapiddns": 3,
    "c99": 0
   },
@@ -243,9 +243,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-21T05:35",
+  "last_scan": "2026-12-21T18:03",
   "failed_sources": [
-   "certspotter"
+   "wayback"
   ]
  },
  "chakra.dev": {
@@ -293,7 +293,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-21T05:36",
+  "last_scan": "2026-12-21T18:04",
   "failed_sources": [
    "certspotter"
   ]
@@ -1230,10 +1230,10 @@
  },
  "quesma.com": {
   "sources": {
-   "crtsh": 14,
+   "crtsh": 15,
    "certspotter": null,
    "hackertarget": 15,
-   "subdomain_center": null,
+   "subdomain_center": 25,
    "wayback": null,
    "rapiddns": 0,
    "c99": 0
@@ -1248,10 +1248,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-21T05:36",
+  "last_scan": "2026-12-21T18:06",
   "failed_sources": [
    "certspotter",
-   "subdomain_center",
    "wayback"
   ]
  },
@@ -1357,7 +1356,7 @@
   "sources": {
    "crtsh": 32,
    "certspotter": 20,
-   "hackertarget": 30,
+   "hackertarget": 31,
    "subdomain_center": 67,
    "wayback": 16,
    "rapiddns": 1,
@@ -1373,7 +1372,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-21T05:35",
+  "last_scan": "2026-12-21T18:04",
   "failed_sources": []
  },
  "snorkel.ai": {
