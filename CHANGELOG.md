@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2026-12-21
+
+### bespokelabs.ai
+- website-pilot.bespokelabs.ai (172.66.155.249)
+
 ## 2026-12-20
 
 ### datacurve.ai
