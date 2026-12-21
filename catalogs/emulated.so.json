@@ -1,6 +1,6 @@
 {
  "domain": "emulated.so",
- "live_hosts": 3,
+ "live_hosts": 4,
  "pages": [
   {
    "host": "datasets.emulated.so",
@@ -18,6 +18,13 @@
      "text": "Software Development Automation Benchmark"
     }
    ]
+  },
+  {
+   "host": "partners.emulated.so",
+   "status": "ok",
+   "url": "https://partners.emulated.so/",
+   "title": "Data partnerships",
+   "links": []
   },
   {
    "host": "samples.emulated.so",

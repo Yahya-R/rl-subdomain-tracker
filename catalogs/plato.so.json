@@ -190,7 +190,7 @@
   {
    "host": "sky.plato.so",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1342802425%3A1797302937457383&approval_prompt=force&client_id=228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fsky.plato.so%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=7TqaWi398xzAQVGmMV3nSUfNi9H7HR4ea9kJO959S8U%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOtk2CxTB--NcQzstLA4M7-ElQHvdqpZEY8TIFt9XINn1GXKNXbAghLJXwTcksHQaHGz9HpCiwW-XyiN0IG0Gf37-yLj-nK0assrig4Vett7DKv4oUlvnq6gSpKaRTwkjsS5MJ2pPee0OjwsV8dE1_jsc-BWzxub6u2uDov87Aeo_C6NyxvJzRTKrl6-SdIolQKTUb594h2lj7Fsec1XJfvtx_X6UcqAnPSAt93Nv532KEC1-vDpu-bvOIDWXgtW2oMlrCeSOyqRwSM42bDxBx_2GGC_pvgUXS5YKhunoEmszfcMDCpNFtVOKd4ICbRgpEHSKwum3RfXFxuOpmJ865meWGVJ1yc2fvelAFEHSHL9zq0Flp-xiLdb7JGtJMAMz98QOBIgTHQMiCTZDdGcvoF6TSs081wh95lxhqso64jthjJ0a_ZRkxvM_RoWh57jJmrDQP7pEeUjTlwGZp_okvKMlAb2Q%26flowName%3DGeneralOAuthFlow%26as%3DS1342802425%253A1797302937457383%26client_id%3D228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsky.plato.so&rart=ANgoxceHDInaCPge2ubL3dV811qtP83fGI9w6aZZdTcpDCQs3LuEOtstakVNzuT18Xd7PByl1_roZSyIABBdKELF-LqNbckAwwBu4OaeurH0ZpDccWN_0tk",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1762919061%3A1797870104231324&approval_prompt=force&client_id=228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fsky.plato.so%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=CWeoWBAcbwM271aO8ZVm3oz6c0N948uYOTgba2eHSFk%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANMF2GQt5ra10MAfUI5uoUNy9kI8h_ABpvGGChE9O_ckVdTT47Hmm2c11VdBpldRufm71ne5sN1Jq9JG-g3cMmfYuVihc6k3Wjohlq3-LAWWBVNBVZXN2DAx1MFLmtjMIISoOOevDDn8lRiJ2R8P5uZmu9ZAHmdQEQ3Aszt2aZo0kw-5xpPtPymZlb3uNbDXkG7xWRI6oOq9WpBX7XSlrAPgg5HvqwXpjyykYnqdaiJttEOlmS0wJ97HQE0isdpMkdIeDkhjvzF9NUdm5DCG3zOZYVM6xnCXC1WPo790-Yg-oLHzB4v9peBllBZFfn5MAIwrTp4i8c3W2Vv16_A2jwyFcm84_GpRJO-jnCEfaxx0tkczBXbLK4n61sO5BuY-CtiM2zCJIW36Jn1lM7gGzNlg1vIpgDnag-H89s-ZfhpC1Xx6YWD9-fQTvmHeVW7KXqliKa2LPaCPJyL2rJ2Lx7tnA73QA%26flowName%3DGeneralOAuthFlow%26as%3DS1762919061%253A1797870104231324%26client_id%3D228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsky.plato.so&rart=ANgoxcdxUyZ2_rV5_3Q9ba6z8EKHBFYnNL7LDO4I0kZw6p31jEukq2wQzFAKnM81fuwQDuiKASbzbhuyJV4qPF7GGIff1jemh0QWABAPp0omCvOTUr0SYwA",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -203,10 +203,7 @@
   },
   {
    "host": "staging.plato.so",
-   "status": "ok",
-   "url": "https://staging.plato.so/",
-   "title": "Plato",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "staging.sims.plato.so",

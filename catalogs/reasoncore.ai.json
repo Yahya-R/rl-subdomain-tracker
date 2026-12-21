@@ -1,6 +1,6 @@
 {
  "domain": "reasoncore.ai",
- "live_hosts": 5,
+ "live_hosts": 6,
  "pages": [
   {
    "host": "benchmarks.reasoncore.ai",
@@ -24,6 +24,13 @@
      "text": "View benchmark \u2192"
     }
    ]
+  },
+  {
+   "host": "blender.reasoncore.ai",
+   "status": "ok",
+   "url": "https://blender.reasoncore.ai/login?next=%2F",
+   "title": "Sign in \u00b7 Astra Mechanism Showcase",
+   "links": []
   },
   {
    "host": "quality.reasoncore.ai",

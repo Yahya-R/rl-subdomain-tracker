@@ -1,6 +1,6 @@
 {
  "domain": "benchflow.ai",
- "live_hosts": 158,
+ "live_hosts": 166,
  "pages": [
   {
    "host": "amberber-671ee842.preview.benchflow.ai",
@@ -20,6 +20,10 @@
   },
   {
    "host": "amberber-f27344b2.preview.benchflow.ai",
+   "status": "no response"
+  },
+  {
+   "host": "arena.benchflow.ai",
    "status": "no response"
   },
   {
@@ -349,6 +353,34 @@
    ]
   },
   {
+   "host": "env.benchflow.ai",
+   "status": "ok",
+   "url": "https://www.benchflow.ai/",
+   "title": "BenchFlow",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/2611.06910",
+     "kind": "hosted",
+     "text": "Paper"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/ClawsBench",
+     "kind": "hosted",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/benchflow",
+     "kind": "hosted",
+     "text": ""
+    },
+    {
+     "url": "https://github.com/benchflow-ai/skillsbench",
+     "kind": "hosted",
+     "text": "GitHub"
+    }
+   ]
+  },
+  {
    "host": "genesisbench.benchflow.ai",
    "status": "ok",
    "url": "https://genesisbench.benchflow.ai/",
@@ -444,6 +476,34 @@
    "status": "robots.txt disallows"
   },
   {
+   "host": "new.benchflow.ai",
+   "status": "ok",
+   "url": "https://www.benchflow.ai/",
+   "title": "BenchFlow",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/2611.06910",
+     "kind": "hosted",
+     "text": "Paper"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/ClawsBench",
+     "kind": "hosted",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/benchflow",
+     "kind": "hosted",
+     "text": ""
+    },
+    {
+     "url": "https://github.com/benchflow-ai/skillsbench",
+     "kind": "hosted",
+     "text": "GitHub"
+    }
+   ]
+  },
+  {
    "host": "pay.benchflow.ai",
    "status": "no response"
   },
@@ -506,6 +566,34 @@
   {
    "host": "sikai08089-af9367a8.preview.benchflow.ai",
    "status": "no response"
+  },
+  {
+   "host": "staging.benchflow.ai",
+   "status": "ok",
+   "url": "https://staging.benchflow.ai/",
+   "title": "BenchFlow",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/2611.06910",
+     "kind": "hosted",
+     "text": "Paper"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/ClawsBench",
+     "kind": "hosted",
+     "text": "GitHub"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/benchflow",
+     "kind": "hosted",
+     "text": ""
+    },
+    {
+     "url": "https://github.com/benchflow-ai/skillsbench",
+     "kind": "hosted",
+     "text": "GitHub"
+    }
+   ]
   },
   {
    "host": "tastechattestsender-00ed0198.preview.benchflow.ai",
@@ -668,7 +756,15 @@
    "status": "no response"
   },
   {
+   "host": "vibe.benchflow.ai",
+   "status": "no response"
+  },
+  {
    "host": "wctest1.preview.benchflow.ai",
+   "status": "no response"
+  },
+  {
+   "host": "www.arena.benchflow.ai",
    "status": "no response"
   },
   {
@@ -698,6 +794,14 @@
      "text": "GitHub"
     }
    ]
+  },
+  {
+   "host": "www.staging.benchflow.ai",
+   "status": "no response"
+  },
+  {
+   "host": "www.vibe.benchflow.ai",
+   "status": "no response"
   },
   {
    "host": "xdotli-3830ee3d.preview.benchflow.ai",
@@ -844,5 +948,74 @@
    "status": "no response"
   }
  ],
- "sitemap_hits": []
+ "sitemap_hits": [
+  {
+   "url": "https://www.benchflow.ai/news/n-dimensional-evals",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/quickstarts/evaluate-coding-agents",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/quickstarts/rl-environments",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/find-a-benchmark",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/agents",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/before-you-run",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/run-a-benchmark",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/hosted-evals",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/read-results",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/failed-trials",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/skills",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/your-own-agent",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/embodied",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/evaluate/bring-what-you-have",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/audit/check-a-benchmark",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/train/environment",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.benchflow.ai/docs/benchflow/reference/environment-variables",
+   "kind": "page"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "domain": "mercor.com",
- "live_hosts": 241,
+ "live_hosts": 115,
  "pages": [
   {
    "host": "abhishek.llm-gateway.dev.studio.mercor.com",
@@ -9,7 +9,7 @@
   {
    "host": "access.mercor.com",
    "status": "ok",
-   "url": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*bcceefa0d7acf5538b1ef01943c5189823625ad50979c62c4eec03c9d31d27c9*DQmusb0dVCbCWLEcu0zCHw*yfVCrTxVKtxfeQv4P9BDAwmb_yNwWg4gd4zkEDRXuU6NyEergzZfvmJIvAFEkAGHxTVH_OGwuP8PLVcEHHO1hggotNPLN1-jty0HL2TSoc5TctW2Nj0CeAVnrwu1v4K6JNEQyd8ZP7s36UlpNvsX_7P7Qrz9g7PcpkKbER7BYLpmf6F2x3NegcMXLrNCHi6FSJ0nAjlJ_kPKaM125xc7eA*1797302748809*139969a9331c7d5624814bf0cda9ca4ef212353f931f477dc32a358f0421d122*UmPphVXOATOkO7i_PIWc9oUo3hIqiD88b3DIu8OCYKo%7E2&authorization_session_id=01M9VRWQTDHBX8EM27EJ8GVTBG",
+   "url": "https://access.mercor.com/?client_id=client_01M61Q04M7PDDPK9TM6DQ6501J&redirect_uri=https%3A%2F%2Fwork.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*aee645a8306263f711f2ce24260b95f97fd8a399754d83f62fa76b3110d7df61*FaWyFKH4HNYuitoRBrWhfg*653Ttq27XbjoXOIqHI0dfJ3sfZk8kJwWXvZYX5V9EExcmsX71WdEsdGAC00rrenyJLm99cpFIKACpKrvVk0ApkjSrHBZfKr-kUxSveaGaPOqRZQpI9hiuirO3f7Gi3hSRteiwFGo_sdNrDzpAgiMDEYR3AwnvSXGgnAyYosRJ9OgilF8RweO6JSK4m1jZUpIDdp53YFt7V2tyuDkqFfzIw*1797869835530*9d8d4b1be3b058f6e718cc57f7e22e4fa1e7c72654d1a1ebb9f832ced0006416*4dv3zhlPQe0IzjlOJAhinHJRBvNbrz6zwT5h5mAU6_I%7E2&authorization_session_id=01MACNPVFNGG7CN6A4P41DG7W0",
    "title": "Sign in",
    "links": []
   },
@@ -22,10 +22,6 @@
    "status": "no response"
   },
   {
-   "host": "admin.preview.enterprise.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "agent-observability-native.internal.mercor.com",
    "status": "no response"
   },
@@ -35,14 +31,6 @@
   },
   {
    "host": "agents-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "agents-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "agents-coil.stage.api.mercor.com",
    "status": "no response"
   },
   {
@@ -73,10 +61,6 @@
    "status": "no response"
   },
   {
-   "host": "api.preview.enterprise.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "api.stage.enterprise.mercor.com",
    "status": "no response"
   },
@@ -104,41 +88,13 @@
    "status": "no response"
   },
   {
-   "host": "argocd.monk.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "argocd.stage.enterprise.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "assessments-mercor-api.stage.api.mercor.com",
    "status": "no response"
   },
   {
    "host": "atlas.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01M335YT3DS6DF1X9PZJ4HK81G&redirect_uri=https%3A%2F%2Fatlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*507ee7aa21a4652cc5d07a7136ea240f5462cab9b248dd9cf9064ff5ea985eed*XUxNS04EJAeIqpkKJyBqnA*t0q7A0fU2v6QvdaqEsjESpfNPtOKt7gBe3y_WedAuWUG0vv1EljRzokw_gQw6jAbkwSWxoXS2vGHc2AV2e0UJrRPaEe-NyT5I5PznTIsWnnnZH13-jCQITBO2LhFSPLetkrgeX3UG8AdwtuGVNLR4c__H9ZGuSIjh1H98tSWbFfdNaS_4pGKRocgs95lFNGk*1797303168199*6efd4b0e7e89ed98815468c7c39c9714f9dfb33c5ca84a2db12cd5b811ff0eff*nG_cUJPDiAltYI0q_Ys7xikplnFsjQXRavcra8KcHa4%7E2&authorization_session_id=01M9VS9HE371KMY7HXN87JRF56",
+   "url": "https://auth.mercor.com/?client_id=client_01M335YT3DS6DF1X9PZJ4HK81G&redirect_uri=https%3A%2F%2Fatlas.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*53f06a13fb15d9bc89acb536864cd26cafd8c2c89c1a59de0f32a0db163e3289*F1EBi--ltYoWHwWAAl-mKg*ouMDsM9xKFeiUivO5P1Em5LiPwxGVh3qI61ypplAWsFBWlzHIukYu5c10xj8fd_m6gsL-GEB9F_RuMUf2BEakzJbT7NHdNqfSYVMUJskYAagVWc1GQzEMpoRGksX0D9tbF1xjDx1IxEyc6Lq_IHR6IWz-mwUFc1us0vuaQg3bb3g_OWT5aHpYj1daSKJC_BV*1797870064758*04d46cf6afad7977620988d7e3f4c4822d47772f8148105861856234d759cb34*6fNwPanjmk1WQp01BpjgymQFGKbet4lunJmIJCIjsGg%7E2&authorization_session_id=01MACNXVARSSWMTGZJT0GMXTQZ",
    "title": "Sign in",
    "links": []
   },
@@ -153,21 +109,9 @@
   {
    "host": "auth.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*f8bcf9d5f9e4de490dbd293d67d07ef41d05f1de6ba1998f5d8e81f115092c84*yr3v0KY77_BvFdRnzCAUCw*5Nsbd3y2_EtJHulrtDzgVTgxy9DHMSwF84p2NOPJco0HybuNTFLFvusC1T9-WUoh1p-OZmQX7Va2P7qEeh3DzxRVWG1n7pVWF_BLB8EzAUlimf5njP-QDts2xTpzHQ9DlqLSDOSZCJPq2Nt17VEHQw*1797303169996*ee38310226fe6c716862daad95e7fcf80b94c63b8d2778faf61e75cf30919416*L5lvdKVc7Ibp2g2XmDvL-cD0z-R5YmmPYnzXDFKDvuo%7E2&authorization_session_id=01M9VS9K45V2TV1YADX0EWXPYM",
+   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*18a8c16e67f37516b59efaeb6d9baf3f25c83c5bada740c5736b9779b3c9fdab*R1x3t-_YJIHkwq1sAVo9Gw*Cp4TI0nozJbs_LbXgbxfiCyfA5RF147mORnrfbfDlr5tNt-jtqk72-ig7_N33FmR7cHDRHqau5aT5nK2gMgD9tC73P03mXrdmBg4msReRiMYuJNEwHJEpqLBFmde1kcV2gclZt9_uZc9ZNyYCnmo7A*1797870065731*0c8674f7ac7257df7a5f50ea1dcad3bf557f6571ffe81badc282116b125a5fda*Me1nedQA9WSP4tVfU1B2L3kNJy4000_3bUjYr-f-O7c%7E2&authorization_session_id=01MACNXW8R6YW3S20NFQFHHZEC",
    "title": "Sign in",
    "links": []
-  },
-  {
-   "host": "automations-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "automations-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "automations-coil.stage.api.mercor.com",
-   "status": "no response"
   },
   {
    "host": "aws.api.mercor.com",
@@ -193,18 +137,6 @@
    "status": "no response"
   },
   {
-   "host": "central-code-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "central-code-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "central-code-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "clerk.mercor.com",
    "status": "ok",
    "url": "https://clerk.mercor.com/",
@@ -219,78 +151,18 @@
    "links": []
   },
   {
-   "host": "contracts-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "contracts-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "contracts-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "contracts.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "contracts.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "contracts.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "crowe-test.release.enterprise.mercor.com",
    "status": "ok",
-   "url": "https://peaceful-harbor-82-customer-release.authkit.app/?client_id=client_01KZAB19YN03JZ5RJAVV9QEWFY&redirect_uri=https%3A%2F%2Fcrowe-test.release.enterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*0d6d462e033d8cc61076bb255a477cc297a121a0369e03c4fe60c5ac6c3c427f*0IklAIjvUbaojoMp8TQKXw*nmfhWQyZedpr0LR3Z4KAxVHbn125yodZ-VCYE46WiP3Vn4JMGt_wakQKHcKzlbfu6YAUrcn0Eip3HORksLRNkQzImYt6OQiPMmx68D9LCMJIS5LQj4lPUotyuo79wNLjSQhnGS95xUfhi62EzUxAIWNAabJJ4WhFerDEVQfJvH8Ga-RaDvQJkmFuaDXV6mxg*1797303360020*a4458eb5d8d80f8c41e1afe3f329955913f4a62f780fafa5f10007bd48d2ad8a*HgouZ8xZ0Vec0j-OualrFH-Q5L6XdmKxut3dAABPQwo%7E2&authorization_session_id=01M9VSFCQM86ATH68K0FWZZTX2",
+   "url": "https://peaceful-harbor-82-customer-release.authkit.app/?client_id=client_01KZAB19YN03JZ5RJAVV9QEWFY&redirect_uri=https%3A%2F%2Fcrowe-test.release.enterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*30cc2f9588f4ae1898c9ffda2c17a911ae1875ba497c3f45569eb2ce36c4ea5c*ToTshzXFvoMmPRSszrm2zw*AJxmWgiUpZvF_IADg_snZz6V-I1I20b-ZNkka2JEdtbkmoI8bryGAf-SOnJVRgbGs7ShkJQ5rzBpmcWjfO_UZ-kZvtv6nvo4ZcH0-aCx9qvEP4erfN4J4QeEq3TIALdbtQOLCMgMe9rZYQRpmFEvFQ6A9l-gSdH-gGny-XxZtILc0TxBtzZcrGls_q7gtD_a*1797870067231*822434cb8572ab87ab414b34f9502bc07ad37d71b4bee06114df64975a286b82*06NM8lKm0D2vPvUn1Dqy5dk0hSu3SMtWwy0vfHC4s_8%7E2&authorization_session_id=01MACNXXQJ0DVSTAEHXE34DGC3",
    "title": "Sign in",
    "links": []
-  },
-  {
-   "host": "data-gateway.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "data-gateway.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "data-gateway.stage.api.mercor.com",
-   "status": "no response"
   },
   {
    "host": "data.mercor.com",
    "status": "robots.txt disallows"
   },
   {
-   "host": "datadelivery.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default-v2.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "default.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default.coil.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default.preprod.coil.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default.preprod.go.mercor.com",
    "status": "no response"
   },
   {
@@ -298,67 +170,15 @@
    "status": "no response"
   },
   {
-   "host": "default.stage.coil.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "default.stage.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "delivery-api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "demand-gen-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "demand-gen-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "demand-gen-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "demo-service.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "demo-service.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "dev.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "dev.coil.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "dev.preview.mercor.com",
    "status": "no response"
   },
   {
    "host": "dev.studio.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdUtswEIVfRaP7WLaMPaCJw6QJqdMCDTgNQ28ywl5qDZZktHJw%2BvQdHDKlF3C7P%2Bfb3bPj8143ZAcOlTUZjYKQnk%2FGKHXTimnna3MLzx2gJ71uDIohkdHOGWElKhRGakDhS1FMry4FD0LROuttaRtKlvOMbsPo6mxTFJs4zhf5zcnN3SKNZ3mYfEso2RyxPAgpWSJ2sDTopfEZ5SFPRxEfRck65CKJxAkPkjT%2BRcnqDfBFmUqZ359P83AoQpGv16vR6kexpmQO6JWRfkDX3rcoGNPgSusC%2B%2BRlUFrNZNu%2BxbY7cCU024hB%2F8RDA%2BbPs4H7ouX7qDpliJa9noWSKSK4V9WZNdhpcAW4nSrh5%2B3lP47sfB0cFAfOsZ3JEllffa%2FT691pdbZJL7T%2Fuo9z3vNK1%2FTgiRhu5N6Z8fn28jgRnXwoPWbvlI%2FWX0sNy%2FnKNqrck4V1WvqPSVEQDRFVjR6HUtEZbKFUjwoqSqZNY19mDqSHjHrXAWWTA%2FT%2FF5v8BQ%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiJmNDE4Yzg4MWJkNjkxNDAzMjE1NzI4YWEwNWZiMjNkZDQxNjBlN2Y2NmRjOWZjYjFkM2RlZDg1MGMyNzcwNDM4NmM5MGE1NmRmOGIzMWZjZWMxMGUzMGE2YjQ1MzcwYTIxZWZhMjViZjEyMjc1MTIxODVjNjk1ZDM0OTk2MTVlZmNkNTU1MTA3NDY5YzljYTU1Yjg2NzFjMDlmMWQ1NzYxZDMzZjk2MDI4N2IwYWJkN2VlZDgzZDJiNTVkYzRlMzY2MzcyYjM5ODc4YzYzYTA0NDRhZTc4M2MzNzA3YWJhYWY1YzMzMzc3ZWI3NWU3M2ZkZTg5MjQ2YzYzZDQzMTVmNTc1MTlmYjQzMTI0Mjg1OGU0MzdmYzJhYTRiYzBjOTc0N2M0MTA2YTkyODcxZjE3NGQ5ZTQyODk4ODBhODk5NDVmOGQ2N2VlMjRjNTQyMDlmYzVhMzJjNGNhNTQ1NThkNmY5OTkzMTNmOTcxM2ZkMWU5YWU4ODg0MTQyNmZkZjE3NmRhNWEzMGNjNTlkMGZiNWQyMjkwNDVmM2Q1Y2EwMmEyNjFmNDgxMWYzYWUxZmM0OTE0MGNiMmQwMTlmNGQ4MzllZjQ3YWMzOTYwODhmNGQ0MTllMGRiODQyZDBkODFlZWVmYmMxNGZmZTRjNzFjM2I0MGM1Y2NlOWZiMWI1NmI0MzA4OGQwNDg3NDliMmM3NGI1NjNmZDgzMTA5Zjg0Y2U4Mjg2ZTZiYzI5MmUwYjI3NTc4ZDczZDc2YzQzNmQ1NDdkODNmYTEwYjQ1YWRmMWFkNDYxNzY5ZTg1MThhZDE0YTZjODQ5MzJlNWU0YjcyYzNhY2ZiYTRhYmIzMjZjNzhkZGI1ZmQwNTgxOWQ1NzE2ODkzYzM0MmFjZmNhMmUyNzlmM2ZmMGVhOTk5Y2E1NGY0NzEzYzc5YzJjMTAyMDA4ZDAyZDEwY2UxMDliNzdjMDllZWU4YjIzYTY4NjBiMWYwYWFhZjhkZmZjNTc2NmQ3N2VmYjZjZTk3ZTIyZjFiY2FiYzQyNWVmOTEzYTRmNDgxYmVhODQ1ZTg4NDAyMjk1ZWFiMWFlMGUwNDE3YTdjYzM2YzlkMTVmYmFlNzgwNjllMmU1ZDA4ZDZlZTE5N2YyYjEzMDNhMjc4ZjA1YTM2YWNmOTY1YzFjNDQ1ZTdhZGYwNTUyZGQ4NjNhN2JmYzg5OTY5ODIyN2YzMDdiMTEyNGUyMWE2NDgxNGJmZDlmOTgzOTYzYWJkNTI3NTY3OGZlM2M4ZTVjOGU1ZjAyN2YzNzgzOWY5MmQ2NzUzYzAxMWFiNjRiZTEzYzcxZDI5YjJlNWQwZmM3ODU2OWYzOTMzNjQxODY5YzY1MmVhMTFiMDE1OWZlYjA0ZTZkMjhhODJjZWIyOWFlZjRjNGJlNDk3M2ZmYzllNDVlNWUiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNOVZTU1YzNUE4WFRQM1pHQVBGOTlQVEUiLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5NzMwMzEwMiwiZXhwIjoxNzk3MzE3NTAyfQ.golby5LoW6_H2wAGKSCLhOO3_O0ud_fkZMD0_C6qql4",
+   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdUtswEIVfRaP7WJaa8aSaOIxxSkkhacApbXOTUe2l1mBJRiunTp%2B%2Bg0MGegG3%2B3O%2B3T07PetNQ%2FbgUTubUh7F9Gw2RWWaVmZdqO0tPHaAgfSmsSiHREo7b6VTqFFaZQBlKGWRLa%2BliGLZehdc6RpKFvOU7mK%2BzPLVlq%2FiH%2FG4WG6v8vz8y8VkcvOdkrsTVkQxJQvEDhYWg7IhpSIWyYiLkeAbnkjO5Xgc8STeUrJ%2BBpxrW2n7%2B%2F1pfh2LUF5uNuvR%2BmuxoWQOGLRVYUDXIbQoGTPgS%2Bcj9xBUVDrDVNs%2Bx3Z78CU0O86gfxCxBfv30cLPohUHXk0YomNPZ6EkQwT%2FpJo7i50BX4Df6xK%2B3V6%2FcFQX6uioOHBO7UyVyPrqqk5W%2B0n18S75ZMLnw4dL0YvK1PToiRxu5F%2BZ8f726jQRnb0pPWWvlE%2FWr5SBxXztGl0eyIXzRoW3STziQ0RXo%2FuhVHYWWyj1vYaKkqxp3J%2FcgwqQ0uA7oGx2hP7%2FYrN%2F&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiJhNmE1MDkyMDVlYTQ4YjkzMjJkMGZjYWJmOWQ5NTg2MTQwZmNkYWUwYTAwMzhlMTI4OGJkYzg0OTM5NGRmZmRmMTc4YjgwNmEzNzk5NWMwN2M5YjMyOGYzNGFkYmRlMzBjNDlhYWFhNWQ4MDc1YjdjYzI4N2U4MWUyOWI3ZTNiODc2YzdiZGRlMWJmMWJhOWE1NTNiNzZiNGJkMDg1NzNmOGQ0MWFiMzNmYjhkZjdmNTNlYjdkNWQzMjJiODEyMmVmNDdjMTVmOTkzYzNkZTU4YWQwYjE1YmFlYWI0N2I5MTI1ZjQwZjM0MTEyYzRlYmE2OTAxNGFiZjIzYzZmMTdmOTY2YTc5NTNhZTBmZjYxZDYwOTBlYjcxZTBhN2FjZDg1Yzc3OTgzYTZjMzE0YzBhZGQ4YzU5MTczODgwN2EzNWFlZjZmN2JiMTQ0YjQzZDAwMDU3ZDNmNDRmYzNmMjBjMWExZmM0MzQ0MjU4YjcwZTIyZTc4ZTUwZmU2NzQ0YzhkMmVkZjkwOGRhM2E0NDkwMDljNzhkOGZiZjNmODU1MjVjMzk2YWIwYzM1YWQ5NWQ4MGY4ZDEyYTEyMzgwYTg4YTc5NDZhODM1OGVkNTM3NzhiZDUzNDU0OTNlNjVjOTAxOGY4OGE5NjkxNzhmMGE4OWQ0NTk2NGUyMzhlYTg0OGRjOTQ0YmQ3MTNhNmNlNzhjNDY1MTEyYzQyNDgwZjY2N2YyY2ZjNDA1YzZiNGZlOGFjNTllZWQ0NGI1OGQ0YmI1YjRjZWJiYmU1ZjVjZTQ1YmQwNjA2MzExZDc3MTRhMjJkYTdmMWZiYjM4NjE4ZDUzNTU4MmRlNTYzZDk3YmMxYjhjMzc0NGY1MjM5MzI2MDVjODY0YzBiZDgxYTM3M2Y3NmEyOTJhNDU2Yzc0MWJlM2FkNzFjMjE4NDE4NWRkNzA0ZjA0YjA1OWQxOTMzNmExNjFlOTdiM2RhODE1MWZiOGQyMjJmNDNkNjY1NDA4YWY5MjhhNGUyMTA5YmUxZWRkNzU1MzY5OGQ3OTI2Yzg0ZDc4NDJhYjY4NmFhZmFiYTUwYmJiN2M5ZGM3NzhkNjk3YzE2ZTM0YmM1MTNlNDFjNDhmYTY1NGRmNzEwZjRlYzYyMmU2YjRjM2NjZTVlMjY3YWZhNDcwM2I1NDc2MmJmYzJjOWRmYjk1ZDg2Mjc2MWQ5NGVjYmEyMzNmMDgxMTBiMWRkZGRhMzk3Nzc0MTE1ZGZiYzQwM2ZhNGQ1ZjliYTMxMzA0MDYyYWQ2NzdmNTAxZDZmOGEwMDM2ZGVjODZkZGI5YWEzNzg3MzE1MWIyYzVjYzk0ZDcxNDc3MzUyODkzMjhlYmJmZDEyNWMyZjhlODk0NGIxZWIwMWU2ZTE1NjhkN2M0MzY1ZjBhNDY4YzQ4YzQ1OWFlYjE1MjUiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNQUNOWjFOMjRYRzZTNjdWUEJYVEZHV1MiLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5Nzg2OTUwNCwiZXhwIjoxNzk3ODgzOTA0fQ.oPRP2OhLEmc5iG6WY-XuuH-YqyfIgs6jqpN_sL_xdww",
    "title": "mercor - Sign In",
    "links": []
-  },
-  {
-   "host": "dev.team.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "dev.ui.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "dev.work.mercor.com",
-   "status": "no response"
   },
   {
    "host": "dharminder.llm-gateway.dev.studio.mercor.com",
@@ -376,13 +196,9 @@
    "status": "no response"
   },
   {
-   "host": "eks-canary.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "enterprise.mercor.com",
    "status": "ok",
-   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*1ffb753cb8b5bbc0056d765319cecea33a5e5537f0c478d947f3418ea370ab72*CelJMcAuXSOAFbqg_g-jBw*Vu0a4MLRwKQvEFde1LLn7rXIZNVaieG54pSWRHI60VUhkFB1_bQ23sq5Wo-atuQGyInYA19lOjbUvnyxtdJHMdXZtF1DiE1dEG3GEERAXzu8zWaIFYNXEeSg42zFVEILz6MBDqTpD-Im20SHCSLgJZcsBrpliI81O2fhsGCCowaVCpNvCAR0Yt-Aja4RrBNH*1797303742791*f601ed5a59ae1610af517bb66076104cbfdcaf91742dadeca241a71b58ef07c5*7k-eHpvhe41ns7KTrLNyH6hppKpsAkwWbwWg2bP2fSs%7E2&authorization_session_id=01M9VSV2FW2S48Z7WRF6DTDP28",
+   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Fenterprise.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*4fe0d4d3813b5e364226b275504b69f4c51c7ae99ed177b6d7e0574028d4c5b0*wakvwmneFaU1W6gsk-ufDw*7uavlsBWDaoSj7-djhDEmrz8x_fJM1EK-e_8SsPgIxch4mi6XscLikmNIumS-wi0RtX0I__sNvLSnP7FstOo6N0oO8UTAmSNxViwAkZVXUO3c_iAVpwkAwEPX-z8C3aM5yyGFHyyEDZDxJjh15G2bh-1Hl-v0mivAR2M8yQZeNog9AmIUkwrI6BwRTDQQftw*1797870109023*e5b0757311499edfec4e88dd9cbdb9f67bc4264bf38a4951f5124ddc437eb9ef*Yh-iAZsqjZr97XeUD_8M2QfNP94P3ot4HENuqvxWHvY%7E2&authorization_session_id=01MACNZ6H77ZCVCCDFPWE80P50",
    "title": "Sign in",
    "links": []
   },
@@ -396,54 +212,6 @@
   },
   {
    "host": "fleet.stage.enterprise.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "fraud-mercor-api.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "growth-mercor-api.stage.api.mercor.com",
    "status": "no response"
   },
   {
@@ -472,67 +240,15 @@
    "status": "no response"
   },
   {
-   "host": "iam-service.preprod.go.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "iam-service.stage.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "idp-mercor-api.stage.api.mercor.com",
    "status": "no response"
   },
   {
    "host": "indigo.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_mercorenterprise_1/exk23mdu1bz5BHhCc1d8/sso/saml?SamlRequest=fZJvb9owEMa%2FiuX3xLE7GFiEikILbM2aQsZE3yATrmAR25nPadk%2B%2FdRQ1O5F%2B%2Bqk%2B%2FP8Ts9d%2F%2FJoSvIEHrWzCeVRTC8HfVSmrOSwDns7h981YCBHU1qUTSGhtbfSKdQorTKAMhRyMUxvpYhiWXkXXOFKSmbjhK5jnvaWeec%2BTbuTDp9%2BF7%2FSG7HKRr2vlCzPWBHFlMwQa5hZDMqGhIpYdFpctHg7j4Vsd%2BWXdhRz8UBJ9gq40nar7e7zbTanJpTTPM9a2d0ip2QMGLRVoUHvQ6hQMmbAF85H7hBUVDjDVFW95tanADaAr7xGWHMGx4O4MNuab%2F62r6b7UcG3XYbo2ItBlAwRwb%2Foj5zF2oBfgH%2FSBfyc374RVR320bPzB4cN8TzOVIEMH8J1b3c%2FuZ6sduOlx2%2Br7u5wt9rM6ek6snHLvzvL5z6o80Z08KF0n71TPj%2FBD2VgNs5cqYs%2F5MZ5o8LHJB7xJqO3rcemVdYWKyj0o4YtJcOydM8jDypAQoOvgbLBCfr%2Fsw3%2BAQ%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJ1c2VyX21hbmFnZW1lbnQiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2F1dGgubWVyY29yLmNvbS9hcGkvY2FsbGJhY2siLCJzdGF0ZSI6ImV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNJc0ltdHBaQ0k2SWpOaE5qSmtZMkpsSW4wLmV5SnpkR0YwWlNJNklrWmxNall1TWlveEtqWXdOak00TWpnek1qRTVPRFJsWWpSaFpUQmhZelJtWkRnd05XUTVaV0kxTXpjek5ESmpPVEZtTURVNVpqQTFNekZpTmpFek1ESmhZMkpoWWpZME9Ua3FibGxFTjBONFZUazRiR3RoV201SmNWVkpRelZRWnlvMGJHeGZjMjgxTjFCV1QzQTBkakJHVURkNVNFVjFOMmRHUkhKaVZHeDZSbWxxTkZWWVNUWjFlRUphUm1GQk9YZEdUWGwyUlVkaWRHc3dWMVZpUjA1M2EwcEhOa2hhYnkxVlEzQm9WSE5hY0ZSR2FHOTNaRFZNWkZoUFRUSjVXa1ZJZDJsMlZsOVRNaTFzYVhWNWFVRjVkR2hzWmxwSlJsQXlTM000TW1KUlFraEtVVlJ3VW5wWU4wTkZSM1k1VWxGMVVXRmFhVkJUTWtob2JtVmtlVWxPTVVsbFJtOXJZVTQxU1VORFR5MUtaakpTWmtWalRIUjJZbGczUmtWTVJuZ3FNVGM1TnpNd05ERXlOREl4TkNwbFlqVmtOMkkyTTJZeE1ESXpaalF3WVRNeVpqSTJObVpqT0RaallUTTROR1ZtTm1FNU1qbGpaR05qWkRCbU9XVmlaamhsTlRGaE5HWXpNbVJsTjJRMUtuRm5TWHB0Y2w5WlpEaDNXR1EwZDE5ZlprdEpaVGQwVmpseVRWZHFhMkZGTkVad2NteDFkbEp2VGpCLU1pSXNJbkpsWkdseVpXTjBYM1Z5YVNJNkltaDBkSEJ6T2k4dmFXNWthV2R2TG0xbGNtTnZjaTVqYjIwdllYVjBhQzlqWVd4c1ltRmpheUlzSW5OdmRYSmpaU0k2SW5OcFoyNXBiaUlzSW1GMWRHaHZjbWw2WVhScGIyNWZjMlZ6YzJsdmJsOXBaQ0k2SWpBeFRUbFdWRFpRV2tWVU5qTkNOak5hU0RaUVMwSTRNa1JUSWl3aWIzSm5ZVzVwZW1GMGFXOXVYMmxrSWpvaWIzSm5YekF4UzFNNFVFVTFXVUphV2xSUVYwUldWamRXV1ZCRldUWllJaXdpYm05dVkyVWlPaUpxY2xOeVVtWXJTM001U25jNVQyNTVjak54V1cxVWJFVTRZa2c1YlVKNVdraGxUbmMwUkhGNGFIQnpQU0lzSW1GMVpDSTZJbUYxZEdocmFYUXRiRzluYVc0dGMzUmhkR1U2Wlc1MmFYSnZibTFsYm5SZk1ERkxRVTVPTlRreFFVaE9TbGxMVWs1UlRrSldSRFJSVVVJaUxDSnBZWFFpT2pFM09UY3pNRE0xTWpRc0ltVjRjQ0k2TVRjNU56TXhOemt5TkgwLk13a0xBelVoSTVHY0dyTXNvd0RXZ21kVE10dHk5OWV5WlNrbERqZ3duYmciLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNOVZUNlFNVFNZVlhTRlYxR00wOUY5UlciLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5NzMwMzUyNSwiZXhwIjoxNzk3MzE3OTI1fQ.UXl5l485-IW3-vv4GFfe06kEUFUxH4C4Rmf7v1Vd6IY",
-   "title": "mercor - Sign In",
+   "url": "https://auth.mercor.com/?client_id=client_01KANN59BAK8ANMBJGPFDGBB9N&redirect_uri=https%3A%2F%2Findigo.mercor.com%2Fauth%2Fcallback&state=Fe26.2*1*af6fb3eb00a934fc170ce94a58f6260b3c515f0c085405177c754ef42af9e6a1*-ADJyJWC5maBOmtAunaqTA*2JFffXEKDZA8ZLPOvas26E5ROK8CncXm22kMl0W0C7yz5Pmxdd-mVaB552_MHzBskEV-fwijEK2Y5XJ_i507-UE8N9KKsiR_S7k4tjxInCiNxI9zVmn-EMGrvRNM3iBwBsGCHjqKfKfmdtYUtEbnN_ka45zEM2sp5MHAoQiNIMwq5fq7zEo_AnYeEHKMGGSL*1797870216782*65097d951750d9a15bfe493bed09421561a5dbbd7f815d2f8859927020140cf5*RB-hdvbtzvREuB3dqNRo5yimTIpvjh0IdGWc5RIco-4%7E2&authorization_session_id=01MACP2FRNKX4YBSF47DN87Y95",
+   "title": "Sign in",
    "links": []
-  },
-  {
-   "host": "insightful-ss.aws.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "insightful-ss.preprod.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "insightful-ss.stage.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "intelligence-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "intelligence-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "intelligence-coil.stage.api.mercor.com",
-   "status": "no response"
   },
   {
    "host": "internal-api.data.mercor.com",
@@ -568,10 +284,6 @@
    "url": "https://learninghub.mercor.com/",
    "title": "spl-learning-hub",
    "links": []
-  },
-  {
-   "host": "learninghub.stage.mercor.com",
-   "status": "no response"
   },
   {
    "host": "litellm.dev.studio.mercor.com",
@@ -715,18 +427,7 @@
    "status": "no response"
   },
   {
-   "host": "monk.mercor.com",
-   "status": "ok",
-   "url": "https://monk.mercor.com/",
-   "title": "Monk Dev",
-   "links": []
-  },
-  {
    "host": "nango.companydata.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "new-service-eks-frontend.preprod.api.mercor.com",
    "status": "no response"
   },
   {
@@ -806,107 +507,11 @@
    "status": "no response"
   },
   {
-   "host": "preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.coil.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "preprod.data.mercor.com",
    "status": "no response"
   },
   {
-   "host": "preprod.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.internal.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.llm-api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.short.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.team.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "preprod.work.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "preview.studio.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "project-engine.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "project-engine.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "project-engine.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "projects-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "projects-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "projects-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals-mercor-api.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals.aws.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals.preprod.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "referrals.stage.go.mercor.com",
    "status": "no response"
   },
   {
@@ -915,10 +520,6 @@
   },
   {
    "host": "rl.envs.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "rlstudio.mercor.com",
    "status": "no response"
   },
   {
@@ -938,10 +539,6 @@
    "status": "no response"
   },
   {
-   "host": "slack-gateway.stage.go.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "slack.enterprise.mercor.com",
    "status": "no response"
   },
@@ -950,39 +547,11 @@
    "status": "no response"
   },
   {
-   "host": "sourcing-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "sourcing-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "sourcing-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.coil.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "stage.data.mercor.com",
    "status": "robots.txt disallows"
   },
   {
-   "host": "stage.delivery-api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "stage.enterprise.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.go.mercor.com",
    "status": "no response"
   },
   {
@@ -990,33 +559,13 @@
    "status": "no response"
   },
   {
-   "host": "stage.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.team.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.timely.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "stage.work.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "staging.atlas.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "staging.short.mercor.com",
    "status": "no response"
   },
   {
    "host": "studio-tutorial.mercor.com",
    "status": "ok",
-   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZLdUtswEIVfRaP7WJZDAtHEYQxpIUDSFKcZwk1GlZdagyUZrZw6ffoODpnSC7jdn%2FPt7tnxeWsqsgOP2tmU8iim55MxSlPVImtCae%2FhpQEMpDWVRdElUtp4K5xEjcJKAyiCEnk2vxNJFIvau%2BCUqyiZTVO6jfl8tF4PeD%2F7vhjcLPKTzcPjaDO%2FuZhTsj5ikyimZIbYwMxikDakNImTYY8nPT5YxX3BB4KfRqf90SMlyzfAhbaFtr8%2Bn%2BbnoQjF9Wq17C2%2F5StKpoBBWxk6dBlCjYIxA145H7nnICPlDJN1%2FRbb7sArqLacQfucxBbsnxcLm7xO9rw4Y4iOvZ6FkgwR%2FKvqpbPYGPA5%2BJ1W8OP%2B7h9HNqGMDood59jOpELWFrflcLE7K0br4RcTrvb966RNClPSgyeiu5F%2FZ8bn28vjRHTyofSYvVM%2BWr%2BQBmbTpau02pOvzhsZPibxiHcRXfSeulLRWKxB6ScNBSVZVbnflx5kgJQG3wBlkwP0%2Fxeb%2FAU%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiJhOThiZTVjNjk4NzlhMzFjNjA1ZDg4ODRjNDAwNzE1Zjk2Nzg4NWU4OWUzNmU2ZDdhMjg2MzNkZDc0ZWNjMGFmMzc5NjNjYTRiMjY0ODNhMDZkODA2NzdhMjgzNTk3NmZiNGQ1MTk0ODg1MWJjNDI4ZjUxNjU4NDNmYWE1YjBiOTA5MTFkOTA2ODZiZjQ5MTMzNDBlZWZmMzNhZWQwY2Q4Y2Q0YzhjZTM0NGM5MWRhOGQxOGI4M2ZmYjdmYjAyNTg2MzM5Y2UyNDllZTU2NzZjYTM1MDM2ZDU4NTgwOGEwZWMyOWFjZDgxYzU4OWRiNTEwN2E4N2Q4NjcyYzc1NzE5NGIzYjNhZjkwZGQ3NjMwMTY0NWYxZjUwMzU4ODBkZWI3Mjg2MzllYTcwYTU3N2VjYzkzMjJjNzFhZjFhMzk5MTllMjFhZGE0NGM5NjE1YmFkZjljNmQ4ZDViNTEzMTU2ZDIzNmRmZDY5NDM1ZGZkZDBhYjY0Mjg3MTE1YzY5NjUyYzVhYjcxOTZiMjQ4ZGIzMDZiMzFkMzQ1MDZjMjY1MjUzMGIyYzRiMjkwYjU3ZTc1MmNmZmUzOWU0MDM5ODc5ODJjM2UxMGZiZDAxMzJmMzhjZDAyMDAwZmYwNzlmMjlkMjQ5MzA1YTA3NGUwNGM0OTA1NDIzYTJjOTIxOTg0N2EwZDc5NDg2ZmQ1Yzk5MzFmOGI5OTAxOTVkNzZmN2YyMWEwYzI5MjcyYTk4NjM0NjQyMWI5YTZiZjY0MTA2ZjUyNTg2MTQzMjhmY2Y5MmI1MzFkYTQ1MTViM2FkNjAxOWJiNTgyYTdkZDI0OTc4ZWRhNzIyOGNjOTMyNWE0NTU0MDUxMWRmZWZlNmIyZTk3NjNiNTMwZDEwM2I3NzM5MDY4NTg1ODQxMjRmYWZiYTNkYjBhY2ZmOTk2NDRhMTIxNDM2OTVmZTA3NjljZDliYTBhYWEyN2UwMGY4YzU0NjJkZmM2NzAwZDgxZTkzZDFjZjYyOTFlYWNhYzRmYWRjMmZhOWIzM2RjNWRhZWVmNzgzZWMzZTRiNmI4YzdjNmQ1Y2I3YjI5YTY4OTMyNTM5YWM0NThmNTA0ZjQ3MGM4ZTMzNzk3YWNiZjE2MWQ3Y2IwNjVlNzJlOTA1OTYxMmZhODBlOTNkNDkxYjlmNjZlMTZmYTQwZGEyNzcxODg1MmU5MzE3NmJhODcyMTdjMTJhMjQxZmZjM2FiNjVmNGM3ZDQ0NjliYjZjZWU4NzJiODU5ZGE1MjUxZGJlNTc5ZmMzYWQ5M2FiY2RmODExZDAwOWRlNTdkZjQwYWVkYTY5Mjk3OGYwOTE2OWI4OTZlYWQyMDZkOTI4YTgxZjU0ODEyZjEzOTVhMzQwY2U4YTgxNmZkNTBkMjNiZjBmZjBlOWVhNzJiMTlmOWMwMTExNWVmNGRhM2YzNDdmIiwic2FtbF9zZXNzaW9uX2lkIjoic2FtbF9zZXNzaW9uXzAxTTlWVjUxM0VIWUJGTTY4NENRNDhIWVZUIiwiZnJvbV9wb3J0YWwiOmZhbHNlLCJpYXQiOjE3OTczMDQ1MTcsImV4cCI6MTc5NzMxODkxN30.hBnjEOL5IeW0Qod8TjpAGLj6fTDiTjWxAN8H0OjA06Q",
+   "url": "https://mercor.okta.com/app/mercor_vercel_1/exk20nenzqneYSp2y1d8/sso/saml?SamlRequest=fZJvT9swEMa%2FSuT3jWOjRanVFKUtrFUpC6TrNN5UXnIsFrEdfE6X7tNPpFSwF%2FD2%2Fjy%2Fu3tuctnrJjiAQ2VNSlgYkcvpBKVuWpF1vjb38NwB%2BqDXjUExJFLSOSOsRIXCSA0ofCmKbHMjeBiJ1llvS9uQYLVIyT5im2yeL%2Fh6WVzFd1Fy%2FeNh92W9mc1mJNidsTyMSLBC7GBl0EvjU8IjHo8YH3G2ZbFgY8EvwiQZP5AgfwXMlKmU%2Bf35NL9ORSiW220%2Byr8VWxIsAL0y0g%2Fo2vsWBaUaXGldaJ%2B8DEurqWzb19j%2BAK6EZs8o9E88MmD%2BPhv4WbT8yKqEIlr6chYSZIjgXlTn1mCnwRXgDqqE7%2Fc3bxzZ%2BTo8KQ6cczuVJdK%2BWtfx7SGpxrv4Svuvx4sl73mla3LyRAw3cu%2FM%2BHx7eZ6ITD%2BUntB3ymfrb6WG1SK3jSqPwbV1WvqPSSxkQ0RVo8ehVHQGWyjVo4KKBFnT2D9zB9JDSrzrgNDpCfr%2Fi03%2FAQ%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiI1YjRiYmQxNDI4NWYxZjY1MjZlYTY3YjFmZTRmZmIzNzdkZmFhN2I0Yjc4NWY2NmZkNWVkOGY2MWYxNGU0ZDM4ZTIzNzI2OGUzNTdlNWY4NjQ5MmJhMDlhNzQxNWNjYWIzMTJiNDBkZTRlYzBjMTc0MTlmNjI2MzkzYzVkYzk2ZDI1Njc0NDU3NWU4ZDcyNGNhZGZiZjE5YmI2MDFkNWZkNGRhN2JmMjI3YmE5MDBlNGI0YTA1MWI4NjY2MmI5ODIxYjJiZmM3ODU4Y2Y4MzgzODFhOWU0ZmUzMDQzZTNlNDNkMmM2ZmMzZDRkOTNiMmQ4ZmZmMjRlN2U5ZGE5M2MzMDJjNzU5NjEyZDk2NGYxYmI4ODhkNmIzOTM0ODhjNzBjZmYyZjQ2YTJmMjczZGFhZjNhODQ2OTkxYWFkZmM4MjEwZDA0NDgyODZlYzg4MjY4YzBlNWY4ZjZiNzRkNDJmMzE4OGUxMjdhZDg3ZDkwYTJlODk1MDhhZWJiZWI2MzE3YTVmM2E4NmEwOGU2MGY0NGE0N2MxYzE0ZDAzNGVhNThlZjQ0YjJkZGY5M2Q5M2IwYTUzYjMzYzBjNzQ1MjcwODU5ZTliMjg5M2IyY2RlODc0YzY3OGRkMjhhMzUwMmEyZDA4MzAyNGIyYTFmM2VhODcxNjI0NTBmYjA5OGVjMTBmZjQ4YzZjNTJjODE5MTE0ZTAzMmNjNTgyNjg4MTFjYWI3Njk5YzNjN2FhMzg5Y2FkZTBkNjUzZjNkNDg4NmI5ZjE4ZTQzZDgyYmMyMWJlYTE2NmE0ODY2Njk5MWU5MTAyODRiNTVhYmI5MzAxOTY4MWRlN2M4YjI0YjJhOWRlNDNjMzVjYzg5N2ZmZjI4YWM3MWJiYTVmMDlmMGY2MWEzYzg0OTY4MzU1NWYyN2NjNTY2NDViZjlhN2ExMGQxNzc2MDhhZjcxMGE4NTkwOWRlMTgxOGUxNDlkMjMwMmI4OGIyMDZiYWZjOGE1ZGJlZjQyZmYyNzFjYTViZjU0N2U3YzM2N2MyOThmOGY2NjAyNTJiM2QzNTgwMTMxMjIwMTcxMDA0MjY0NzlmYzhlZDNjNTJmNjNkNWU5NjNiZTAyMWVmYmMwMzU4YWEyMjk5YWUxNTc2Y2JkMjQwNWEzZmEzZDBlOGRkYTY1ODFlNDIxYWIyZGQ4ZGVmNmZiODUzYTAzMzBmOWNlZGRhZmIxOGIzYzcxZDc5NWMyMTBiZmYxZmI4YmY1NTFjOTVjMWZiMjJiOTdiMWYwY2JiMTliYjkwNjcyNmExYTcwODUwMWQyYTVlNzNiNWQ5ZDc5Y2E0NzBlZGQzMDU2NTMwNWRlNDJlN2RkMjgzYmY4NTRlMjgzZDg0NDFlZDljMWUxYTc1OWY3MTU3NTdjMGIwNmU3MjMwZDNkYTM5YmQwZGU3MjQ1ODExYzNhIiwic2FtbF9zZXNzaW9uX2lkIjoic2FtbF9zZXNzaW9uXzAxTUFDUEQyS0tIUllWUTVIRjdUOUE0Mzc5IiwiZnJvbV9wb3J0YWwiOmZhbHNlLCJpYXQiOjE3OTc4Njk5NjMsImV4cCI6MTc5Nzg4NDM2M30.YFmYFKFALZ5Nj715uWSwUDCV6giN_4fufp5Y_Kk5L8U",
    "title": "mercor - Sign In",
    "links": []
   },
@@ -1036,30 +585,6 @@
    "status": "no response"
   },
   {
-   "host": "talent-success-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talent-success-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talent-success-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talent-success.aws.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talent-success.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talent-success.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "talent.docs.mercor.com",
    "status": "ok",
    "url": "https://talent.docs.mercor.com/welcome",
@@ -1067,39 +592,7 @@
    "links": []
   },
   {
-   "host": "talex-coil.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-coil.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-coil.stage.api.mercor.com",
-   "status": "no response"
-  },
-  {
    "host": "talex-event-consumer.aws.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-event-consumer.preprod.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-event-consumer.stage.go.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-mercor-api.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-mercor-api.preprod.api.mercor.com",
-   "status": "no response"
-  },
-  {
-   "host": "talex-mercor-api.stage.api.mercor.com",
    "status": "no response"
   },
   {
@@ -1241,7 +734,15 @@
    "kind": "page"
   },
   {
+   "url": "https://www.mercor.com/apex/apex-accounting-leaderboard/sample-task/",
+   "kind": "page"
+  },
+  {
    "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/",
    "kind": "page"
   },
   {
@@ -1597,6 +1098,46 @@
    "kind": "page"
   },
   {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/finance/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/law/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/accounting/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/hr/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/investment-banking/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/healthcare/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/insurance/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/engineering/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/sales-marketing/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/sales-revops/",
+   "kind": "page"
+  },
+  {
    "url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
    "kind": "page"
   },
@@ -1606,6 +1147,22 @@
   },
   {
    "url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/science/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/software/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/ml/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/engineering/",
    "kind": "page"
   },
   {
@@ -1630,22 +1187,6 @@
   },
   {
    "url": "https://www.mercor.com/apex/apex-swe-leaderboard/observability-swe/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/science/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/software/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/ml/",
-   "kind": "page"
-  },
-  {
-   "url": "https://www.mercor.com/apex/open-world-engineer-leaderboard/engineering/",
    "kind": "page"
   },
   {

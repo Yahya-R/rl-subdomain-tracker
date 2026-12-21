@@ -1,6 +1,6 @@
 {
  "domain": "gr.inc",
- "live_hosts": 23,
+ "live_hosts": 26,
  "pages": [
   {
    "host": "api.gr.inc",
@@ -12,7 +12,14 @@
   },
   {
    "host": "chaty2k.gr.inc",
-   "status": "no response"
+   "status": "robots.txt disallows"
+  },
+  {
+   "host": "clerk.platform.gr.inc",
+   "status": "ok",
+   "url": "https://clerk.platform.gr.inc/",
+   "title": "",
+   "links": []
   },
   {
    "host": "eval-dash.gr.inc",
@@ -27,22 +34,22 @@
     {
      "url": "https://arxiv.org/abs/2211.09085",
      "kind": "hosted",
-     "text": "Galactica"
+     "text": "Galactica2022A large language model for science"
     },
     {
      "url": "https://arxiv.org/abs/2307.09288",
      "kind": "hosted",
-     "text": "Llama 2"
+     "text": "Llama 22023Open foundation and fine-tuned chat models"
     },
     {
      "url": "https://arxiv.org/abs/2407.21783",
      "kind": "hosted",
-     "text": "Llama 3"
+     "text": "Llama 32024The Llama 3 herd of models"
     },
     {
-     "url": "https://www.gr.inc/releases/introducing-kellybench",
+     "url": "https://www.gr.inc/openreward",
      "kind": "page",
-     "text": "9 April 2026ResearchIntroducing KellyBenchA benchmark for long-horizon sequential decision making. Models struggle to be"
+     "text": "Open sourceOpenRewardEnvironments and rewards for reinforcement learning.Learn more \u2192"
     }
    ]
   },
@@ -73,6 +80,13 @@
   {
    "host": "platform.dev.gr.inc",
    "status": "no response"
+  },
+  {
+   "host": "platform.gr.inc",
+   "status": "ok",
+   "url": "https://platform.gr.inc/",
+   "title": "General Reasoning Platform",
+   "links": []
   },
   {
    "host": "pretraining-data.gr.inc",
@@ -111,6 +125,10 @@
    "status": "no response"
   },
   {
+   "host": "search.gr.inc",
+   "status": "no response"
+  },
+  {
    "host": "status.gr.inc",
    "status": "ok",
    "url": "https://status.gr.inc/",
@@ -126,22 +144,22 @@
     {
      "url": "https://arxiv.org/abs/2211.09085",
      "kind": "hosted",
-     "text": "Galactica"
+     "text": "Galactica2022A large language model for science"
     },
     {
      "url": "https://arxiv.org/abs/2307.09288",
      "kind": "hosted",
-     "text": "Llama 2"
+     "text": "Llama 22023Open foundation and fine-tuned chat models"
     },
     {
      "url": "https://arxiv.org/abs/2407.21783",
      "kind": "hosted",
-     "text": "Llama 3"
+     "text": "Llama 32024The Llama 3 herd of models"
     },
     {
-     "url": "https://www.gr.inc/releases/introducing-kellybench",
+     "url": "https://www.gr.inc/openreward",
      "kind": "page",
-     "text": "9 April 2026ResearchIntroducing KellyBenchA benchmark for long-horizon sequential decision making. Models struggle to be"
+     "text": "Open sourceOpenRewardEnvironments and rewards for reinforcement learning.Learn more \u2192"
     }
    ]
   }

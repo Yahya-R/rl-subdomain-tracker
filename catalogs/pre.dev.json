@@ -1,6 +1,6 @@
 {
  "domain": "pre.dev",
- "live_hosts": 139,
+ "live_hosts": 142,
  "pages": [
   {
    "host": "2.7.pre.dev",
@@ -63,7 +63,22 @@
    "status": "no response"
   },
   {
+   "host": "agent-api.pre.dev",
+   "status": "ok",
+   "url": "https://agent-api.pre.dev/",
+   "title": "",
+   "links": []
+  },
+  {
+   "host": "agent-brain.pre.dev",
+   "status": "no response"
+  },
+  {
    "host": "agent-gateway.pre.dev",
+   "status": "no response"
+  },
+  {
+   "host": "agent-web.pre.dev",
    "status": "no response"
   },
   {
@@ -174,7 +189,7 @@
     {
      "url": "https://pre.dev/pricing",
      "kind": "page",
-     "text": "Pricing"
+     "text": "[pricing]"
     }
    ]
   },
@@ -285,7 +300,7 @@
     {
      "url": "https://docs.pre.dev/coding-agent/integrations/env-vars",
      "kind": "page",
-     "text": "Keys and environment variables"
+     "text": "Environment variables"
     },
     {
      "url": "https://docs.pre.dev/coding-agent/plans-and-credits",
@@ -482,10 +497,7 @@
   },
   {
    "host": "notely.pre.dev",
-   "status": "ok",
-   "url": "https://notely.pre.dev/",
-   "title": "Notely \u2014 a calmer home for your notes",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "notenest.pre.dev",

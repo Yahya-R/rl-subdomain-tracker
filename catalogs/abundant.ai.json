@@ -1,13 +1,24 @@
 {
  "domain": "abundant.ai",
- "live_hosts": 10,
+ "live_hosts": 11,
  "pages": [
   {
    "host": "abundant.ai",
    "status": "ok",
    "url": "https://www.abundant.ai/",
-   "title": "Abundant \u2014 Environments and Datasets for Reinforcement Learning",
-   "links": []
+   "title": "Abundant \u2014 The Simulation Engine for Superintelligence",
+   "links": [
+    {
+     "url": "https://www.abundant.ai/",
+     "kind": "page",
+     "text": "See our environments"
+    },
+    {
+     "url": "https://www.abundant.ai/research/env-creation-loop",
+     "kind": "page",
+     "text": "Building reliable environments \u2197"
+    }
+   ]
   },
   {
    "host": "api.abundant.ai",
@@ -48,16 +59,34 @@
    "links": []
   },
   {
+   "host": "trust.abundant.ai",
+   "status": "ok",
+   "url": "https://trust.abundant.ai/",
+   "title": "Abundant, Inc. | Trust Center",
+   "links": []
+  },
+  {
    "host": "www.abundant.ai",
    "status": "ok",
    "url": "https://www.abundant.ai/",
-   "title": "Abundant \u2014 Environments and Datasets for Reinforcement Learning",
-   "links": []
+   "title": "Abundant \u2014 The Simulation Engine for Superintelligence",
+   "links": [
+    {
+     "url": "https://www.abundant.ai/",
+     "kind": "page",
+     "text": "See our environments"
+    },
+    {
+     "url": "https://www.abundant.ai/research/env-creation-loop",
+     "kind": "page",
+     "text": "Building reliable environments \u2197"
+    }
+   ]
   }
  ],
  "sitemap_hits": [
   {
-   "url": "https://www.abundant.ai/blog/swe-benchmark-state/",
+   "url": "https://abundant.ai/research/swe-benchmark-state",
    "kind": "page"
   }
  ]

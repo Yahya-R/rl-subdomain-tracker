@@ -1,6 +1,6 @@
 {
  "domain": "chakra.dev",
- "live_hosts": 4,
+ "live_hosts": 5,
  "pages": [
   {
    "host": "app.chakra.dev",
@@ -52,6 +52,19 @@
   {
    "host": "collector.chakra.dev",
    "status": "no response"
+  },
+  {
+   "host": "samples.chakra.dev",
+   "status": "ok",
+   "url": "https://samples.chakra.dev/",
+   "title": "Task samples | Chakra",
+   "links": [
+    {
+     "url": "https://samples.chakra.dev/",
+     "kind": "page",
+     "text": ""
+    }
+   ]
   },
   {
    "host": "www.chakra.dev",

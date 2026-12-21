@@ -1,6 +1,6 @@
 {
  "domain": "scale.com",
- "live_hosts": 1041,
+ "live_hosts": 1038,
  "pages": [
   {
    "host": "00000199.azure.workspace.egp.scale.com",
@@ -47,10 +47,6 @@
    "status": "no response"
   },
   {
-   "host": "16000097.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "2.664f27d9668f300f9da0529b.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -87,10 +83,6 @@
   },
   {
    "host": "90000012.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
-   "host": "90000602.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -386,15 +378,12 @@
    "status": "no response"
   },
   {
-   "host": "98052214.azure.workspace.egp.scale.com",
+   "host": "98080708.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
    "host": "98080712.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://98080712.azure.workspace.egp.scale.com/",
-   "title": "Site is created successfully!",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "98081614.azure.workspace.egp.scale.com",
@@ -638,10 +627,7 @@
   },
   {
    "host": "98092712.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://98092712.azure.workspace.egp.scale.com/",
-   "title": "Site is created successfully!",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "98100100.azure.workspace.egp.scale.com",
@@ -1016,6 +1002,10 @@
    "status": "no response"
   },
   {
+   "host": "99051710.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "990611163.azure.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -1028,7 +1018,11 @@
    "status": "no response"
   },
   {
-   "host": "99081213.azure.workspace.egp.scale.com",
+   "host": "99080617.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
+   "host": "99080700.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -1053,10 +1047,6 @@
   },
   {
    "host": "99101618.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
-   "host": "99111202.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -1139,6 +1129,10 @@
    "status": "no response"
   },
   {
+   "host": "admin.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "admin.eydev.azure.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -1160,10 +1154,7 @@
   },
   {
    "host": "admin.mayo-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://admin.mayo-ext.azure.workspace.egp.scale.com/",
-   "title": "admin - admin",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "admin.onboarding-test.azure.workspace.egp.scale.com",
@@ -1366,15 +1357,12 @@
    "status": "no response"
   },
   {
-   "host": "api-internal.99081213.azure.workspace.egp.scale.com",
+   "host": "api-internal.demo.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
    "host": "api-internal.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://api-internal.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "api internal - api internal",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api-internal.hhc.azure.workspace.egp.scale.com",
@@ -1386,10 +1374,6 @@
   },
   {
    "host": "api-internal.spellbook.scale.com",
-   "status": "no response"
-  },
-  {
-   "host": "api-internalw.99081213.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -1458,10 +1442,6 @@
    "status": "no response"
   },
   {
-   "host": "api.99081213.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "api.ada.scale.com",
    "status": "no response"
   },
@@ -1525,15 +1505,16 @@
    "status": "no response"
   },
   {
+   "host": "api.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "api.dev-sgp-gcp.scale.com",
    "status": "no response"
   },
   {
    "host": "api.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://api.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "api: \u0e42\u0e1a\u0e19\u0e31\u0e2a\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e19\u0e38\u0e01\u0e43\u0e19\u0e27\u0e07\u0e01\u0e32\u0e23\u0e01\u0e32\u0e23\u0e1e\u0e19\u0e31\u0e19 - api",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api.doe-wd-uae.azure.workspace.egp.scale.com",
@@ -1585,10 +1566,7 @@
   },
   {
    "host": "api.mayo-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://api.mayo-ext.azure.workspace.egp.scale.com/",
-   "title": "api: \u0e42\u0e1a\u0e19\u0e31\u0e2a\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e43\u0e2b\u0e21\u0e48\u0e43\u0e19\u0e2d\u0e38\u0e15\u0e2a\u0e32\u0e2b\u0e01\u0e23\u0e23\u0e21\u0e01\u0e32\u0e23\u0e1e\u0e19\u0e31\u0e19 - api",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "api.mod-dev.azure.workspace.egp.scale.com",
@@ -1811,15 +1789,16 @@
    "status": "no response"
   },
   {
+   "host": "app.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "app.dev-sgp-gcp.scale.com",
    "status": "no response"
   },
   {
    "host": "app.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://app.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "app - app",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "app.doe-wd-uae.azure.workspace.egp.scale.com",
@@ -1865,10 +1844,7 @@
   },
   {
    "host": "app.mod-dev.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://app.mod-dev.azure.workspace.egp.scale.com/",
-   "title": "Scale GenAI Platform",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "app.pmo-staging.gcp.workspace.egp.scale.com",
@@ -1889,7 +1865,7 @@
   {
    "host": "app.sgp-dev-oci.workspace.egp.scale.com",
    "status": "ok",
-   "url": "https://auth.sgp-dev-oci.workspace.egp.scale.com/login?login_challenge=2lN7FqmL0ZupQTAjNoIhFAUnUN9zIicxqdDoqTvwlb9Vjqc_IbimtOBvIvSq8CvyIVgEsCIIm36VPlXi24L8x_R4SUQKSzMTYgwguRUGUpRrnID-H33IatkEOyOjDVxFOqrHw-YbKPNwUlZIfLPYfJFR9rwkXgk5wYBktrDCYXY8TM3Pf6lgYDxC_3xj4M_YVOnbu90Genv7b8Npj99CeLAgKY3D1K8dfo2I52ngYdOGyrp6jcGt6V8GAhG-jJsQzPz9nIE7P9KeEDDELhUG_KrgLzALcZRxluUQRh6aea2R-ES5meFLdkaSYTSoRm1FYNTPp-2C_6WP9w3G5AbaOY1YkWU68oxbENKm76lbW61zoikq08Io6QON-0CeBW2-daM9qD3jNRXoJ7D241NnbINOsH7kHHPdbKGWkSihzXuuWr1QSlhG-2PVPjSieTlgwL95etzCCbkPVN0V1TA7s_wlROPcve0ZcjwRbiouL3DNfB6UqjPYhQEJKV4lkXFZFWi8RFqequHx8eS_2h8qyF5jErXUlSTKYwfO0iRb7nylTInKPujzHq89-IuVw16vxoqgfRra62rsJWsJBT9oP6507NKNCmmO4y0pe7P67-nxnXlg8jSripqS8FAHII7CwRLSG_z-MfkoN1ownzNg15Who0cKVO_5YkPpIafavdHzkDSTYY2M4pNy6gb6IO06mSG3JVBZyq3P7SGkBWp9kFBbV5hsAfbiqrVpE_3P-_1wuKWFpwWTX6_tvGM4tvOqkAgLmz5HoBJPjF7LJnccfmed8vQrPpjKECl2zsmNpF39zB7gdLG8-iukTpZTD4dN6ajioqXYKsjaaBAE-oszIMEs91Zg3R9vdU34BtiPPWcot0pOPYejURjQ9KeGv1JnO_X2I_F21eNRvpWRCU895aR7MsjsLKgdkW6Dmhmv7doa-PSdXgk4H-fsWa8fPeVwD4jef8vvDy4gv5WhzH9ngtmiQtje58vSNrnDDaKZ5INblmjNresm8u-hnnt0KILeSeO-2s2L2VwLjd_Z2ujJ18xBp6nSfR-gMmboS0k_24gD4998W-VFj-EVRY2AXod_hxjJ7tqbTTTZSKmUwyiZMpGB_bJBNsifWNKuYijr9t4w0rBmxuZMSzJstv3HikclTcTPe3hgDQPhIwufZPQK43IA5zCXCgGy1NHyOqLGS_9f5fpEn1dBCWYSTPAWMzO1TtjScEhWjPKtKm10c9j_LS3_7RoJDsdihGuyxzMvCaa8gDiTdJY0zdTl1GMlLBx0dhJCzDW7_eQLSkJ9OCUJrAPlP5nrezXKwBi1EbzVtFtQnB1-hP2AyPdnYw-egHe5gYekj3tXnBaoSxx6x4j5FahkZ-obCK3gf11P9AAHaLnF-Ef_6ka_0yeOcYo2TSdrZaIicrRJxYcAheD3gojqwrGw4sNP_8aw5xr68derBlV3n_G7DTgUmrtRdsuvCkX6udYSseZyH2uaY35IExDavZF1CqeOcT_7mbR9Fjj16hdOZF3O1cHugPMgWegbPH9PhntbhRYAFEm9044o65MPzOMpyaaI_q9MGW1DX4kEFGejz02jkJy9692LUdZcsLcBmpWVQx0rtEqKrjgQms6NT1QCSGSi7dBst3wb_IfKNMpzPTqpWLoMFuSb3b8EIDcaFyU3XQTYQk3uuzn8Ci1VTwrbjBywVPCjBKpUU0e-IoOkjdyyUFeAFxLpzDBElhHvnTaRQqMzFx2YJG75moSz4-_ElXpzY3hRH0HlwbB6gN153YsZviWS5SkRrq5NL-x_Qu4_LiVB1QDZnGFfJggA_BHGgP5gNVhOPNthVK5Vd4NUx5jgrG-t0Eo-ZpYCjRRCHnj6o4QVsaeY6EVQY8LgO-1ZsdaP-eqVjg_FdFHQlwZo622IdP1MIxKcssqdsv75ym_BS6gritP29eT3NprNbc9ujbdEUWcubwU9O6czKRaAMcuthVhbt6x0SgMCQbxSKlAeJ7dDdI0FrBlVTUHYNRD3th66XcC7q2E7SNNIgmwddGOAUDJIibLTvNfek3DqBmjG6wOFe8QW7_QRTcycE00OpZOhKFAQbFm73pThPoRH_dxBmKBETcJxMynvAD5VXK_HYA3cBBiXkfRGZ9IKPEc0l_sPMzc88we-6GnKLpkyD3rhRxIbzknps82Iv-pKDkSOivAwEFuCZdwCzDBO4A2j-_uMkxt8KPEM07c7YgRMxutg_TWr9nM9BFwLgG09uqMAR9zPfqKiVKKme-jxxjRUUWhe2dNQ_D0NUnaZDUwAWooQCD0_t6lv1w%3D%3D",
+   "url": "https://auth.sgp-dev-oci.workspace.egp.scale.com/login?login_challenge=9mHZPeR9dVZQPsrzSHK0cG_geikqTFZAbZS7xI39eGiUiTVC5rdd-m66AZ6XFi9zlm_J4-wKt1bL3Zo1twpA6Z2ZrJd0i6zFdMpcJglJ76DnRCWnC4eoZnNk1KftQbuAPR-8OEKETXYklE5oEhgOmYUyftNc0CQfFY3SXukUNE0BTcvqRKVyXtN7j4a2ThGjOmsTxBb1f0R6P5eN7EnvR6z-45rpBi7DPxF-Cs7mnqNDX2JOHmKXdzTPpIIWSjAmHT_nKVB96Tg2uG01Ym-65YvLNQ17epa3yv4-JUetZQFKqYFz8VpEX6zP57sqwmuqEOMQUtJHOOjnqYNbuHMquHojtYBtinIfYRlRraMW3keAd2yHhoc_YiW-KCTgFAMzhOVvYLk2yaQsfwyujogPbw9VWsBCZEJwSnXWrMcGOhHeNA26wehEs4xQ0v4FRachzNRMdjlu4laVmDYpoSVotvWLtfj_Ulzccn-saXx47Tc9nGGrbYwEMhT6WFEoAyC8pscI1lzIs9bKxPnM3gDIXEioBXyvd3j22S3Intkw2_QF8xJTUl3TYI0_qmnxxCSWIXrDkgkOi22Rd61xf9npsB81L_7L81NBhVuwqXISwvbpMWiZdfgd3f-z0ZX0hRrgTR_Jh_IBUz7AD8VPY7BWmqGHTVDCQmp0PW5MdLLdZY7SQI74Esiji5fjg6KPYldIf3TCX2KEIEmiHhhl5Jsj6Sow1lmIsvTJvOzsQMMK5h9dzCFr-MynA5dmVidSYSZ1DcmHAY374oHFnZpTaEv83NGHCm8mGiIGGCU_YssYnKEOCJC5GWLsro6dZZqH-TCu1xT4XW-ZUBKXQSUtzMigX2ASqYRn40PKgtRk0FPzMx2ziQn55F9e5AVYytR-sMxbbIiZwCbQMAOHyT92ob_XcmnkS5C7IXj8O4Obu5NXQLIf1-hm1ZT2e5EGFU6KxXhP4C2CUV4SCWV09zbmCauz7eDswgcIaBDdKPmpg4q6do8ZLB84gTm6cy_Rm1WSdv8UVDk2li3babVzYFCaCTgYhYtaLRxrC3o_LwJByPENVftHAklHmWdGUQrPibMXkg0u6oaz7wNY2c2Vnk0pULW-IYFslIca3VM8881_DAT6iNtARyLfjbRRwWEvElYcZrufP2kb3SOZaNAbuIlbSNNIi1dN-P_g4JolUp5aQ4y6t4Vj_GUmgI-BwwfoW5B_6-fnKbZNS4LMV8lB1l3nocEUxLvpkst5IBQdHzJk8zv_bqT9RU9RsNVJokLjDSr_b3ABC7VkkhFcBCtp_RWO7BN2XIGe5LjkpprbYvAfE6aKbvSJ55MRLq4cRTPLGdxLEjSvv-ALB4i59IcQjscRJOXLmATiEv7VnyU4jaUn-0-d1aUQDH7pqyjAEhALAAp1zmzT2JRVHxTkubZDh3laL5d6Bvsrd2RXl4KVB-aQnic94jFzjxu4lgkiioJIz-rOPncw7P_ojmJfSo9y8Fd9O2hPI9pWP4HHWo5B4ppxQRjwLXe7yii-S88rZH1VrbWkzzwG6hocLXGXF2koY3Zlr_dxT2zwvfbJGqgYWhApRq9CX9fxFGPoNKNHYTeTBRyFQUXlii3fZiuXaLX4NXNiQSyS5tA3T6Qy6vCoeRQwJ2Um0iYHNGHlKkgJUf6BRtE7XuUQ_Ew1h5PllqfBZw4PMn-5W4zCcTwzFVabsE0v1Kzg12OW4RijE1LksIAcXBC5FXouN2XMo3ygMoSkDBex7eBQjpcUYuEBaMR3bni8ucdUTvi96-cUtCuFKSBVWmuYzmUfz1jwVc7WvlI2Wsmj0_-JF07-4u-_LAUc5NrfhAvt44ER4fzUEX_e1Atxe7mUgTg1uMhghJq4YrlE2L4vwpSPBIjnEEhHRUscMVh6qDvGL1i_vRDk7G4otp5o9rD6xCzt0R2DSGDbQaDMjY91gF5-onx-jYY4VyFdPiLuBC_gvAk-rru1Wj4%3D",
    "title": "Auth - Scale AI",
    "links": []
   },
@@ -2050,10 +2026,6 @@
    "status": "no response"
   },
   {
-   "host": "auth.99081213.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "auth.agentex.azure.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -2114,15 +2086,16 @@
    "status": "no response"
   },
   {
+   "host": "auth.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "auth.dev-sgp-gcp.scale.com",
    "status": "no response"
   },
   {
    "host": "auth.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://auth.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "auth - auth",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "auth.doe-wd-uae.azure.workspace.egp.scale.com",
@@ -2162,10 +2135,7 @@
   },
   {
    "host": "auth.mayo-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://auth.mayo-ext.azure.workspace.egp.scale.com/",
-   "title": "auth - auth",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "auth.mod-dev.azure.workspace.egp.scale.com",
@@ -2305,10 +2275,7 @@
   },
   {
    "host": "authw.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://authw.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "authw - authw",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "autoflation-service.scale.com",
@@ -2652,7 +2619,7 @@
   {
    "host": "cora-eval-annotator.internal.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21ak5u398BhK8i358&redirect_uri=https%3A%2F%2Fcora-eval-annotator.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=EbwM819vFEQIqt9grXPUlae3kthV6prJhc54ReXL%2F5Lpl17d6ALJUSs%2B07x25MPmBbMQfHce8lk15oJqxkc%2BOVsuFJhiNBz%2B5FCUxabGBTGBZO9uiFSEsRb9PwrhNb8XKh%2FwKAZHtl4sVqAAaB6Mf9lVSRtd9NK7LGgtDdM1hPpZeg%2Bdl7hQJOCo4MDXNduMZ7OuoeX9K9mtBdr77tD%2FIxjqG7BK42Epo1hebUO7qb1JzmC%2F3g%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21ak5u398BhK8i358&redirect_uri=https%3A%2F%2Fcora-eval-annotator.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=%2BgOlEBzwmap0NXcS0x%2FmMqrJ6NzHQGCC0iXht9souF57uJJGMPBFNjxz38eZ60DRoXAQC3foDQU9sOEHrLkBfIFHY2wOMEyeYXzVJu8ZQQY4HZxDMVrwxX8J4fzX3sS8ExYR12Kv97OdyzwdjrkcddUW1ZaTBmnopR%2FWbRjTGv9WjnXHBgVOyZQ3jQgH8Ihht8%2Fs1mimwpyK0zQgb3iEfISLbrbwGKId0UysxOoCZBLuH%2F1wwA%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -2663,7 +2630,7 @@
   {
    "host": "cost-dashboard.azure.workspace.egp.scale.com",
    "status": "ok",
-   "url": "https://login.microsoftonline.com/cf356fcc-952d-4c6b-baa9-b1c01062b3f5/oauth2/v2.0/authorize?approval_prompt=force&client_id=62ac55f0-f9f9-40d8-9781-1e3f95e5ee82&redirect_uri=https%3A%2F%2Fcost-dashboard.azure.workspace.egp.scale.com%2F.auth%2Flogin%2Faad%2Fcallback&response_type=code&scope=openid+email+profile&state=E5C_rWzahktHv2myKS_JCx7eMU2to45uj701MJU2ENg%3A%2F",
+   "url": "https://login.microsoftonline.com/cf356fcc-952d-4c6b-baa9-b1c01062b3f5/oauth2/v2.0/authorize?approval_prompt=force&client_id=62ac55f0-f9f9-40d8-9781-1e3f95e5ee82&redirect_uri=https%3A%2F%2Fcost-dashboard.azure.workspace.egp.scale.com%2F.auth%2Flogin%2Faad%2Fcallback&response_type=code&scope=openid+email+profile&state=8So1uHgInkeV0LX0-YV97xtDlQl6oeQkaVI0wnJ7FnI%3A%2F",
    "title": "Sign in to your account",
    "links": []
   },
@@ -2710,16 +2677,16 @@
    "status": "no response"
   },
   {
+   "host": "demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "demo.pfizer.gp.scale.com",
    "status": "no response"
   },
   {
-   "host": "demo.t-mobile.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "demos.mod-dev.azure.workspace.egp.scale.com",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "dev-albatross-oai.azure.workspace.egp.scale.com",
@@ -2782,10 +2749,7 @@
   },
   {
    "host": "dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://dla-ext.azure.workspace.egp.scale.com/",
-   "title": "bunny555: \u0e40\u0e25\u0e48\u0e19\u0e1e\u0e19\u0e31\u0e19\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c\u0e44\u0e14\u0e49\u0e15\u0e25\u0e2d\u0e14 24 \u0e0a\u0e31\u0e48\u0e27\u0e42\u0e21\u0e07 - bunny555",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "dla-extu.azure.workspace.egp.scale.com",
@@ -3017,15 +2981,15 @@
    "status": "no response"
   },
   {
+   "host": "extraction.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "eydev.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
    "host": "eytaxdev.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
-   "host": "eytest.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -3293,7 +3257,7 @@
   {
    "host": "hamlet.corp.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1v2lyhev0UDM2p358&redirect_uri=https%3A%2F%2Fhamlet.corp.scale.com%2Fauth%2Fcallback&response_type=code&scope=openid+email+profile&state=ovfglCpnDZ0CWkA2NVu8DwJ2isVTo_-Po6HloPIKltE",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1v2lyhev0UDM2p358&redirect_uri=https%3A%2F%2Fhamlet.corp.scale.com%2Fauth%2Fcallback&response_type=code&scope=openid+email+profile&state=B0lU9FW8DDYFGRVv0sCFvwD5Zm7lZcAzfnrhJfJYpac",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -3307,14 +3271,14 @@
   {
    "host": "helm-demo.corp.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21ndncvgYcdw6k358&redirect_uri=https%3A%2F%2Fhelm-demo.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email&state=2SE8YlWmPtRBpXvH%2BZ%2BIh5nDtRvYd8DRLf%2FdDkWkbF0QGXFtuiUu3YVShVfUw4%2Bs70gSarIAcu%2Fkwy7XTz2ODdwX26QYvtKBihdrZ7JNdLzxIEPRGMOPbTi%2FCC2XtHOLuBKo3w9H71NzsHqg8YcdvYafmcI6jNGgyJNIS4iHEgWi%2B%2FjaCCMXMqJ5NbRUkpaIyq5py3a6ALSI4VRffiuAMt0paaS0x1mb%2BNEq8y9uTiogOMq2flo%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21ndncvgYcdw6k358&redirect_uri=https%3A%2F%2Fhelm-demo.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email&state=Mrd99zo3KgGzqRjs5C7npqGvA1NdphE4ov8%2FX9NGGkIrng0YieLZwPZZbJRUBgObvYX0NbrVb7Lt9o03E9FEYwWoYPfLsxKw0xm8gV3HjGiaxJ%2BpLE1wGSNxcTIHnW8KGdNfLBdhQsCBYpDZq2kUSO%2F%2F9e5TYdGyKHXChicA%2FzsxohLFVEeHo9EzdOt%2B997n0AM7AFeGPT874WJBTKp595sEYM%2F0sekwZXsLOB%2FBAJ3EPcK7AcU%3D",
    "title": "Scale - Sign In",
    "links": []
   },
   {
    "host": "helm.corp.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa232j2v3ft52rGu358&redirect_uri=https%3A%2F%2Fhelm.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email&state=3kmFDoXyXPok7E08a8kYywOPPUEc1%2BJzPicvgqFtN59uNJLwI%2BSjJG%2Ftv3Y%2FXn8RQMHimayRJCZM%2F9QaGQei%2FTwwv4IdPyORgIsZ4Zv1V%2FbUsLOL4WBaF9VwG0XtzTAsL%2BgwT3%2Bii8AHWzrNUugj6%2Bs7buLdqqMIY%2FxZk1xj99Trx14DwMEokURAzwCn%2FV4k0jDfYgLBQYpWOL3w6WJ80JU3iJ7LehFSFWIdlNwthkYeczkknuw%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa232j2v3ft52rGu358&redirect_uri=https%3A%2F%2Fhelm.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email&state=ohg%2BHU%2Bf2mIlSOwBF7tOLRzYZ8A7hPOb9HI6%2FcC3SpQKT9srkTxHKuO5QnY%2BBCxYuDJ9gryyNNkxGzPFTeiD4l51cS2SMAYgM1k0%2BUM%2FBXqHJyguwnOc55SGBxiRBF5qTSaIxKyWatQR8TTdMunYvZ4BQPwwT2y6Pr6K6mlbxBvKgj7YLbwFJZ0JG9h3cQ3ffVe7nT6MqQ8R7G5Z504sfT5EOC8DjBit8gyCcgnjdFFCFkF20fM%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -3399,10 +3363,6 @@
    "status": "no response"
   },
   {
-   "host": "justin09.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "justin12.azure.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -3422,11 +3382,6 @@
      "text": "11.19.2026Machine Learning Research Scientist, EvaluationsSan Francisco, CA; Seattle, WA; New York, NY \u00b7 11.19.2026San F"
     },
     {
-     "url": "https://labs.scale.com/blog/interact-med",
-     "kind": "page",
-     "text": "AgentsDec 10, 2026INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent EvaluationWhy "
-    },
-    {
      "url": "https://labs.scale.com/leaderboard",
      "kind": "page",
      "text": "[LEADERBOARDS]"
@@ -3442,11 +3397,6 @@
      "text": "DistressBench"
     },
     {
-     "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-     "kind": "page",
-     "text": "DrugDiscoveryBench"
-    },
-    {
      "url": "https://labs.scale.com/leaderboard/hle-diamond",
      "kind": "page",
      "text": "Humanity's Last Exam (Diamond)"
@@ -3457,9 +3407,19 @@
      "text": "Humanity's Sixth Sense"
     },
     {
+     "url": "https://labs.scale.com/leaderboard/psi-bench",
+     "kind": "page",
+     "text": "PSI Bench"
+    },
+    {
      "url": "https://labs.scale.com/papers/build-once-ask-many-how-a-small-model-beat-afrontier-model-at-1of-the-cost",
      "kind": "page",
      "text": "12/3/2026Build Once, Ask Many: How a Small Model Beat a Frontier Model at 1%of the CostEvaluation and AlignmentZhiyuan M"
+    },
+    {
+     "url": "https://labs.scale.com/papers/feal-the-first-exam-for-agentic-laboratories",
+     "kind": "page",
+     "text": "12/16/2026FEAL: The First Exam for Agentic LaboratoriesEvaluation and AlignmentRenxiong Wang, Jingxuan Fan, Xueying Ding"
     },
     {
      "url": "https://labs.scale.com/papers/interact-med",
@@ -3492,10 +3452,6 @@
    "url": "https://lidar-now.scale.com/",
    "title": "Lidar Viewer",
    "links": []
-  },
-  {
-   "host": "lidar.scale.com",
-   "status": "no response"
   },
   {
    "host": "lillytest123.azure.workspace.egp.scale.com",
@@ -3551,10 +3507,7 @@
   },
   {
    "host": "mayo-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://mayo-ext.azure.workspace.egp.scale.com/",
-   "title": "bunny555: \u0e23\u0e31\u0e1a\u0e42\u0e1a\u0e19\u0e31\u0e2a\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e2a\u0e25\u0e47\u0e2d\u0e15\u0e17\u0e35\u0e48\u0e41\u0e15\u0e01\u0e07\u0e48\u0e32\u0e22 - bunny555",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "mcp-are.dashboard.scale.com",
@@ -3570,10 +3523,7 @@
   },
   {
    "host": "mcp.corp.scale.com",
-   "status": "ok",
-   "url": "https://auth.scale.com/login?login_challenge=rGDpXwDAjXQhPe_HBs3FqfH51GtTL72AduSTUQgNa9sKsuudgBWK6uLRSDnSjgg4ngJKXYCc7QxVH0ZcI8gbWA3z4D3tH_J0uPC23AgsSYZiAFZWg__-tdHxlF27YtL6g9LTVATDqtZg8eCueV3W8-6sUt6uIqFvZdZBRFeJUnyvQ_qgOO-qp7oZ_PxZPPBAfakCRGVUsLH5ryp44VyIfzv4iZ_0TxhbifwEzmQJ6Nl2VnTFpPAD_OmWBlvkaQxOOELzyqa7vS5DnjCtanCPTqs4SNnmcoPk4zXwp4jmzFqtdaetcliUvgtypsQLC2IKWhlrPgwx40d7Qh2aIn5vhhmWw5tZ877Bv-oIMISZdsEYwV2OxZVpEn7X-rY76VBui5m_11cI-m_e6xV-qXXTVLaThmks3Ecpz3-tpgzwq6GMr9gKshU9aEL5ZX8DkvpC1Q2SjbIhgEsC-BsCtmOzmY1AFa8IX5XSO7PFArsITzHTc-uKt6gvs0XD-A9nmC7G5lBnDXc8P6eDPXAC5wCKWFNb3gCi3c4fqSWXiXPgodbuBEAkLz6aqWJyY5RZ6y724r4CeL0EZPGatBVyuHWev1DpIrlNAQD-98T9jouVKZQ_5Ikucpdm0AEGwrRcl3rhSmJ5ddlbTURvFMMLLDDSdE4LiMxEhNEL-M8NUEH1opaLcUvcJJn8_AZ4RfpvCZiifx598Y745bkKX6DjYJv1Dk7ZDZ_ijgcZCHPprxceRMxzGySBWp9N9cBxBWqEltah9JyLw9BIWRQ6c-cKM9fuqAZvlsvtnFqj8UlI_ImuAgv8OwL9Vx6qug06Gh1PIfSUXfCzPZDtiYx4P-joLQQGtd2ZVcoY0v9txhnq78ty6_gPLggyH3YUJaJWXdXRiEgLs2ODbalcgszxgpHndq7odQKe2pOcnrnYYrjPgNmn1NFmuWRf2CB19P1VvpnFDDujbmWuor-eVeRZb5xoiFvjTrea8-lvAvU-GzKHMQdNg3jOfQhKmHbJicOoQNIhp1nmQwXfQ8EVLtpaeYIU1hRmraKFWdGe_yM9gEJrG2Pop17AFeLEgsITkae-8ruP6jqX4dDFelL55bp4OIuIz_W79o_m8Tzr6tK7YI2V7oGt1M5ciYcdGTK1LOAsxJa4lQDC6KlfSGEc7Zhjd-kMGnYrTGbuNH1BMWzFaqM9MjgKr3wM_WGCA29KFDAFfTcr7jZFymT7w3INI0vC8vKJYr6OfrhPBL5dZvKeBSjRg4JWyGtybWFSweHra4z4xbtc7JU2J96mnHdWT7MLqJQhTNblZ9QaW0g2eUTH6kDO4rQ22DhuMHF2-6nTlRt4eSDHoOSc5AzsOQhf4_yYZdrwCst7vgvQ8FjR",
-   "title": "Auth - Scale AI",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "mcp.eydev.azure.workspace.egp.scale.com",
@@ -3621,10 +3571,7 @@
   },
   {
    "host": "mod-dev.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://mod-dev.azure.workspace.egp.scale.com/",
-   "title": "Scale GenAI Platform",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "model-eval-public.scale.com",
@@ -3711,7 +3658,7 @@
   {
    "host": "okta-sso-portal.corp.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1ypd4l39ppFxlN358&redirect_uri=https%3A%2F%2Fokta-sso-portal.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=eWE6Rv4TEYVU9yG%2FO1TaGFwz%2FhO0hutEiNyUEBexDkiFu7g430fgi%2B5H2dFaLlomiyJAI3GMHmpZGFA3x8Lck8mA%2BS5gimrtUTyQ%2B4nXBGr11i9YbV6%2BXA%2F1kgFEBvQXq8Gm58zdcAJ62IGOK9CZwSQqgBC4H%2F4A6CbnKLUDULpZd%2FiN40ESNGb0XN0YIvgPnjb29ClkBNq778HvquDKi5fL9Hyh%2FD9uEhH2ZV4lYHhgI2dxmw%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1ypd4l39ppFxlN358&redirect_uri=https%3A%2F%2Fokta-sso-portal.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=LyKcVYUD%2FXu%2FZPs2l0OasQrtPwoIMIkMGeamH3mjA4xyzqf8ikxw3I9wujEECAMWFDlNg%2FRCQ3%2BzZYFPLynsTQz4HpFSIxcCBjP0FksSUVwUMdVJpTFlrO4dwUzmwU3Ruqb71whx%2BMXrXkhMYJlAzFIG4QRqFxYi0WvN9XRtbtwbtkCt9OhKFZfI0uGR%2BmNG3VrnIuRQhQUmMmV0yUvUDgqU8Agfo1qKohjdnuOfyrFi9vkB2w%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -3740,10 +3687,7 @@
   },
   {
    "host": "peai-lpa.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://peai-lpa.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "peai lpa - peai lpa",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "people-offsite.corp.scale.com",
@@ -3823,7 +3767,7 @@
   {
    "host": "ptp.internal.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21c259xioV4rLR358&redirect_uri=https%3A%2F%2Fptp.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=CjeXkuSEMYwQ3%2Buy1JZGWRA5D5XWOD%2Fg%2FVvvO7xvt29EDleG1hIsbEaSAuHhypMvkGfOoYacNvTNkOx9vKOjYuHEmHfgMA1E8emWFBA3olWe%2FfnQdTwFwbZlojtRl6WhvbULJqXNSBgBZVtN5qdTGuQnrxLYwbgaxT3swHUs668IKsetzlZsCYi5B4ZX130izp%2BXUH7aIECqZrgEVeOPgnw%2FawNrsyQH17knkinXQj51l8RSQQ%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa21c259xioV4rLR358&redirect_uri=https%3A%2F%2Fptp.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=Kehqx5oaPEgpu%2FpNjcyLujge3%2F4Qu%2Fv25FsmTHhcqI0OgPUSA69wRbuW3uHNgkRFhg6mhDhafkHzwNr1l%2FEr1YssL0ISgxeB4LFXxscekevyB8LkFy%2BCMHSM2HZOblf8aqhpYXrFep668dX%2F9gzk8URhRIdSCVBjnH1%2BSNno4Yz4bPRwQPg14O0%2FI2Knn8L%2BUmKuILkFyjL3fGkovvfB75TB87K6ZVVG7zJIgXSR2fYMVt7VHQ%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -3937,7 +3881,7 @@
   {
    "host": "rubrics-experiment-reviewer.dashboard.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/app/scale_vercel_1/exkgapjvcrHPACBuj357/sso/saml?SamlRequest=fZJdb9owFIb%2FiuV74jgkbWcRqhQ2FVFG1DBod4M8cwouiZ35OIz%2B%2B6pJ0doLevuej%2Bc9H4PrY1WSAzjU1qSUByG9Hg5QVmUtssbvzD38bQA9OValQdEGUto4I6xEjcLIClB4JYpsdieiIBS1s94qW1IyGad0HfLZt%2BUyCeOrol%2FEj9NkejUrZhF%2FmFKyPGGjIKRkgtjAxKCXxqc0CqOLHo96PFmEfcETwS%2BCyzj%2BTUn%2BDrjRZqPN9ms3f7okFLeLRd7L58WCkjGg10b6Fr3zvkbBGCpZQmD3XgbKVkzWdSetD%2BAUlGvO4Ljfyvr5oNxtno1umud%2BcskQLXtbCiUZIri3niNrsKnAFeAOWsGv%2B7v%2FFNn4XdB1bDGnciYVsv2u%2FxCOdD7%2FHq0iuYrnuLIvK7uNaXcR0W7IfTjF17PLkyM6PMc%2FixywD8TTQ%2FyUFUzGuS21eiE%2FrKukP%2B%2BAB7xV9Kb31KaKxmANSj9p2FCSlaX9N3IgPaTUuwYoG3bQz483fAU%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiIwYjUwYzNmN2Q2ODVjMmJkNDNmNGEwYWY4ZjNhYWVmMzA5NmJiNGZlNTAzNWFiNTMwNTI0YTQ3ZDQ0M2Q5NjRiMWFmMThjOGZiYjYxMmVkYjkyMWY3ZDViZGU5N2NiZjI2MDNjMGU0ZTY3NmVkYTk0ZDMxMGMyNWQ2MDA1MWYyMzY2NDBkY2QxMGM2Y2RkMjQ2ZDU1NzY4MzYzNGU1MjYxODdhZGU5YjJjNDNiNmUxYWI1MDUxMjczZWIwNzEzYWQyOTViN2EwZWQwNzM2YTkwYmZlYmQ4NzY3ODE2MDMzMzk3NjM0YzMzMGM4ZjkzNzJmYWZmZDkyYzQ0ZTRhZTA5NWE4OWNhODFjMDUxZWUxOTRjOTBlNGEwZmQ1NmEyYTM2YjQxNDM2ZWNlMWMyYWQxN2JmM2Y3Y2Q2ZDdkZmM1NmQyZmE4NzRhNjU0ZTE4YmQ1MGM1NmI1NzAzNzYxZGRkYjVlZGJjYmQyNDI4NmZmNjhkM2Y5NjBkY2M2YWFmMzM3ZTFkMzA4NjhhMjU4MDlhOTZiODYzN2ZjNjBiZGEwODdmYmQ2MTdkM2EzYmI0ODBmZjVmZjg1NGQ1NGU3MmU0YmIzNThkYjI4NmE1Y2Y1MmVkYjZjYjgwNDU2MGVjODIxN2EzZjBhZTMwZTNiYjRkMzA2OTE0Mzg1MTUxYTdhYTRjOGRjMGZjMWNlNzkxMjIyNDRhNTBlZTBiMmYxODEyMGY3NDI0MzZjODdiYmRjNTBhOWRkYzIzYjg0YTM1MmVmNzJiMTg1ZWEyOGIyNDc4YTQxYjc1YzAzYjE5MDQzZGYxNmYwODQ3OTEyMGUxZDI3MjkyNjA5YzI2MjdkYzI4MTRjZGQ4NzBkYTE3ZTMxNTJjZjg1YmJmYWViMTAyZDYwM2YzMjc1NDQ4ZmVjYTVkZTQwMzNiNTBjN2Y3YjU4YjJjNTM5NzRmNjFmZDU1MzVlZDkwODA0N2I0NjM5OTJmMmVlMGFiYmUwODJhMDkyNzhjNWMyOTliZWFlMzBkY2I3MDVmNWNjYjdmZDhlNWQ2NDc2Y2Y0YWNjZGYwZWQ3MzM5ZWEiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNOVZWNTA0RkI1RTJDRlpNWDE4MTZHQ1giLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5NzMwNDUxNiwiZXhwIjoxNzk3MzE4OTE2fQ.-suZ2TkF6ZQ8T7FzYsAXcGngketeG2oKwXB8HJIayNQ",
+   "url": "https://scale.okta.com/app/scale_vercel_1/exkgapjvcrHPACBuj357/sso/saml?SamlRequest=fZJdb9owFIb%2FiuV74iQQYBahSpNOZWpLBNmYdoM8cwouiZ352Iz%2B%2B6nJ0LoLevuej%2Bc9H7Obc1OTE1hURqc0CkJ6M5%2BhaOqWZ94d9Ap%2BeUBHzk2tkXeBlHqruRGokGvRAHIn%2BTp7fOBxEPLWGmekqSlZFCndhtFjlq%2BySZGtv6ym0%2BHdsEiK6tNTUlHy7YKNg5CSBaKHhUYntEtpHMbjQRQP4qiKxjyJ%2BWgSjJPpD0rKv4BbpXdK7z9287NPQn5fVeWgXK4rSgpAp7RwHfrgXIucMZSihsAcnQikaZho217ansBKqLcRg%2FNxL9qXk7T3ZZbf%2BpdhMmGIhr0thZIMEexbz9xo9A3YNdiTkvB19fCPIrw7BH3HDnMpZ0IiOx6G38Nclcu7eBOLzWiJG%2FO6MfsR7S%2FCuw3Zd6f4eHZxcUTn1%2FhXkTP2jnh5iCfRwKIoTa3kK%2FlsbCPcdQdREHWK2g2eu1TuNbYg1bOCHSVZXZvfuQXhIKXOeqBs3kP%2Ff7z5Hw%3D%3D&RelayState=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImEyOWEzZmRjIn0.eyJhcGkiOiJzc28iLCJyZWRpcmVjdF91cmkiOiJodHRwczovL3ZlcmNlbC5jb20vYXBpL2F1dGgvc3NvL2NhbGxiYWNrIiwic3RhdGUiOiI2OTViNDlmNjZjMGQ2MmE0ZDk1YmExMWRjNjc5ODZkYzczODhjMDVjYTI5NjI3MGM3MTAxNTZlYTQ4NGIwODM3YzYyYzI2MGMwYTVlYTYxNTkyYWY2ZTUxMzY4MTc3MjYzZTkwYzVkYTViODQzM2E4NmU5YmE1YWEzNmEzNzU0MGNiZTRhYWU2NDNiNWZhMmI3NTQxMTcwZTQ4ODg0MGU2YTY3MDY1YzQzM2E2M2QzZTMzYzBmMDU0YWRjZjhlNjg5MTk5NTQxYmYyNjM0ZDRlZGY0MTk1ZDAyMTI2ZDYyYjcxMDc1ZWVhZmY0OGJlNzVkMGIyNDYyNGFjYjJlYmY2NDAzMDc0ODYwZGYwMGIyMTdiZGQzNGI0Nzc3YjVkZTExZmZkYzA4NmViOTk1NGVjYTc0NGIyNDQ1MzUwZDE0ZDYyYmFjNDQ2NTA3ZjRjY2UzNDE3NzllYzkzMWVjMjFlYmQwMDA4ZTdiMzE0NTU1MWI5ZTk3Yzc2ZTMxODEwZTZmNzNlOTJkNjg1ZGY3MzI5ZmExYTU1NDE5NTZkMjA1NGI5OTEwNmJkODgyZjM1YjU2YjRmZWIwZGExNWFiNTdkNWJjMzM2NTBmMWQxMTNjMThhNDY1NDNmNDQyNTU3ZjMwMTNjM2I4N2NiMWM4ZDA3YzhjMzYzZTc4MGI3ZjIwMDUxNTkyNjY5MWJlMzQxYzI5YTMyZTMwY2QyYjM4N2EyNTVjMjkyYmM2ZWU5ZGU5YzhkMGVlYWJiMGIzOTY4OTg2ODNmMGQwNzgxMjRjMTk5NDE5NWFkMDhhMDUxNGY3YzI0MTFhZmE1MWI2MmQ1ZTc3ZWYxNTY1NmY3MGYzZDc1ZWViNGM3MTMwMDczOGM1NGY1NzZmNTVjMDM4OTQxMWVkODA4ZDY3ZjUyM2I3ZDU1Mzg5ZWYyNjcyNmY4ZGIwNGY4OTFmNzRhM2E1YjgwMmFjZDk2YTcwM2VjNTAwZjRjZjViNWMzNjkzMzQ1ZWViZWNlZWFmMTNkYzcwOTEzN2I5OTE3YmMzYWY1Y2E1MDcyOTc2OTM3YTFhM2MxMGZlOWVmMDMiLCJzYW1sX3Nlc3Npb25faWQiOiJzYW1sX3Nlc3Npb25fMDFNQUNSQTdEQzNWRjgxOERDWVREUVFXODIiLCJmcm9tX3BvcnRhbCI6ZmFsc2UsImlhdCI6MTc5Nzg3MTk2NywiZXhwIjoxNzk3ODg2MzY3fQ.KEXpS5xCRB1q0aBI41pOBFP4JT6DWaMYPWENd19ND8s",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -4016,7 +3960,7 @@
   {
    "host": "scalien-directory.internal.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1ym1ltab2AzQ0c358&redirect_uri=https%3A%2F%2Fscalien-directory.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=LvKs1sgvT5DRWirQYB5h8s8ccIsdjE0Z4DikjBj8B5ERh6FH0UjFc5xjuY%2FyZucVVSo9lDLLrfx3qfxmdtQlWxhTI1y1BNOq0Pz22pagYGMKL7DwXEenSRoU8u4CnbU%2FRqA%2Fsrvt%2BwWkOYjXB84lckV0a3xG5E0S5b%2B08eYv6jScYyM87GjTEiiYsQAg3DabDCv%2FqwK0CpWscHZWP6L5kPaH1wotTG%2Fuksid4FtGvSZVjL%2B0xQ%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1ym1ltab2AzQ0c358&redirect_uri=https%3A%2F%2Fscalien-directory.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=1y4RfCBnKDsiEAKHjG6yA%2FpUHemfTKWITh9MF20jV%2BBalncXmSXetr3Y7R7YwrnDxBcvNLbPefmRHcWZ3Qs9sqRE5V0QvqBScLSFMl9Tj0tClJPUajBe9RYlI3PfVl5O9vlXiEjtMxQmoTIDce4JAKlC9ryW4NxfA90CgjVBf8XVTTT4Edmse%2FsEPf70%2B7JIXj872HQMDEeHzfnS8lNdLQno8S3tgMD%2F%2FIaX6U8fyv5Ee3OiNg%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -4068,11 +4012,12 @@
    "status": "no response"
   },
   {
+   "host": "sda.demo.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
    "host": "sda.dla-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://sda.dla-ext.azure.workspace.egp.scale.com/",
-   "title": "sda - sda",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "sda.hhc-test.azure.workspace.egp.scale.com",
@@ -4084,10 +4029,7 @@
   },
   {
    "host": "sda.mayo-ext.azure.workspace.egp.scale.com",
-   "status": "ok",
-   "url": "https://sda.mayo-ext.azure.workspace.egp.scale.com/",
-   "title": "sda - sda",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "sda.onboarding-test.azure.workspace.egp.scale.com",
@@ -4163,7 +4105,7 @@
   {
    "host": "sgp-dev-oci.workspace.egp.scale.com",
    "status": "ok",
-   "url": "https://auth.sgp-dev-oci.workspace.egp.scale.com/login?login_challenge=M-mIFMBvWFOAv0Zf9lz5UF3i8l2mZfjbKKYv6l6KVZZ3LSZn3kysVZ8yFsl4qIOsOU-PD1llDlQtudHGLbNK2z8whLiiJNS2Sd3HXAS9EBHu6ohwjIKSrLAUxPuTNvOemksSXWSnUbFpDukTCN49rE0q3TtwzuG2bWCzgc-xjEIr0DEmLccPOWcA-5Ho9LI8ayOgboaNgUG8QWW2sDicdS7aqM9XswIzcCTP6tdLhMifokoZ4wO6ehM7VEUJnUjBqEF9QiPi5GCroMN8nejZvfZ8afQ84Xo2LkeFohRrWxflGKDfMNN-nOVVE6HkUX-4xJQ25hdXb_HbUuM8ymrL00I2IU2QGtCKArkbNGOpbTqTf71DrBX4UfWBBzJUFB2v0zIU2tdfHiAnuWxSLDBS2mTq4KbKJySRqqkfoLyZ2U1PWHh95qHayUObkXcJuYp7aOUH2yQyxIqGSEZpH7xHT_DTRlitFL-vdZJ8iMbPDv2H4d3VPdRQEzEM0r6N4QBTLN1sICzwVl3PRS5umRRTt2QWkQqcIQ-DpRByRHpOrkvpSvHUkBKLKT5DqChth1_PZIk4Y9A3GBUKkfxAINuEhjcJUxCPPQ5_rd4tHnN74oM8L-rMOTA78KJoeToTa06wsDueNOv4X95l7d5MarCSV7GndD_RnysglAdrM_sx_LndOqq2Xa3XL2cEQVmyQjR1u-mua6gzjKQ_UHJPGzBu97uIz2SJj2_bTDYCZJMGk1u260X-19OZMLbwcnYLx6Ta2p3dRQTC01f8EYa6-k5vr8sarc3ZKX0J8XsqmvFNDd4vM8RKrgAvoeK9CCx3XSairvW8n_Q6urwrUkZRDVqj3JnpC1sSEqM_eKMsU0tk-gctNg_COFJoKN801dxEJGirhZfrWs_A2w39LaiDVSY_7qrrkD_jxr1T4Eu1c2apeRTuY-3izBF_HCy-plzE2FkTlHprzDA9RuuuS5cljfZxi6eaavzgcto4cIqPgvuUFs5ezoP5PLqd9WQ101TPTAQ-Hq-fKPvHA8mSELKYQbwn3DacB260yIYa3xk-9OHWSTQ53NP_5R6R2digle8c1gOeiJP-uRk_RK3slLnQH1UskNHvO2UwVLKySUrTMoZHg8QT4akMfoqdEaAR7NwcZ2N08-6ohS080dG8UnzQYw8SZd01876CBxw1cA-10-k5_nPCWrTKmh7RP3D_Qjk4ujSLpmR19Hr60QDmA5lgKyitTBubboZdLl16UYKmJY6oBj0aIBQMi7Z-NIIbZfHAoqPLZmpNNVRW7LuOVeR0jJM8D1Pdmc4VPpNf-X7qJxgiKNCEmPXKmCLijf6OT7UBMu-RCR-Ja839y5YvpIvcbKU_2cGQ-EpIjaH5uOAd1_bstuMW7T9riPCtD1hGH5ctfD7d5_wdHy2NdPJZL-0KzYFK0K2rdro1qRgMQbXzrwyVcP9nMULUPCsLLIk9vvoAVJ10iyDaV-VGgbmQFosxGFLZrhEhGZZ2hf94aZXczXZpRNX9o_cy_he442ltRnPi7ioEmjFHvKyehJkmbhKGhvBtYElE6A6xf0_RvEhj_RJDeLNoTavWxuJW_rhSF0iljGRIU917KdbyQsiCBfEsNDC-BKvN47ZU-35NKTfwz3Vb1BNtsoLiSX3Mp5SFcctelXt7CDAdui6DctIxa6yxzEDYG4lCG3Im9P42xAk5o5oY4YunCcjNa3dxbZmf2keLE6IiU4qQ9HS7twMERACaClqb_VYHhYKYyJNn1Jg_urBOtVsHSlEu7XqCRSbY1Nf94vm3I6swYYacypdUasICQUFaJxxiDAxHVlJu9gcxJBzkGczCWj1ipqpyZ9cJJt5lXw1ufjWCr4VrVlT15hYCRQIh2F4le505esRq1YlWh4yegJpYnucJwVoi4SNX-fUFwl4okIlf4w0Pt_CDeIwrZkv9UuEOQI2Gw8YdFAbBqiSv3WGuAKyyM8YKyohc3SM_tXVAT_5eJF0-EGM5IY5unuPLY0fYUQgRNadCcDVgjO352EXfXJj_bwLMmu6nXTQw0YIqms-q7gFlTdVWyMdM2a2nNbtWvPdsQ-EmeI0jXyxbOMigLNXuB1grrpgwceHrbHfCmHGViyxZSM6Lmz7gNFFE7lxodj8A_wMqfam2QYM_sibBR5s5cRECQPJO6FPRMTsO8z3C2KuZAybmrh1HHjxtpR9F2iVlgfPinxb1xZpsH_pxuW_Go_uRhVIwL-amTchT0u_d8-QAWf9RKji8jqdbY4UnYJpGr3JPva-vHfingQqJSKS6urLd8EQA",
+   "url": "https://auth.sgp-dev-oci.workspace.egp.scale.com/login?login_challenge=Q7TNwjQfeU6xLEhPSi3l1FxdhQJgGSxXzJn9qwAQuaB5B-0zzmBmCFOF-Q31f7WlcBv2mT0GRzYBcK5dgHQBntKdj8Vczhhqq6A0_LFGT19rmXFroDo_frCuRYF4Q72wuAGARz5eflLngSpT3KW2WRMJ3cJNhB8DavoNB_luNexneEjFgnYNLWqHUckuMUdxPSpooupdj4a_d96NHlSBTbozEatIcJC9X-mfwjU111C6WBKArcssVPW2W24oXOZ2kmEeLUxm7mfn6rGTxeidFntT3ahyAeEDMojRbINwjaZpN3WDPnFuGABDmucQxVm15NHlJ5mXpeEQD1rmGgBounpdnwKHAVHu4-6NJ3SCSc-D0xhvm9IQXvdpfBJ5rDdq6JuSuKbkNDa3xU9-GSArPxy9NLkUED3lz8G-lUYdTLg69JoCUIkZ_lq6qlIIaFUmksZKqv_u3tDezUCuneugaeHku7fX7MJkXgKo-ogJGajdNq71D5KB5FR6lGuw0wDIS2dOa99P1yq11j6I__YDV74vd111ZHQZLhDBzVSLilGWXw9f8PNthxy492geQ8LCAsjk6ZThoWp2ZJtI2mO3Jmld---OikOQXsWHgFeL49W0YWJjdMAewQ6wNKCcMj2EIpSiWuHFyqFBTsPPCtNMCfS2DsSpS7mfo1vx_SliRqNX63Q4llkTOMGxYGToiPhOTpsOSHHriAVfsKTyqRO3Y2i2ehfeke0ljDuoCIwoylI4jVDkG8wbbs2Go3UgSYNmI9SJJuAF8QwDwm6GIPy_7hsv4eaSS8PtV0RtfmWeB9PYHKxj5FsVbIcecIBjQqfyoYC5XTuo-VQyBDIW2P1Otilc9GiCwx0exnHs5WDLOfiWRkEon_Lw49SuGb_eFRVgwdL-0ALGFe8vi5FBN1mK_HaC6DlK5i7VhkakndLbdMaTk3efkuDqtoTfwaOnDyOZFi8iND7kzkZWI-4yi1fZIOG0HIuwqz6eezRPPwIRAQ-Evdz-SjN3sFaPYd0XZ0GyH8SfO01sQrVFmVfMIsQgg2K6-spW_KXMr5jpHyABedTbhs1poqyAMZt64UC5mIHsSAcwYOTfNcV8g1riVOQm4Ty_sFvLyx6I3BrxBLxTfGAPh9Ii4mM41GEtPJE1zmzp2ilvC-j6wYVnAeFy64QkhoqSm-iGoNpW-vs6JMTCq3sNJU5hMQk9K63Pyv5M4fD_O6b14Ff48XDH2CQaSO5ldHPmgBf2xL4q4vyBIMZ6WH9WWYhaulcgqnKlGORR5gl1T6-R4SfRrDtLzlab3UpZnU2Z6qgSagD4YbsxcRGKieUDBI9DA69RuyIr9CXsQ-YUWjTtvvpFmt5j1EnyV-Yu5PRc4vHfow9yOkL19aHPBc9Z62i-1WeWs9WS6seb7w7aU30umszk4nDPgo_QG3-1lW5M4kVCoKtGF_Jfccf0j8rxkyUmn7nCSALvq7JQ1Rej-ucEeG-XxUZo9G6vtgTQf8Ryqm0XhIazimqEWDg9K7neKHUAe_2fJZQ5Mb2RavDKSeBGdaVsK2fT5bsGkdKKad8pXtv5w0-VubZOzG2AXOzzmAEv9eCkJ1lceWHI5WhdcNOdM5MwVyUikeYwp2NFTVSl9NJ7TC1CmcHzpUtwSTPW0Bi9vEOZ6a4JwHqYrw7wfn8J0pM9VzB7xnf0qVwJcx796-K2AjIdbtDe63AfQxcryxWCEqZq7s8AUA4bIV3wpZFNge_qxWc852XcSA5NUhxJicr2fj1ipSebSGe6m_vl-xUZk-zw3cWCA_-BG5at8kQyXNNJt2zfR-618_VbcV48ed-H8pEV4cdX7EPSCavZC00ThA_peNP88X15NgQ8kl9QpL5C8d9kapSVJ1X2OpnqrqSwnb2bC_cBj4rvcDZiljs8sc-PhgM_VCBKFosQL6IzfKq0FDxhvu7ILzlfCfwrcxPBI4ZHhV5z3bzin2jW6Mt_-I6fYnxg8g%3D%3D",
    "title": "Auth - Scale AI",
    "links": []
   },
@@ -4190,7 +4132,7 @@
   {
    "host": "sgp-marketplace.internal.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1zmp8585HxaVsE358&redirect_uri=https%3A%2F%2Fsgp-marketplace.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=nKSrdYg5WU%2FY3NNILnMkwfbMMfaUpMMjKD18ZL1GfVeuauFKW0u0Y6a8NLnIzGm8AKtXIG%2FNdo0Hsow59QcSCxL5SY9U6H%2BjPZdyMJ9iJoGg59jVcW0vchfhZRLYMFBAa5Gk9wWf29IdlljcIRbekHZ4hCFbe2Z16NY1AR4eRquWBo%2B%2BfpW0Psk6%2FYLr5fBJ8Wa7NsaIne8eyUrs5Z2xNS6%2BaIFzc99axuSDGOXcd2%2B4k3D5vA%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1zmp8585HxaVsE358&redirect_uri=https%3A%2F%2Fsgp-marketplace.internal.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile&state=GZgzMqjUbCDp7rXbj6sey4PAApIFF352ZroQOrNarJgtw3udm%2FFQf2ER%2BNerGYu2LNf3bNUqPG9%2BeEgC8bsiACBCAOFDWNFBUBpOsfkbENAASO2Ill91ZDnqcpGYwV272CniaxSZRNycu1m26UEENksAqxUTdkMLjNMBlNlYkWPJi8OwM8aH0022f1dR57OZqsQHn982RebF2F4nwpX8uSkibrbVtUgB3mjC9OtQIwx8S8X9nQ%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -4231,10 +4173,6 @@
    "url": "https://sgpdemo.azure.workspace.egp.scale.com/",
    "title": "Scale GenAI Platform",
    "links": []
-  },
-  {
-   "host": "showdown.scale.com",
-   "status": "no response"
   },
   {
    "host": "shubh07.azure.workspace.egp.scale.com",
@@ -4334,7 +4272,7 @@
   {
    "host": "streamlit.corp.scale.com",
    "status": "ok",
-   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1zexv9xxyAsd6M358&redirect_uri=https%3A%2F%2Fstreamlit.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile%20groups&state=%2FDHYjECIHxl9nIG4lhgD3DMCuXAVkvQqwdhJQucSavEDO%2F3vvh0ZbEl6d7NW9sOAQoWXSyEenI02Rl2BrlnShJpv2zYA9R%2BwCyEU7%2BTeTft16YsQMOCVy2LjWbdwhzDIehj4B67N%2B5JHQ1HWhD%2FVf%2FzyOXnuNnftJjD3S0ilcUSn8q8%2BijUcx%2FqtFPr5DRR3tCiI1fclFVUvUmBEGCmrMaLFY%2BaE%2BdHzxscYlqGh8RX5ZQYgdQ%3D%3D",
+   "url": "https://scale.okta.com/oauth2/v1/authorize?client_id=0oa1zexv9xxyAsd6M358&redirect_uri=https%3A%2F%2Fstreamlit.corp.scale.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%20profile%20groups&state=talY%2F8bImTAEzsIpgGSg7x2AjNLrgnssWZtVttC3XsxTorid1HcuMdLuycWBvr7uZpdj2Xa730b6swENULyzXeGQSP9O3M8jMSHmp0mFNfNj10hbVsLdADjVFY4Xhi2mZtEvZHVSkFFysXYeBnWCnUCHpQtOsMaPhJ8RYqNTk9gmrkcwdz70g%2BAh%2BLZyL4YfAFFqp5Frl8azfC9pgKk9kvEMOjiPEDx%2Fnuzl0piBWyORFaO2kg%3D%3D",
    "title": "Scale - Sign In",
    "links": []
   },
@@ -4427,6 +4365,10 @@
   },
   {
    "host": "tier-testing-aws.azure.workspace.egp.scale.com",
+   "status": "no response"
+  },
+  {
+   "host": "tier-testing-azure.azure.workspace.egp.scale.com",
    "status": "no response"
   },
   {
@@ -4656,14 +4598,6 @@
    "status": "no response"
   },
   {
-   "host": "wildcard.99062413.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
-   "host": "wildcard.99062420.azure.workspace.egp.scale.com",
-   "status": "no response"
-  },
-  {
    "host": "wildcard.99081314.azure.workspace.egp.scale.com",
    "status": "no response"
   },
@@ -4702,7 +4636,7 @@
   {
    "host": "woven.scale.com",
    "status": "ok",
-   "url": "https://login.microsoftonline.com/8c31bd04-5a9a-4aa1-8bfa-c1edfe26a6a0/saml2?SAMLRequest=pVJJbxMxFP4rI99nsWchtZJUQyNEpAJRk3Lggp6XaSw8dvDzpPDvO5kQKIf2ANe3fNt78%2BsfvU2OOqDxbkFoVpDr5RyhtwfeDnHv7vT3QWNMxjGHfGosyBAc94AGuYNeI4%2BSb9sPt5xlBT8EH730liTr1YJ8lVQWDRMg3tCiEbXquroUrO5EQ9nsCqpOCiiZqEjy%2BSJiRBmXEQe9dhjBxbFUsCalLKX1rig5KzllWT2rvpBk84vurXHKuIfXtYnzEPL3u90m3Xza7kiyGt0ZB3Gi3sd4QJ7n1j8Yl%2FVGBo%2B%2Bi95Z43QmfZ%2FPZEmFKqq0hitIKwCazkQHqaRadZo10ECRn2JiJGkRdTgB33iHQ6%2FDVoejkfr%2B7vYPFYwpZwpwLzwElaEEe2b6Xcsf%2FVG7CTQfu1aA%2FDYZPxqlw8fR5YJsT2tJuybn4%2FEpvvDsaq8HAxelZPl%2Fuub5M%2FrLI50krlcbb438%2BS%2BP1FrrH2%2BChjg6jWHQJHnnQw%2FxZQCa0aliVNpNo1z3YGyrVNCIJF%2Behf795Msn&RelayState=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSRUxBWV9TVEFURSJ9.QIoUbZgYzjJIZCHCsJGXOmOigep4f1s0YOH6LOmfjQQ",
+   "url": "https://login.microsoftonline.com/8c31bd04-5a9a-4aa1-8bfa-c1edfe26a6a0/saml2?SAMLRequest=pVJLc9owEP4rHt39kIzB1gAZN0ynzKQtE2gOuXTWkhw0kSWqlUn772tMaZNDckiv%2B%2Fheu%2FOrn52JjsqjdnZBaJKRq%2BUcoTMHXvdhb2%2FVj15hiIYxi3xsLEjvLXeAGrmFTiEPgm%2FrzzecJRk%2FeBeccIZE69WCfJ%2FlbcEkrZpmppiYlJAzQUVbCWCiKLK2oGXV0rwi0d1FxIAyLCP2am0xgA1DKWPTmLKY0R2d8YzyYppkZX5Pos0fug%2FaSm0f3tbWnIeQf9rtNvHm63ZHotXgTlsII%2FU%2BhAPyNDXuQduk08I7dG1w1mirEuG6tBQ5bWQ2iQuoIJ4A0LhsWogFVbJVbApTyNJTTIxENaLyJ%2BBrZ7HvlN8qf9RCfbu9%2BUcFQ8qJBNw3DrxMUIA5M%2F2tpU%2FuqOwImg5d04B4HI0ftVT%2By%2BByQbantahek%2FPx%2BBiff3a1t4OBi1Ky%2FD9d8%2FQZ%2FeWRThLXq40zWvx6zyPVxrina68gDE6D7xWJPjrfQXgdgCZ0rGgZt%2BMoVx1oU0vpFSJJl2ehL598%2BRs%3D&RelayState=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSRUxBWV9TVEFURSJ9.QIoUbZgYzjJIZCHCsJGXOmOigep4f1s0YOH6LOmfjQQ",
    "title": "Sign in to your account",
    "links": []
   },
@@ -4896,6 +4830,14 @@
   },
   {
    "url": "https://labs.scale.com/ready-benchmarks",
+   "kind": "page"
+  },
+  {
+   "url": "https://labs.scale.com/lab-first-exam/leaderboard",
+   "kind": "page"
+  },
+  {
+   "url": "https://labs.scale.com/leaderboard/psi-bench",
    "kind": "page"
   },
   {

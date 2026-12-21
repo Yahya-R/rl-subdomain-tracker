@@ -35,7 +35,7 @@
   {
    "host": "account-g.uber.com",
    "status": "ok",
-   "url": "https://weblogin.grab.com/passenger/login?auth_endpoint=https%3A%2F%2Fpartner-api.grab.com%2Fgrabid%2Fv1%2Foauth2%2Fauthorize&browser=Unknown%3A0.0&client_id=8c7b27d66e1142d1aa4565b1f7156fdf&code_challenge=hiAc22hIJG-m0qAS6b_7fGdg1PzcjnmOCYJ7ZRgPqIA&code_challenge_method=S256&ctx_id=41a12028295a46e2b41de35721effdca&device_type=Unknown&forwardedHost=partner-api.grab.com&gw=pgw&login_method=pax&redirect=https%3A%2F%2Fauth.uber.com%2Foauth%2Fbridge%2Fcallback&request_id=5b226161-cfd1-4c73-86e1-2870a0fc1650&response_type=code&scope=mobile.datasharing.uber%20trust.riskdata&service_id=PASSENGER&state=acc1438645ce73b6",
+   "url": "https://weblogin.grab.com/passenger/login?auth_endpoint=https%3A%2F%2Fpartner-api.grab.com%2Fgrabid%2Fv1%2Foauth2%2Fauthorize&browser=Unknown%3A0.0&client_id=8c7b27d66e1142d1aa4565b1f7156fdf&code_challenge=hEbOxsMRBil1N35AgYXFXRJmY3djcwEPbqBZDU-zVP8&code_challenge_method=S256&ctx_id=c257019e7f7e4a99b85ece9fc520f373&device_type=Unknown&forwardedHost=partner-api.grab.com&gw=pgw&login_method=pax&redirect=https%3A%2F%2Fauth.uber.com%2Foauth%2Fbridge%2Fcallback&request_id=472a3843-7b42-4171-b99a-2d5d585e2a0a&response_type=code&scope=mobile.datasharing.uber%20trust.riskdata&service_id=PASSENGER&state=f589ae74697d6a28",
    "title": "",
    "links": []
   },
@@ -54,7 +54,7 @@
   {
    "host": "account-wc.uber.com",
    "status": "ok",
-   "url": "https://auth.uber.com/oauth/bridge?breeze_init_req_id=4b049fd5-b250-4751-8025-85851c1695ef&breeze_local_zone=dca51&next_url=https%3A%2F%2Faccount-wc.uber.com%2F&sm_flow_id=poYLdcEi&state=h8V2tuPEdx00pTjYlmsThZ9OuE3SpCXtwshdpfsOZuQ%3D",
+   "url": "https://auth.uber.com/oauth/bridge?breeze_init_req_id=e16db2ef-ee33-4a7f-b656-bac80bdf7f2e&breeze_local_zone=phx51&next_url=https%3A%2F%2Faccount-wc.uber.com%2F&sm_flow_id=J-DSSp2p&state=nXMaC28m0CsvbmwizkgUSiprOJoRc1g_Rb2SAZnpYDU%3D",
    "title": "Uber",
    "links": []
   },
@@ -462,6 +462,11 @@
      "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
      "kind": "page",
      "text": "How Uber Evals 1 Million Agent Skill Invocations a Month"
+    },
+    {
+     "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+     "kind": "page",
+     "text": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests"
     }
    ]
   },
@@ -590,6 +595,10 @@
   },
   {
    "host": "cdn.us-west2-development-2-rtsp.cloud-native.uber.com",
+   "status": "no response"
+  },
+  {
+   "host": "cdn.us-west2-production-rtsp.cloud-native.uber.com",
    "status": "no response"
   },
   {
@@ -735,21 +744,7 @@
   },
   {
    "host": "cn-ecg.cfe.uber.com",
-   "status": "ok",
-   "url": "https://www.uber.com:443/",
-   "title": "Explore the Uber Platform | Uber United StatesX smallClockChevron down smallClockChevron down smallChevron left smallChevron right smallChevron left s",
-   "links": [
-    {
-     "url": "https://earn.sng.link/A3ir4p/mf0l?_dl=uberdriver%3A%2F%2F&_smtype=3&pcn=uber-com-homepage-block&mvid=[marketing-visitor-id]",
-     "kind": "page",
-     "text": "Download the Driver app"
-    },
-    {
-     "url": "https://rides.sng.link/Aw5zn/o42y?_dl=uber%3A%2F%2F&_smtype=3&pcn=uber-com-homepage-block&mvid=[marketing-visitor-id]",
-     "kind": "page",
-     "text": "Download the Uber app"
-    }
-   ]
+   "status": "no response"
   },
   {
    "host": "cn-freight.uber.com",
@@ -1157,7 +1152,7 @@
   {
    "host": "drive.uber.com",
    "status": "ok",
-   "url": "https://www.uber.com/us/en/drive/?city=san-antonio",
+   "url": "https://www.uber.com/us/en/drive/",
    "title": "Drive with Uber: An Alternative to Traditional Driving Jobs | UberChevron downChevron down smallopenChevron left smallChevron right smallChevron left ",
    "links": [
     {
@@ -1422,6 +1417,11 @@
      "url": "https://www.uber.com/us/en/blog/uber-benchmarking-quanton/",
      "kind": "page",
      "text": "Making Every Core Count: In Pursuit Of Faster Apache Spark Jobs at Uber"
+    },
+    {
+     "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+     "kind": "page",
+     "text": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests"
     }
    ]
   },
@@ -1432,7 +1432,7 @@
   {
    "host": "escuela.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=ZGUxOTFhMzI0NzU4N2IxYjU2YTkzNzg2NTlhZWJjN2I6N2creUZzUTVKcEY5Kys1RDphUC9MUktzL1VUaWM1cE5jNlpzMnZpdS9tTjhQbWh1YkhmN2V5enVJMEpESnAwNEFVUWcvc20zOWpXQVBwUEltUXNQVWIzL0RONGF0TU1TcHRROFZSTUxITHQxcTUxLytJamxxaGI1T3gyMEY2YzVNTmY5SlBuaXhRZlJ3ODlYZlF2aS8zUnpXazMyRHVaNEFZL3UwZTFWR1MxVnFvdlpNV1FCU1o1ditya2V6ZGtmRHhHVmQvNENsVnl4dG1yOTZGbVhLbWZzclNDSGxFMjlzd29tUUw5NGdFYzVmMUVoelZ3PT06bHRMcFg2NStFdVVhWHorbFZlOGwvUT09",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=MWJiMDg1MWNhZDJhZTk5YTRlMzM0YzdiNjIyNTY2NzY6NVJFOElDeDJ6K0xXZTBsVjpxazVrSjRaY2Z4eXUwZmd5VWpWcjNrczkybFJrbDZ5VjZYU2VDL2pTTm9QRGlWWi9QQ2xNc0VRcVRjdy85eTk1bjhxZ1NmQnVyQmI0aE9UdXR2b0tvY1p4Q1B4ZEgvSS83UlRrU1l4bkVuQk14UTJsL2pJMkJjYVprNkJhbzNvTFZSV1h3MjVXZktoUmh2MjI0cTc0YUhTS0M3L1FNbzVudFVvR2VzWFBndmt6cmQ0VUNOa09VNE1SMVZWRkhDTk5FVis0VDBxN3NVTjk1dEV2Q25TVWZTT3ZYcTdJRjgrbWRRPT06dk56VXBycUhleDdIMmc2ejhFcmtRZz09",
    "title": "",
    "links": []
   },
@@ -1471,7 +1471,7 @@
   {
    "host": "ewf.uber.com",
    "status": "ok",
-   "url": "https://auth.uber.com/oauth/orchid/errors?breeze_init_req_id=5a9c266f-6606-484f-be6d-6b4cfd278109&breeze_local_zone=dca52&next_url=https%3A%2F%2Fewf.uber.com%2F&sm_flow_id=nXU5km-t&state=EpQpGLJECz9zVxKD3bUAHwIPQn1-XGJsaZyVvuSOemE%3D",
+   "url": "https://auth.uber.com/oauth/orchid/errors?breeze_init_req_id=cc00ca01-7aeb-4355-801d-72e70e442707&breeze_local_zone=phx8&next_url=https%3A%2F%2Fewf.uber.com%2F&sm_flow_id=Wc14JdFi&state=lLIBY2DFkto_4_JTk_oifzJgZ42hE71uUYkMm3WRUk0%3D",
    "title": "Auth",
    "links": []
   },
@@ -1526,7 +1526,7 @@
   {
    "host": "exxonmobil.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=YjljMTE1ZmM0YjE4ZWQ1NmEzZjc0ZWFiZTdlYWVlYmY6RWJoZTFPanFaWE5tek5mMTpBWjRHMjJTaGsxM3NSOHE5ZlpGdTFPZkRHUjI4RDRZU1QwYndJZFR3ZkpDL0gzaFVhWkVKRkEzZ0JLRkU1UVRLYlJwWWNjWmlTSVg1SFN5Z21EUDhrSlp1bU1Jb2Q3QkhkbE5WSkJ3ZmY2UzhCRENFYjYwK1lvQkN1eUVuVjNLK283OHVqRS9YbG1XNmJxb0lwYXBtQjFrNlBmKzJiblNIbVExRHJ5NnZabTZISUVJcWU0YjJBMWhwclAraW1xWHRIYjlPbDZHelpZY3NTeFBwZ0R3VTRpQ0Y2OStzQXlVZ3cvRmNZMmcxRFVRMjhzamdibVU9OkcyNW9vSTZqV3BuSHdhQSs5NHpMU1E9PQ%3D%3D",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=OWNiZDA0ODg3YjU5ZTIwNWJhZTgyZmEyNzU5MTE5ODg6SmJydXhDSjZpY0owY2JuUTpLR21tWTkwS2FCODhySHRtQVdkUXMwclBiU1loZkM3dCtmL0xnazRrR29hQmRMMWF4bTFvSDF4U29SSksrK1FacStMaE90OWZ6VnhTTXF6ejVLWXp2S3ViUVZKVG0vKzlBMk1MZlR6eTBPeEdxbGxMaUl4a0JKZmxvOUFlOUNVSGZ5dFMwVWVhTmpuRWpzV0doVDMxTlpYem56WDU4MEl0c0NoWmo2cy9CcTUwVzE2S3krUE5vTExpZXdwcGovcW9uNXA2UVY0ZXZaUmNwWjJhMW1kZXB4Y0orTy9GZGFlcEtpd0I2amkzNkJwdE44TysvWFU9OndWM1NYNm9BcmhsMDE2cS84TUludWc9PQ%3D%3D",
    "title": "",
    "links": []
   },
@@ -1589,7 +1589,7 @@
   },
   {
    "host": "feedback.uber.com",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "fixthemap.uber.com",
@@ -1836,7 +1836,7 @@
   {
    "host": "g.uber.com",
    "status": "ok",
-   "url": "https://weblogin.grab.com/passenger/login?auth_endpoint=https%3A%2F%2Fpartner-api.grab.com%2Fgrabid%2Fv1%2Foauth2%2Fauthorize&browser=Unknown%3A0.0&client_id=8c7b27d66e1142d1aa4565b1f7156fdf&code_challenge=hZYQzwEQNJYsbHb30yyPvfmxqyD4z0CnLWg2cHk8Z3c&code_challenge_method=S256&ctx_id=2f1f69c7b8af4e4ea1b66baf666dcd1c&device_type=Unknown&forwardedHost=partner-api.grab.com&gw=pgw&login_method=pax&redirect=https%3A%2F%2Fauth.uber.com%2Foauth%2Fbridge%2Fcallback&request_id=959d992f-1071-4c4b-90c3-39e6b07e60c8&response_type=code&scope=mobile.datasharing.uber%20trust.riskdata&service_id=PASSENGER&state=022b9d18c4f12f78",
+   "url": "https://weblogin.grab.com/passenger/login?auth_endpoint=https%3A%2F%2Fpartner-api.grab.com%2Fgrabid%2Fv1%2Foauth2%2Fauthorize&browser=Unknown%3A0.0&client_id=8c7b27d66e1142d1aa4565b1f7156fdf&code_challenge=9uLNAiPfCOC7tWPEHGGJoV8a10eX8Ojz54STVfXsfFg&code_challenge_method=S256&ctx_id=f043cd81f7e4452284ec966d8448a5cf&device_type=Unknown&forwardedHost=partner-api.grab.com&gw=pgw&login_method=pax&redirect=https%3A%2F%2Fauth.uber.com%2Foauth%2Fbridge%2Fcallback&request_id=a14504c5-3c27-47e7-909f-7a0b60bf266b&response_type=code&scope=mobile.datasharing.uber%20trust.riskdata&service_id=PASSENGER&state=1d6eeec15c5c6409",
    "title": "",
    "links": []
   },
@@ -1940,7 +1940,7 @@
   {
    "host": "groups.uber.com",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://groups.google.com/my-groups&followup=https://groups.google.com/my-groups&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S689791930:1797302591129137",
+   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://groups.google.com/my-groups&followup=https://groups.google.com/my-groups&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S103791435:1797869746115726",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -1987,7 +1987,7 @@
   {
    "host": "help-orchid.uber.com",
    "status": "ok",
-   "url": "https://auth.uber.com/oauth/orchid/errors?breeze_init_req_id=10fe024b-1279-41d2-8f69-47251c14c03a&breeze_local_zone=dca22&next_url=https%3A%2F%2Fhelp-orchid.uber.com%2F&sm_flow_id=ZjP5H3b-&state=thytXcCjiKCBW_xMSirYMFmZCCHoqwEITSJCUKLftq4%3D",
+   "url": "https://auth.uber.com/oauth/orchid/errors?breeze_init_req_id=dc3da964-a3e2-4b1a-ab9b-d388fe032231&breeze_local_zone=phx51&next_url=https%3A%2F%2Fhelp-orchid.uber.com%2F&sm_flow_id=KrhWHhAN&state=e2rVS6DmgbEZxfp440MzhBVrXc1BfGcRSlT0feKp_Iw%3D",
    "title": "Auth",
    "links": []
   },
@@ -2836,7 +2836,7 @@
    "host": "merchants.uber.com",
    "status": "ok",
    "url": "https://merchants.ubereats.com/",
-   "title": "Become an Uber Eats Merchant Partner | Uber EatsLeftRightlinkedinyoutubeinstagramtwitterGlobe",
+   "title": "Become an Uber Eats Merchant Partner | Uber EatsopenopenopenWhatsappLeftRightlinkedinyoutubeinstagramtwitterGlobe",
    "links": [
     {
      "url": "https://merchants.ubereats.com/us/en/pricing/",
@@ -2872,7 +2872,7 @@
   {
    "host": "movement.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=ODRlMzk0NzcwYWEyZjc5OTAwZjM4NTM0M2M0MDM3M2I6WEJOR0d3ekZDYUluakk0bDpoSTZtODlBMTdtSEk1NnV2OERrNDVscVhUcENuZjY5cHM2S01KUkR1VXlQUHZaT0dBTVkxdGRNWGZITFNCOXhBbXZyaDV5N1YwSUN6dkdETThMdFJVQjQ0cmU2ejBCVlV5Y0djR1FEZWhCbmNCR1RpeERFTmRmS1ZoMmg3S0s4dk5lM2QvL01uWERsTHJCV1IzR0g4bnF2ZFh3R1h4bDRHdFF3QXA1aDhWd2Y3MkdNcWFBQS9YZnJMQnYxUURpUGxFYmhuWFlaRThja01iWkJkQU9PL0ZEWVcyRWgyZlpRWXdJZnkrYUdVVVE2UlZubE9ZSW9iNEk3aWJBMmRvR25tOnNRWWpHUnBLd1ZCNDFPc0lOTndybHc9PQ%3D%3D",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=MjEwZDY4ZjYwYWEyOWVkYjJhOTBkODdlYjY2ODQyOGE6MGc3eXl0S2Q4aUJNd2VkUTp4RDc5TmtxTG5pNE9Ma1hOSWFleWludExyZUd2ZGs3ZmR3dXlMc1p0eGxuK0IzTFRXYWplZjUwMmp0QUZrVmt4OThGL3JnS1BKQ0tsTFZ4S1VyanhpYXpzSWdURGN1eXBkUjhXdWVKeG9hUUFRSjNDTjFLQTdzZWNGVjFLcHJzWW5kWFFab0lreC9NUWYwQ3RRaVNDenRuVm9vLzM4YlhDek1JZzhkemo2ZXMxTlkrME1KOWtWRVM2RWMrVFBMeG5FOUN3RjdIT005dU5wWTV3aXY4TzRmOGlPQmxidTcvUTZBOVRqSU5ZZE0wc01wMVFqVWdTTFN1UXp2Zk40cWZPOlo1TFZmSmdiaElrUjlrU1ZTRXExaUE9PQ%3D%3D",
    "title": "",
    "links": []
   },
@@ -3200,10 +3200,10 @@
    "host": "p.uber.com",
    "status": "ok",
    "url": "https://www.ubereats.com/ch",
-   "title": "Uber Eats | Order Restaurant Food, Groceries, and More for Delivery - Online LoginArrow launchThree linesArrow launch",
+   "title": "Uber Eats | Order Restaurant Food, Groceries, and More for Delivery - Online Login",
    "links": [
     {
-     "url": "https://help.uber.com/ubereats/article/uber-eats-pricing?nodeId=2adbed88-9822-4690-9529-3061c4821755",
+     "url": "https://help.uber.com/ubereats/article/uber-eats-pricing",
      "kind": "page",
      "text": "Pricing"
     }
@@ -3613,10 +3613,6 @@
    "links": []
   },
   {
-   "host": "rtsp-turn-dev1.uber.com",
-   "status": "no response"
-  },
-  {
    "host": "rtsp-us-west2.uber.com",
    "status": "ok",
    "url": "https://rtsp-us-west2.uber.com/",
@@ -3696,7 +3692,7 @@
   {
    "host": "security.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=M2MyY2VlYTYyMzE5N2Q4N2UxMDlhYTEyZTc5MDRjYTI6a0gxMU13NEh4QlRDWXR5LzpkUlNjR2V0VGpGcGVDMm45L0xyZnZPQTBwcVZHVnByNmNvY2JMaHpTRDJLSTNMYzVzSVlSRnp3U3AybXU1dGRkbTNrMnZHSVZGTnFmRmpiZ3VnQnlnblhGVUFnM3JkV2VNUlZGYWJTNzVqcnVNT2R2QjZ5MXlTbW1oNXlXeStPRXRwUjU3SG9HbWxCREFWRHg2RlpWUmlQTDQ2cERiRmRkVjZsTmtlUm5qVktLNFNlaXdKTHI3Z3Q3c3lKRjNoN0pEaDhJa1hINGpwd2E5cmlKcWJxMytxUy9ydmlGOjhQWnY2Z1J3WXFtK0J0YkY1VDFCMHc9PQ%3D%3D",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=OTgzMjUwMDBkNDFiMmZiMDNmNmM5OWJjZTZhNTliZDY6MEVBTktOZ3lLTjB4U3ZKSjo4UjJRN1AzemltVHFFT3ZORGd4aktTS2dKRGJuUldkM1JYWm04c2VTRVhzLzY0czBPZW5WRWpibkswUTBkbWNmN0pmODJINjBKb3l6b1l0OW9IRnJrUDFoenZTWG5lZ0NIWmt4NkU2NFFIbVpRbktpUHBuQVRCQWpjU1YwV0dMdmdrRi9iNXZudFVSS2E5VWVmVTM2YW9ISUpSYlJWenVDNUNsQzMwWDl1bWlKZEowb1ArY3hVSERSY0pSNW9McVhTMFc2WDA1NFBITUdwNys1S2hISnFNalAyaDg1OlgyYzhuVjlRTmp3WG5YL0dVcEorV0E9PQ%3D%3D",
    "title": "",
    "links": []
   },
@@ -3947,7 +3943,7 @@
   {
    "host": "todayblog.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=N2JlZTZjNDkyY2UyZTdlY2Q5MzEzZjM1MzMwNzc4MGM6Y1dURWszQllVLzZ5VmkyRDorbDZSQm9pUUhuMjdKR3ErYzBldlVLQW1HVjdLZlRScitxZnVYVHRTQnhEcndHeTZGd2Z6VXN4cnNpd3JKcUc4Qm5RU3hFVFpnaGRuMHVVSWJHc1NNeWtpVVRxcGJDSWFoTUd4cnAxV1h4ZjhLQXZBNHdrZG5wZnlxYURyOFV1b29SNlZRRjhrNkNJT2hOQk1KOTJoR0FSTzgyTkVObU43cTlOTmROUWVwOFRpWmJtWU5xblR1Wit4a01GU3BySEc1dEwvNFd4RHJCVkw2VDNLb1AyMVpyYmE4clYyVnJPUG1ZTzhTaGRuZWZzPTo4YTErYXlxSjdlMW9lUWZsby9QbG9BPT0%3D",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=NzJhMThkYWFhNzA3MjI4YmYyOGVlNTQ2NDkyY2VkOTM6V0lqTzB4YXJ6aU5XUkh1NzpwVGtleFcreU9NTEFxRmVHMStYcmowUFQ2MzlPWVFnaWMxY3VOVUJhZVhLNitTckdCeXAvV2prbnY3dEJnSGdZOGN3TE02eXpjWmRFTEhySDFlWWdmSUdoNU9vZjZMRUxITWJKK0dyY1lheUhzV2FSdUFTUWdRMExpZ09zUXdOVzk5ZG5vbFlpUEZDdnFXZFZPVVBvSEU1RkFhRU5nR2s5b0JHYXlQYWJQaldzb2UvRWFXT0Vkd1ExWUFoZVI5QVZCaEQ5RUxyMVB3R1NuSzFrdE12TnZSVm9kbkNJbVBLaThnY1BpZitxL0pJPTpWb0lvSTh2dm9jSUVDUnBKTFlWM1l3PT0%3D",
    "title": "",
    "links": []
   },
@@ -4217,7 +4213,7 @@
   {
    "host": "video.uber.com",
    "status": "ok",
-   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=NmFjZTZhYWRhYzg2OTQzZTU2ZTBjMmUyMDM5NTYzODU6QUNiMTNxYWRXclVvVTR6UTpBNkhHNDM2N2VvSTVKWU0vNW1pRDRQdkU3SHNvai9uakZTRG56SkJvR21kUGx0dGwxV0d5amtWRkE2UXFBWitRbnBNVStKZFJuM2NLNDVVZlZLdnBQTnJtd3JrNFAwRWVCVHEwczJTcmtRQmQ0UUx4ZEhYZmswQUM0WE52S3haWUN6dW1CMlJ2Q2xYUFQ2K1c5ZDNuemVlelByZ3gyN3dmTGVCNU1kekNKYnNWUGJSditCZ1VhVDhVK0Y2T1dJampCaUUxYmpKM1VTanZoYThxMjRvN2hKOFk4N0NyTUJPQ0h3PT06cmVsZlNXc2NqdkVSK2tJMW56WENCQT09",
+   "url": "https://def.uber.com/en/challenge?from_service=dWJlci1zaXRlcw%3D%3D&q=OWNhZTAyN2ViYTc1YzY1NTBhMjVjNTJhNDNkNzY0ZTg6SkMxNXUxQlNscHNDNXdBeTpCbHp4c2JHTGhqbFIxd3BSMTZ5cEEyRGE0ZkZueXVhaU5nOXp0QjhWMWYxZkFUU2hVVlpFTk1CR2RiNThWVmE1NWFsVE1oUUJSSFFscUJBZEJlOGova3Q2Ri9abThEeWt3Qk5GK2cxRndDRDhEMVhPMVFrZkpuZFJDV1llVXFYWUV1bG9KR1VmYXNzRXZmeVlhYjd5UXJGSWVrMVdZb3FDeHRUUGxNSFdadk1PeXpYMis2VmVETTdVbTFiVXZMdDRBWi9sRjdta0VyLy8vanU3SG5vQ1EveklKVWVTdndDM2VnPT06b1FjYW4rbGtSQmErL0pybnpoR1d3UT09",
    "title": "",
    "links": []
   },
@@ -4342,11 +4338,15 @@
  ],
  "sitemap_hits": [
   {
-   "url": "https://www.uber.com/global/nl/r/routes/cdg-to-levallois-perret-idf-fr/",
+   "url": "https://www.uber.com/global/fr-ca/r/hotels/cities/el-cerro-de-andevalo-es-an-es/",
    "kind": "page"
   },
   {
-   "url": "https://www.uber.com/global/ro/r/routes/cdg-to-orgeval-idf-fr/",
+   "url": "https://www.uber.com/global/fr-ca/r/hotels/cities/sixt-fer-a-cheval-ara-fr/",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.uber.com/global/fr-ca/r/hotels/cities/montevallo-al-us/",
    "kind": "page"
   }
  ]

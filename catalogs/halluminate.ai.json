@@ -131,10 +131,7 @@
   },
   {
    "host": "horizon.halluminate.ai",
-   "status": "ok",
-   "url": "https://horizon.halluminate.ai/",
-   "title": "Horizon",
-   "links": []
+   "status": "robots.txt disallows"
   },
   {
    "host": "ibrokeprod.halluminate.ai",
@@ -197,9 +194,20 @@
   {
    "host": "samples.halluminate.ai",
    "status": "ok",
-   "url": "https://samples.halluminate.ai/login",
-   "title": "Halluminate Samples",
-   "links": []
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3D454b8d40886ea1dc9ac228d72c61da0c2203585685294cea5dc1b2c377267f48",
+   "title": "Login \u2013 Vercel",
+   "links": [
+    {
+     "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3D454b8d40886ea1dc9ac228d72c61da0c2203585685294cea5dc1b2c377267f48",
+     "kind": "page",
+     "text": "Skip to content"
+    },
+    {
+     "url": "https://vercel.com/signup?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3D454b8d40886ea1dc9ac228d72c61da0c2203585685294cea5dc1b2c377267f48",
+     "kind": "page",
+     "text": "Sign Up"
+    }
+   ]
   },
   {
    "host": "skyscanner.halluminate.ai",
@@ -211,7 +219,7 @@
   {
    "host": "staging.horizon.halluminate.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.horizon.halluminate.ai%252F%26nonce%3Dada284b5c36aacca7ec6191a969a3e83b6d72dfc1e3694daf20b9a63d494bb09",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.horizon.halluminate.ai%252F%26nonce%3D95132e844cb03f0b6b96683b7b4923050c7a6f8060723df3f52345be485b6786",
    "title": "Login \u2013 Vercel",
    "links": []
   },

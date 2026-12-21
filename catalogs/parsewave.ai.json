@@ -1,6 +1,6 @@
 {
  "domain": "parsewave.ai",
- "live_hosts": 20,
+ "live_hosts": 21,
  "pages": [
   {
    "host": "admin.parsewave.ai",
@@ -89,6 +89,13 @@
    "host": "console.parsewave.ai",
    "status": "ok",
    "url": "https://console.parsewave.ai/login?redirect=%2F",
+   "title": "Parsewave Console",
+   "links": []
+  },
+  {
+   "host": "consoleb.parsewave.ai",
+   "status": "ok",
+   "url": "https://consoleb.parsewave.ai/login?redirect=%2F",
    "title": "Parsewave Console",
    "links": []
   },

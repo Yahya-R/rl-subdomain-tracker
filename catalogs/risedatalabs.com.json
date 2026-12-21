@@ -1,39 +1,7 @@
 {
  "domain": "risedatalabs.com",
- "live_hosts": 28,
+ "live_hosts": 5,
  "pages": [
-  {
-   "host": "accounts.comet.risedatalabs.com",
-   "status": "no response"
-  },
-  {
-   "host": "alps.risedatalabs.com",
-   "status": "ok",
-   "url": "https://alps.risedatalabs.com/auth/signin",
-   "title": "",
-   "links": []
-  },
-  {
-   "host": "annotations.risedatalabs.com",
-   "status": "ok",
-   "url": "https://annotations.risedatalabs.com/auth/signin",
-   "title": "",
-   "links": []
-  },
-  {
-   "host": "arenas.risedatalabs.com",
-   "status": "ok",
-   "url": "https://arenas.risedatalabs.com/login",
-   "title": "RDL ArenaHub",
-   "links": []
-  },
-  {
-   "host": "assistant.risedatalabs.com",
-   "status": "ok",
-   "url": "http://assistant.risedatalabs.com/",
-   "title": "Painel de Gest\u00e3o de Tarefas",
-   "links": []
-  },
   {
    "host": "clerk.comet.risedatalabs.com",
    "status": "ok",
@@ -46,27 +14,6 @@
    "status": "ok",
    "url": "https://comet.risedatalabs.com/sign-in?returnTo=%2F",
    "title": "- Comet",
-   "links": []
-  },
-  {
-   "host": "data.risedatalabs.com",
-   "status": "ok",
-   "url": "https://data.risedatalabs.com/login",
-   "title": "Rise Data Exchange",
-   "links": []
-  },
-  {
-   "host": "dihya.samples.risedatalabs.com",
-   "status": "ok",
-   "url": "https://dihya.samples.risedatalabs.com/",
-   "title": "Protected report | Rise Data Labs",
-   "links": []
-  },
-  {
-   "host": "doom.risedatalabs.com",
-   "status": "ok",
-   "url": "https://doom.risedatalabs.com/auth/signin",
-   "title": "",
    "links": []
   },
   {
@@ -103,48 +50,6 @@
    ]
   },
   {
-   "host": "experts.staging.risedatalabs.com",
-   "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fexperts.staging.risedatalabs.com%252F%26nonce%3D53f93e3b0a159c107f7b818ac53e3a90f33e3382483a0902a000fb4c0c281547",
-   "title": "Login \u2013 Vercel",
-   "links": []
-  },
-  {
-   "host": "karakoram.risedatalabs.com",
-   "status": "ok",
-   "url": "https://karakoram.risedatalabs.com/auth/signin",
-   "title": "",
-   "links": []
-  },
-  {
-   "host": "massine.sample.risedatalabs.com",
-   "status": "ok",
-   "url": "https://massine.sample.risedatalabs.com/",
-   "title": "Protected report | Rise Data Labs",
-   "links": []
-  },
-  {
-   "host": "novel.samples.risedatalabs.com",
-   "status": "ok",
-   "url": "https://novel.samples.risedatalabs.com/",
-   "title": "Protected report | Rise Data Labs",
-   "links": []
-  },
-  {
-   "host": "partners.risedatalabs.com",
-   "status": "ok",
-   "url": "https://partners.risedatalabs.com/",
-   "title": "Sign in",
-   "links": []
-  },
-  {
-   "host": "present.risedatalabs.com",
-   "status": "ok",
-   "url": "https://present.risedatalabs.com/",
-   "title": "Rise Data Labs",
-   "links": []
-  },
-  {
    "host": "risedatalabs.com",
    "status": "ok",
    "url": "https://risedatalabs.com/",
@@ -163,84 +68,10 @@
    ]
   },
   {
-   "host": "staging-annotations.risedatalabs.com",
-   "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging-annotations.risedatalabs.com%252F%26nonce%3D68ccc2055aac9b20204ecb915b708ed3be274ef28f9950bb46433244a3858709",
-   "title": "Login \u2013 Vercel",
-   "links": []
-  },
-  {
-   "host": "staging.comet.risedatalabs.com",
-   "status": "ok",
-   "url": "https://staging.comet.risedatalabs.com/sign-in?returnTo=%2F",
-   "title": "[Staging] - Comet",
-   "links": []
-  },
-  {
-   "host": "staging.risedatalabs.com",
-   "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fstaging.risedatalabs.com%252F%26nonce%3Decdae48e2328829790f3a4180a48c2ad1e37be4f45ead1ea1eb6d0c135e56169",
-   "title": "Login \u2013 Vercel",
-   "links": []
-  },
-  {
-   "host": "sylia.sample.risedatalabs.com",
-   "status": "ok",
-   "url": "https://sylia.sample.risedatalabs.com/",
-   "title": "Protected report | Rise Data Labs",
-   "links": []
-  },
-  {
    "host": "team.risedatalabs.com",
    "status": "ok",
-   "url": "https://team.risedatalabs.com/admin",
-   "title": "",
-   "links": []
-  },
-  {
-   "host": "team.staging.risedatalabs.com",
-   "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fteam.staging.risedatalabs.com%252F%26nonce%3D23554ec8f4edee22480e8c98af0676f33deb4067d3430a91b0fc946ef68f6b81",
-   "title": "Login \u2013 Vercel",
-   "links": []
-  },
-  {
-   "host": "testing.comet.risedatalabs.com",
-   "status": "ok",
-   "url": "https://testing.comet.risedatalabs.com/sign-in?returnTo=%2F",
-   "title": "[Testing] - Comet",
-   "links": []
-  },
-  {
-   "host": "training.risedatalabs.com",
-   "status": "ok",
-   "url": "https://training.risedatalabs.com/auth/signin",
-   "title": "RDL Academy \u2014 Certifiable training for AI trainers",
-   "links": []
-  },
-  {
-   "host": "www.risedatalabs.com",
-   "status": "ok",
-   "url": "https://risedatalabs.com/",
-   "title": "Expert AI Training Data, Evaluations & RL Environments | Rise Data Labs",
-   "links": [
-    {
-     "url": "https://risedatalabs.com/products/tool-calling-rl-environments",
-     "kind": "page",
-     "text": "Explore RL environments"
-    },
-    {
-     "url": "https://www.kaggle.com/benchmarks/rise-data-labs/ai-slop-slides/arena",
-     "kind": "page",
-     "text": "Cast your vote on Kaggle (opens in a new tab)"
-    }
-   ]
-  },
-  {
-   "host": "xray.samples.risedatalabs.com",
-   "status": "ok",
-   "url": "https://xray.samples.risedatalabs.com/",
-   "title": "Xray",
+   "url": "https://risedatalabs.cloudflareaccess.com/cdn-cgi/access/login/team.risedatalabs.com?kid=75c51eded486634cdae44f3c60d5dfca3fb16061d0bc97dd85426f0d0ca933dc&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6Ijc1YzUxZWRlZDQ4NjYzNGNkYWU0NGYzYzYwZDVkZmNhM2ZiMTYwNjFkMGJjOTdkZDg1NDI2ZjBkMGNhOTMzZGMiLCJob3N0bmFtZSI6InRlYW0ucmlzZWRhdGFsYWJzLmNvbSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3ODcwNDc3LCJuYmYiOjE3OTc4NzAxNzcsImlhdCI6MTc5Nzg3MDE3NywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjZjY2YyOThiNzBkYzQ2NDY2NTYyNGJmNmZmZWMyMTg2NTk5NzNlYjI4ZTQwMGI5YjliOGIzZDViY2Q3MjhmZjAifQ.PrfUSQzRprgPfTycLbVQjuf_EtVRepINRlwOQsIDsT1MDNVBPkg9plmGlF3p02BR4agE4FYqsF-YmE3OuXQLh08BuP8liuTedXzmzIFYF08qR_OekcuLXcK1CSdKWNc_Wmk_zMMI8J5A9GPveFK4iLAlBIJPlcLOZ3wUyk1-atvYyo91n-BjwE2AQbI0GxSA3Tk6XjGApeOAskPN7PfUUNGB_T-B7uzYyc49jh2TIo1pZIxxEjUS4rbdg0WSrewnUcRzF68FEJW6dJg-rBlM01SGvlEBVTIMMo05qf4ERHCTewCORJU-w383dwZwVaUcV9O6FHew_XxhgmhbHGThVQ&redirect_url=%2F",
+   "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   }
  ],
