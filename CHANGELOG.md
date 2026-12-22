@@ -1,5 +1,18 @@
 # New subdomains
 
+## 2026-12-22
+
+### parsewave.ai
+- mirror.parsewave.ai (104.21.53.127)
+- santa.parsewave.ai (172.67.212.215)
+
+### risedatalabs.com
+- dihya-samples.risedatalabs.com (172.67.166.150)
+- massine-sample.risedatalabs.com (104.21.41.186)
+- novel-samples.risedatalabs.com (172.67.166.150)
+- sylia-sample.risedatalabs.com (104.21.41.186)
+- xray-samples.risedatalabs.com (172.67.166.150)
+
 ## 2026-12-21
 
 ### datacurve.ai
