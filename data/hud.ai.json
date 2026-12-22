@@ -32,8 +32,8 @@
  "admin.staging.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "76.76.21.93",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "admin5.hud.ai": {
   "first_seen": "2026-10-07",
@@ -50,7 +50,7 @@
  "api.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "32.185.73.179",
+  "ip": "34.215.239.190",
   "live": true
  },
  "app.hud.ai": {
@@ -176,13 +176,13 @@
  "hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "104.26.12.157",
+  "ip": "104.26.13.157",
   "live": true
  },
  "inference.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "44.235.128.234",
+  "ip": "100.23.16.145",
   "live": true
  },
  "legacy.hud.ai": {
@@ -212,7 +212,7 @@
  "mcp.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "54.191.70.122",
+  "ip": "44.235.38.213",
   "live": true
  },
  "outlook.hud.ai": {
@@ -236,7 +236,7 @@
  "posthud.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "3.95.129.122",
+  "ip": "3.88.247.34",
   "live": true
  },
  "recruiting.hud.ai": {
@@ -284,8 +284,8 @@
  "staging.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "76.76.21.21",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "taskhub.hud.ai": {
   "first_seen": "2026-12-19",
@@ -302,7 +302,7 @@
  "telemetry.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "44.250.74.207",
+  "ip": "32.186.192.202",
   "live": true
  },
  "toptal.beta.hud.ai": {
@@ -326,7 +326,7 @@
  "trust.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "216.150.1.1",
+  "ip": "216.150.16.1",
   "live": true
  },
  "vendor-staging.hud.ai": {
@@ -338,13 +338,13 @@
  "vendor.beta.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "66.33.60.67",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "vendor.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.193",
   "live": true
  },
  "vendor.legacy.hud.ai": {
@@ -356,8 +356,8 @@
  "vendor.staging.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "66.33.60.194",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "wagmi.hud.ai": {
   "first_seen": "2026-11-20",
@@ -404,7 +404,7 @@
  "www.hud.ai": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-22",
-  "ip": "104.26.12.157",
+  "ip": "104.26.13.157",
   "live": true
  },
  "www.registry.hud.ai": {

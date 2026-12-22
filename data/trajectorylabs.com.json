@@ -242,8 +242,8 @@
  "dev7-platform.trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-22",
-  "ip": "",
-  "live": false
+  "ip": "35.161.92.240",
+  "live": true
  },
  "dev7-secrets.internal.trajectorylabs.com": {
   "first_seen": "2026-10-07",
@@ -356,7 +356,7 @@
  "platform.trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-22",
-  "ip": "52.25.123.189",
+  "ip": "35.83.89.19",
   "live": true
  },
  "relay-dev3.hawk.staging.trajectorylabs.com": {
@@ -410,7 +410,7 @@
  "terminal.trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-22",
-  "ip": "104.18.13.25",
+  "ip": "104.18.12.25",
   "live": true
  },
  "token-broker-ciproof.hawk.staging.trajectorylabs.com": {
@@ -722,7 +722,7 @@
  "www.trajectorylabs.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-22",
-  "ip": "104.18.12.25",
+  "ip": "104.18.13.25",
   "live": true
  }
 }
