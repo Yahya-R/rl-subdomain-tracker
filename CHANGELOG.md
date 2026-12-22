@@ -2,6 +2,20 @@
 
 ## 2026-12-22
 
+### goodstartlabs.com
+- trials-hub.goodstartlabs.com (10.10.0.8)
+
+### hud.ai
+- admin.preprod.hud.ai (76.76.21.164)
+- preprod.hud.ai (76.76.21.21)
+- research.hud.ai (18.238.192.70)
+- vendor.preprod.hud.ai (66.33.60.194)
+
+### uber.com
+- cn-sjc1.uber.com (69.48.218.2)
+
+## 2026-12-22
+
 ### parsewave.ai
 - mirror.parsewave.ai (104.21.53.127)
 - santa.parsewave.ai (172.67.212.215)
