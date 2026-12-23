@@ -2,6 +2,12 @@
 
 ## 2026-12-23
 
+### uber.com
+- chef-testing.uber.com (no DNS)
+- hummer-alliance-89.dev.uber.com (no DNS)
+
+## 2026-12-23
+
 ### originator.inc
 - calypso-api.originator.inc (104.26.9.62)
 
