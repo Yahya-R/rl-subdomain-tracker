@@ -157,7 +157,7 @@
  "arimlabs.ai": {
   "sources": {
    "crtsh": 11,
-   "certspotter": 18,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 7,
    "wayback": 6,
@@ -174,8 +174,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-23T11:52",
-  "failed_sources": []
+  "last_scan": "2026-12-23T19:23",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "aviro.ai": {
   "sources": {
@@ -257,10 +259,10 @@
  "chakra.dev": {
   "sources": {
    "crtsh": 19,
-   "certspotter": null,
+   "certspotter": 7,
    "hackertarget": 0,
    "subdomain_center": 40,
-   "wayback": 15,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -274,9 +276,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-23T11:53",
+  "last_scan": "2026-12-23T19:25",
   "failed_sources": [
-   "certspotter"
+   "wayback"
   ]
  },
  "collinear.ai": {
@@ -858,7 +860,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-23T11:53",
+  "last_scan": "2026-12-23T19:23",
   "failed_sources": [
    "certspotter",
    "wayback"
