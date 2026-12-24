@@ -1,5 +1,28 @@
 # New subdomains
 
+## 2026-12-24
+
+### benchflow.ai
+- benchchat.benchflow.ai (216.150.1.193)
+
+### datacurve.ai
+- polaris-e2e-6c691b3b-841b-4bc6-8b04-e956b0916f1e.datacurve.ai (172.67.191.226)
+- pr-474.mira-machine.datacurve.ai (104.21.20.75)
+- worker-pr-465.mira-machine.datacurve.ai (104.21.20.75)
+- worker-pr-473.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-474.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-480.mira-machine.datacurve.ai (104.21.20.75)
+
+### emulated.so
+- hyperdata.emulated.so (35.170.228.203)
+- www.emulated.so (216.150.1.193)
+
+### gr.inc
+- foundry.gr.inc (136.110.253.222)
+
+### parsewave.ai
+- gapi.parsewave.ai (104.21.53.127)
+
 ## 2026-12-23
 
 ### uber.com
