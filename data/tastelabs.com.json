@@ -13,19 +13,19 @@
  },
  "api.integration.portal.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.110.221.122",
   "live": true
  },
  "api.portal.tastelabs.com": {
   "first_seen": "2026-10-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.81.41.33",
   "live": true
  },
  "api.staging.portal.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "8.232.106.222",
   "live": true
  },
@@ -73,13 +73,13 @@
  },
  "bench.tastelabs.com": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-22",
-  "ip": "216.150.16.193",
+  "last_seen": "2026-12-24",
+  "ip": "216.150.1.193",
   "live": true
  },
  "blobs.index.engine.tastelabs.com": {
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "172.66.152.147",
   "live": true
  },
@@ -91,7 +91,7 @@
  },
  "design-system.tastelabs.com": {
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.68.239.207",
   "live": true
  },
@@ -116,7 +116,7 @@
  "engine.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "216.150.1.193",
+  "ip": "216.150.1.129",
   "live": true
  },
  "ensemble.staging.tastelabs.com": {
@@ -134,7 +134,7 @@
  "goldenstone-preference.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "216.150.16.193",
+  "ip": "216.150.1.193",
   "live": true
  },
  "grafana.tastelabs.com": {
@@ -152,7 +152,7 @@
  "h.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "104.20.19.245",
+  "ip": "172.66.169.73",
   "live": true
  },
  "hdp-mcp.damascus.tastelabs.com": {
@@ -188,12 +188,12 @@
  "hfi-summer.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "216.150.1.193",
+  "ip": "216.150.16.129",
   "live": true
  },
  "humans-provisioner.internal.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.8.180.221",
   "live": true
  },
@@ -206,12 +206,12 @@
  "ingest.webapp-capture-api.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "104.20.16.112",
+  "ip": "172.66.152.147",
   "live": true
  },
  "integration.portal.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.110.221.122",
   "live": true
  },
@@ -224,24 +224,24 @@
  "links.recruiting.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "13.225.47.118",
+  "ip": "18.160.18.28",
   "live": true
  },
  "mcp.hdp.staging.tastelabs.com": {
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-24",
   "ip": "34.8.139.170",
   "live": true
  },
  "mcp.hdp.tastelabs.com": {
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.120.183.23",
   "live": true
  },
  "mcp.rle.tastelabs.com": {
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.160.201.188",
   "live": true
  },
@@ -259,7 +259,7 @@
  },
  "payment-center.tastemaker.pro.tastelabs.com": {
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-24",
   "ip": "104.20.16.112",
   "live": true
  },
@@ -307,19 +307,19 @@
  },
  "prod.metabase.tastelabs.com": {
   "first_seen": "2026-10-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.81.196.81",
   "live": true
  },
  "prod.portal.tastelabs.com": {
   "first_seen": "2026-10-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "136.81.41.33",
   "live": true
  },
  "production.tastelabs.com": {
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "8.232.245.110",
   "live": true
  },
@@ -355,20 +355,20 @@
  },
  "reflection.rl.tastelabs.com": {
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "76.76.21.21",
   "live": true
  },
  "reports.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "172.66.152.147",
+  "ip": "104.20.16.112",
   "live": true
  },
  "review-gate.cf.tastelabs.com": {
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-22",
-  "ip": "104.20.16.112",
+  "last_seen": "2026-12-24",
+  "ip": "172.66.152.147",
   "live": true
  },
  "rl.tastelabs.com": {
@@ -415,8 +415,8 @@
  },
  "spcx.rl.tastelabs.com": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-22",
-  "ip": "216.150.16.1",
+  "last_seen": "2026-12-24",
+  "ip": "216.150.16.193",
   "live": true
  },
  "staging-api-portal.tastelabs.com": {
@@ -434,7 +434,7 @@
  "staging-portal.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "216.150.1.129",
+  "ip": "216.150.16.193",
   "live": true
  },
  "staging.metabase.tastelabs.com": {
@@ -445,7 +445,7 @@
  },
  "staging.portal.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "8.232.106.222",
   "live": true
  },
@@ -481,7 +481,7 @@
  },
  "status.hdp.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.120.183.23",
   "live": true
  },
@@ -493,7 +493,7 @@
  },
  "status.rle.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.160.201.188",
   "live": true
  },
@@ -511,13 +511,13 @@
  },
  "sts.cf.tastelabs.com": {
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "172.66.152.147",
   "live": true
  },
  "studio.index.engine.tastelabs.com": {
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "104.20.16.112",
   "live": true
  },
@@ -553,7 +553,7 @@
  },
  "traces.hdp.tastelabs.com": {
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
   "ip": "34.120.183.23",
   "live": true
  },
@@ -566,7 +566,7 @@
  "trust.tastelabs.com": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-24",
-  "ip": "104.18.27.175",
+  "ip": "104.18.26.175",
   "live": true
  },
  "webapp-capture-api.tastelabs.com": {
@@ -578,7 +578,7 @@
  "webapp-capture.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "104.20.16.112",
+  "ip": "172.66.152.147",
   "live": true
  },
  "website-reconstruction-console-api.tastelabs.com": {
@@ -590,7 +590,7 @@
  "website-reconstruction-console.tastelabs.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-24",
-  "ip": "104.20.16.112",
+  "ip": "172.66.152.147",
   "live": true
  },
  "www.rustore.tastelabs.com": {
