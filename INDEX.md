@@ -4,42 +4,42 @@ Baseline = crt.sh has returned every logged certificate for the domain, so new s
 
 | Root | Subdomains | Live | Baseline | Failed sources (last run) |
 |---|---|---|---|---|
-| [abundant.ai](data/abundant.ai.json) | 35 | 11 | yes | wayback |
-| [afterquery.com](data/afterquery.com.json) | 64 | 61 | yes | certspotter |
-| [alignai.co](data/alignai.co.json) | 18 | 18 | yes | certspotter, wayback |
-| [andromede.ai](data/andromede.ai.json) | 101 | 101 | yes | certspotter, wayback |
-| [anthromind.com](data/anthromind.com.json) | 4 | 3 | yes | certspotter |
+| [abundant.ai](data/abundant.ai.json) | 35 | 11 | yes | certspotter, wayback |
+| [afterquery.com](data/afterquery.com.json) | 65 | 62 | yes | certspotter |
+| [alignai.co](data/alignai.co.json) | 18 | 18 | yes | wayback |
+| [andromede.ai](data/andromede.ai.json) | 101 | 101 | yes | certspotter |
+| [anthromind.com](data/anthromind.com.json) | 4 | 3 | yes | certspotter, wayback |
 | [aptura.ai](data/aptura.ai.json) | 18 | 13 | yes | certspotter |
-| [arimlabs.ai](data/arimlabs.ai.json) | 22 | 19 | yes | crtsh, wayback |
-| [aviro.ai](data/aviro.ai.json) | 8 | 6 | yes | - |
-| [benchflow.ai](data/benchflow.ai.json) | 169 | 167 | yes | wayback |
+| [arimlabs.ai](data/arimlabs.ai.json) | 22 | 19 | yes | certspotter |
+| [aviro.ai](data/aviro.ai.json) | 8 | 6 | yes | certspotter, wayback |
+| [benchflow.ai](data/benchflow.ai.json) | 169 | 167 | yes | certspotter, wayback |
 | [bespokelabs.ai](data/bespokelabs.ai.json) | 52 | 31 | yes | certspotter, wayback |
-| [chakra.dev](data/chakra.dev.json) | 43 | 5 | yes | certspotter, subdomain_center |
-| [collinear.ai](data/collinear.ai.json) | 39 | 15 | yes | certspotter |
+| [chakra.dev](data/chakra.dev.json) | 43 | 5 | yes | certspotter, wayback |
+| [collinear.ai](data/collinear.ai.json) | 39 | 15 | yes | certspotter, wayback |
 | [cua.ai](data/cua.ai.json) | 936 | 32 | yes | certspotter |
-| [datacurve.ai](data/datacurve.ai.json) | 503 | 480 | yes | wayback |
+| [datacurve.ai](data/datacurve.ai.json) | 503 | 480 | yes | certspotter |
 | [deeptune.ai](data/deeptune.ai.json) | 40 | 4 | yes | certspotter |
 | [deeptune.com](data/deeptune.com.json) | 30 | 4 | yes | certspotter |
-| [diffuselabs.ai](data/diffuselabs.ai.json) | 3 | 3 | yes | certspotter |
+| [diffuselabs.ai](data/diffuselabs.ai.json) | 3 | 3 | yes | certspotter, wayback |
 | [dissei.ai](data/dissei.ai.json) | 11 | 5 | yes | certspotter, wayback |
-| [dmodel.ai](data/dmodel.ai.json) | 8 | 4 | yes | certspotter |
-| [edotenv.com](data/edotenv.com.json) | 1 | 1 | yes | wayback |
-| [emulated.so](data/emulated.so.json) | 6 | 6 | yes | subdomain_center, wayback |
-| [exabite.ai](data/exabite.ai.json) | 2 | 2 | yes | certspotter |
+| [dmodel.ai](data/dmodel.ai.json) | 8 | 4 | yes | crtsh |
+| [edotenv.com](data/edotenv.com.json) | 1 | 1 | yes | certspotter, wayback |
+| [emulated.so](data/emulated.so.json) | 6 | 6 | yes | certspotter, wayback |
+| [exabite.ai](data/exabite.ai.json) | 2 | 2 | yes | wayback |
 | [fleetai.com](data/fleetai.com.json) | 1943 | 34 | yes | certspotter |
-| [goodstartlabs.com](data/goodstartlabs.com.json) | 67 | 43 | yes | - |
-| [gr.inc](data/gr.inc.json) | 29 | 27 | yes | - |
-| [halluminate.ai](data/halluminate.ai.json) | 87 | 34 | yes | certspotter, wayback |
-| [hillclimb.com](data/hillclimb.com.json) | 19 | 6 | yes | certspotter |
+| [goodstartlabs.com](data/goodstartlabs.com.json) | 67 | 43 | yes | certspotter, wayback |
+| [gr.inc](data/gr.inc.json) | 29 | 27 | yes | certspotter |
+| [halluminate.ai](data/halluminate.ai.json) | 87 | 34 | yes | wayback |
+| [hillclimb.com](data/hillclimb.com.json) | 19 | 6 | yes | certspotter, wayback |
 | [hud.ai](data/hud.ai.json) | 74 | 32 | yes | certspotter |
 | [idler.ai](data/idler.ai.json) | 16 | 13 | yes | certspotter |
 | [incalmo.ai](data/incalmo.ai.json) | 5 | 4 | yes | certspotter, wayback |
-| [joinhandshake.com](data/joinhandshake.com.json) | 1325 | 1310 | yes | - |
-| [labs.huzzle.com](data/labs.huzzle.com.json) | 1 | 1 | yes | certspotter, wayback |
+| [joinhandshake.com](data/joinhandshake.com.json) | 1325 | 1310 | yes | certspotter, wayback |
+| [labs.huzzle.com](data/labs.huzzle.com.json) | 1 | 1 | yes | - |
 | [latch.bio](data/latch.bio.json) | 99 | 51 | yes | wayback |
-| [markovstudios.com](data/markovstudios.com.json) | 7 | 4 | yes | subdomain_center, wayback |
+| [markovstudios.com](data/markovstudios.com.json) | 7 | 4 | yes | certspotter |
 | [mechanize.work](data/mechanize.work.json) | 17 | 15 | yes | certspotter, wayback |
-| [mercor.com](data/mercor.com.json) | 770 | 114 | yes | wayback |
+| [mercor.com](data/mercor.com.json) | 770 | 106 | yes | wayback |
 | [metaphi.ai](data/metaphi.ai.json) | 20 | 16 | yes | certspotter, subdomain_center |
 | [micro1.ai](data/micro1.ai.json) | 349 | 195 | yes | certspotter |
 | [normal.ai](data/normal.ai.json) | 75 | 72 | yes | certspotter |
@@ -47,27 +47,27 @@ Baseline = crt.sh has returned every logged certificate for the domain, so new s
 | [originator.inc](data/originator.inc.json) | 115 | 85 | yes | certspotter |
 | [pareto.ai](data/pareto.ai.json) | 102 | 38 | yes | wayback |
 | [parsewave.ai](data/parsewave.ai.json) | 36 | 24 | yes | wayback |
-| [patronus.ai](data/patronus.ai.json) | 150 | 27 | yes | certspotter, wayback |
-| [phinity.ai](data/phinity.ai.json) | 2 | 2 | yes | certspotter, subdomain_center, wayback |
+| [patronus.ai](data/patronus.ai.json) | 150 | 27 | yes | wayback |
+| [phinity.ai](data/phinity.ai.json) | 2 | 2 | yes | certspotter, wayback |
 | [plato.so](data/plato.so.json) | 82 | 35 | yes | - |
 | [pre.dev](data/pre.dev.json) | 171 | 143 | yes | certspotter, wayback |
-| [preferencemodel.com](data/preferencemodel.com.json) | 33 | 2 | yes | certspotter |
+| [preferencemodel.com](data/preferencemodel.com.json) | 33 | 2 | yes | wayback |
 | [proximal.ai](data/proximal.ai.json) | 5 | 4 | yes | certspotter, wayback |
 | [quesma.com](data/quesma.com.json) | 34 | 16 | yes | certspotter, wayback |
 | [reasoncore.ai](data/reasoncore.ai.json) | 9 | 7 | yes | certspotter, wayback |
 | [refresh.dev](data/refresh.dev.json) | 56 | 11 | yes | - |
 | [risedatalabs.com](data/risedatalabs.com.json) | 45 | 15 | yes | certspotter |
-| [scale.com](data/scale.com.json) | 3095 | 1034 | yes | certspotter |
-| [sepalai.com](data/sepalai.com.json) | 67 | 40 | yes | subdomain_center |
+| [scale.com](data/scale.com.json) | 3095 | 1032 | yes | certspotter, wayback |
+| [sepalai.com](data/sepalai.com.json) | 67 | 40 | yes | wayback |
 | [snorkel.ai](data/snorkel.ai.json) | 39 | 22 | yes | certspotter, wayback |
 | [surgehq.ai](data/surgehq.ai.json) | 738 | 688 | yes | certspotter, wayback |
-| [symbal.ai](data/symbal.ai.json) | 45 | 25 | yes | certspotter |
+| [symbal.ai](data/symbal.ai.json) | 45 | 25 | yes | - |
 | [tacitlabs.co](data/tacitlabs.co.json) | 2 | 2 | yes | certspotter |
-| [tastelabs.com](data/tastelabs.com.json) | 102 | 85 | yes | certspotter |
-| [thetasoftware.com](data/thetasoftware.com.json) | 3 | 3 | yes | certspotter |
+| [tastelabs.com](data/tastelabs.com.json) | 102 | 85 | yes | - |
+| [thetasoftware.com](data/thetasoftware.com.json) | 3 | 3 | yes | - |
 | [trajectorylabs.com](data/trajectorylabs.com.json) | 121 | 5 | yes | certspotter |
-| [turing.com](data/turing.com.json) | 2168 | 1048 | yes | certspotter, wayback |
-| [uber.com](data/uber.com.json) | 11925 | 665 | yes | - |
+| [turing.com](data/turing.com.json) | 2175 | 1052 | yes | wayback |
+| [uber.com](data/uber.com.json) | 11925 | 665 | yes | certspotter |
 | [ulam.ai](data/ulam.ai.json) | 7 | 4 | yes | certspotter |
 | [verita-ai.com](data/verita-ai.com.json) | 64 | 49 | yes | certspotter |
 | [vetto.ai](data/vetto.ai.json) | 96 | 96 | yes | certspotter |

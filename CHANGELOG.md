@@ -2,6 +2,20 @@
 
 ## 2026-12-24
 
+### afterquery.com
+- legal-research-api.afterquery.com (136.113.149.34)
+
+### turing.com
+- gdpval-worker-beta-pr-1084.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-1096.rd.atlas.turing.com (no DNS)
+- gdpval-worker-beta-pr-1110.rd.atlas.turing.com (no DNS)
+- image-editing-checks.turing.com (8.233.149.178)
+- lms.turing.com (8.233.226.160)
+- meta-sitalign.turing.com (142.251.163.121)
+- staging.lms.turing.com (8.233.226.160)
+
+## 2026-12-24
+
 ### benchflow.ai
 - benchchat.benchflow.ai (216.150.1.193)
 
