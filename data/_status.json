@@ -304,9 +304,9 @@
   "sources": {
    "crtsh": 791,
    "certspotter": null,
-   "hackertarget": 30,
+   "hackertarget": 0,
    "subdomain_center": 500,
-   "wayback": 291,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -320,9 +320,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:53",
+  "last_scan": "2026-12-25T21:35",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "datacurve.ai": {
@@ -350,11 +351,11 @@
  },
  "deeptune.ai": {
   "sources": {
-   "crtsh": null,
-   "certspotter": 11,
-   "hackertarget": 11,
+   "crtsh": 26,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 28,
-   "wayback": null,
+   "wayback": 7,
    "rapiddns": 0,
    "c99": 0
   },
@@ -368,10 +369,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:57",
+  "last_scan": "2026-12-25T21:37",
   "failed_sources": [
-   "crtsh",
-   "wayback"
+   "certspotter"
   ]
  },
  "deeptune.com": {
@@ -553,9 +553,9 @@
   "sources": {
    "crtsh": 1922,
    "certspotter": null,
-   "hackertarget": 39,
+   "hackertarget": 0,
    "subdomain_center": 56,
-   "wayback": 3,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -569,9 +569,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:54",
+  "last_scan": "2026-12-25T21:35",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "goodstartlabs.com": {
@@ -730,9 +731,9 @@
   "sources": {
    "crtsh": 4,
    "certspotter": null,
-   "hackertarget": 3,
+   "hackertarget": 0,
    "subdomain_center": 2,
-   "wayback": 1,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -746,9 +747,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:50",
+  "last_scan": "2026-12-25T21:34",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "joinhandshake.com": {
@@ -804,7 +806,7 @@
  "latch.bio": {
   "sources": {
    "crtsh": 51,
-   "certspotter": null,
+   "certspotter": 36,
    "hackertarget": 0,
    "subdomain_center": 80,
    "wayback": null,
@@ -821,9 +823,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:59",
+  "last_scan": "2026-12-25T21:37",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -1008,11 +1009,11 @@
  },
  "originator.inc": {
   "sources": {
-   "crtsh": 53,
+   "crtsh": 54,
    "certspotter": null,
-   "hackertarget": 51,
+   "hackertarget": 0,
    "subdomain_center": 42,
-   "wayback": 3,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1026,9 +1027,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:52",
+  "last_scan": "2026-12-25T21:34",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "pareto.ai": {
@@ -1059,9 +1061,9 @@
  },
  "parsewave.ai": {
   "sources": {
-   "crtsh": 27,
+   "crtsh": 28,
    "certspotter": null,
-   "hackertarget": 31,
+   "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": 2,
    "rapiddns": 0,
@@ -1077,7 +1079,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:56",
+  "last_scan": "2026-12-25T21:36",
   "failed_sources": [
    "certspotter"
   ]
@@ -1102,7 +1104,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T16:00",
+  "last_scan": "2026-12-25T21:38",
   "failed_sources": [
    "certspotter"
   ]
@@ -1288,8 +1290,8 @@
  "refresh.dev": {
   "sources": {
    "crtsh": 17,
-   "certspotter": 10,
-   "hackertarget": 11,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 49,
    "wayback": null,
    "rapiddns": 0,
@@ -1305,8 +1307,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:50",
+  "last_scan": "2026-12-25T21:33",
   "failed_sources": [
+   "certspotter",
    "wayback"
   ]
  },
@@ -1390,7 +1393,7 @@
   "sources": {
    "crtsh": 22,
    "certspotter": null,
-   "hackertarget": 21,
+   "hackertarget": 0,
    "subdomain_center": 31,
    "wayback": null,
    "rapiddns": 3,
@@ -1406,7 +1409,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:56",
+  "last_scan": "2026-12-25T21:36",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1621,7 +1624,7 @@
   "sources": {
    "crtsh": 5,
    "certspotter": null,
-   "hackertarget": 4,
+   "hackertarget": 0,
    "subdomain_center": 5,
    "wayback": 4,
    "rapiddns": 2,
@@ -1637,7 +1640,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:50",
+  "last_scan": "2026-12-25T21:33",
   "failed_sources": [
    "certspotter"
   ]
@@ -1721,11 +1724,11 @@
  },
  "wirestock.io": {
   "sources": {
-   "crtsh": 93,
+   "crtsh": 94,
    "certspotter": null,
-   "hackertarget": 50,
+   "hackertarget": 0,
    "subdomain_center": 196,
-   "wayback": 39,
+   "wayback": null,
    "rapiddns": 31,
    "c99": 0
   },
@@ -1739,9 +1742,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-25T15:57",
+  "last_scan": "2026-12-25T21:36",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  }
 }
