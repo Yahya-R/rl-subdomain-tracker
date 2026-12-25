@@ -2,6 +2,26 @@
 
 ## 2026-12-25
 
+### collinear.ai
+- agentdexbench.collinear.ai (104.21.62.3)
+- alignmentbench.collinear.ai (172.67.217.121)
+- cwe-bench.collinear.ai (104.21.62.3)
+- cwe-sweep.collinear.ai (172.67.217.121)
+- frontiercua.collinear.ai (104.21.62.3)
+- secops.collinear.ai (172.67.217.121)
+
+### datacurve.ai
+- mira-pr-475.datacurve.ai (104.21.20.75)
+- mira-pr-482.datacurve.ai (172.67.191.226)
+- mira-pr-496.datacurve.ai (172.67.191.226)
+- mira-pr-497.datacurve.ai (104.21.20.75)
+- pr-489.mira-machine.datacurve.ai (104.21.20.75)
+- pr-493.mira-machine.datacurve.ai (104.21.20.75)
+- pr-497.mira-machine.datacurve.ai (172.67.191.226)
+- worker-pr-492.mira-machine.datacurve.ai (172.67.191.226)
+
+## 2026-12-25
+
 ### normal.ai
 - pr-4249.preview.normal.ai (104.26.13.239)
 
