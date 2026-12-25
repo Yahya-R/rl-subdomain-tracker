@@ -1,5 +1,14 @@
 # New subdomains
 
+## 2026-12-25
+
+### normal.ai
+- pr-4246.preview.normal.ai (104.26.12.239)
+- pr-4248.preview.normal.ai (104.26.13.239)
+
+### uber.com
+- locket.dev.uber.com (no DNS)
+
 ## 2026-12-24
 
 ### afterquery.com
