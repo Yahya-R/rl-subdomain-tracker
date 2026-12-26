@@ -13,8 +13,8 @@
  },
  "analytics.originator.inc": {
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "api.prometheus.coolify.originator.inc": {
@@ -49,38 +49,38 @@
  },
  "artifacts-intake.originator.inc": {
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "172.67.75.187",
   "live": true
  },
  "artifacts-shared.originator.inc": {
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.9.62",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "atlas-admin.originator.inc": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "atlas-console.originator.inc": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "atlas-mcp.originator.inc": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "atlas.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "172.67.75.187",
+  "ip": "104.26.9.62",
   "live": true
  },
  "b0go8c004gskokcggksogwsk.coolify2.originator.inc": {
@@ -91,32 +91,32 @@
  },
  "brief.originator.inc": {
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "calypso-api.originator.inc": {
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "calypso.originator.inc": {
   "first_seen": "2026-10-13",
   "last_seen": "2026-12-26",
-  "ip": "104.26.8.62",
+  "ip": "172.67.75.187",
   "live": true
  },
  "chiron-admin.originator.inc": {
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "172.67.75.187",
   "live": true
  },
  "chiron.originator.inc": {
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-23",
-  "ip": "104.26.9.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "cocab.software.originator.inc": {
@@ -133,14 +133,14 @@
  },
  "daedalus-api.originator.inc": {
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "daedalus.originator.inc": {
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.9.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "dashboard.sessions.originator.inc": {
@@ -151,20 +151,20 @@
  },
  "dev.enterprise.originator.inc": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "docs.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "172.67.75.187",
+  "ip": "104.26.8.62",
   "live": true
  },
  "enterprise-admin.originator.inc": {
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.9.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "enterprise-console.originator.inc": {
@@ -181,14 +181,14 @@
  },
  "enterprise.originator.inc": {
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "experts.originator.inc": {
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23",
-  "ip": "104.26.9.62",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "external-tools.originator.inc": {
@@ -205,39 +205,45 @@
  },
  "foundry.artifacts.data.originator.inc": {
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "foundry.jupiter.data.originator.inc": {
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "104.26.9.62",
   "live": true
  },
  "foundry.meadow.data.originator.inc": {
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "foundry.sol.data.originator.inc": {
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-23",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "foundry.starling.data.originator.inc": {
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "foundry.sugar.data.originator.inc": {
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
+ },
+ "gaia.originator.inc": {
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "ip": "",
+  "live": false
  },
  "gs0gcc80sg40k8w0cok488go.coolify2.originator.inc": {
   "first_seen": "2026-10-06",
@@ -284,8 +290,14 @@
  "interviews.originator.inc": {
   "first_seen": "2026-10-16",
   "last_seen": "2026-12-26",
-  "ip": "104.26.9.62",
+  "ip": "104.26.8.62",
   "live": true
+ },
+ "jupiter.data.originator.inc": {
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "ip": "",
+  "live": false
  },
  "kk00k8wkcgwo8w4co8ko844o.coolify.originator.inc": {
   "first_seen": "2026-10-06",
@@ -319,8 +331,8 @@
  },
  "og-anon-evals.originator.inc": {
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "ok0sg4g44w84o8g44go04884.coolify.originator.inc": {
@@ -337,32 +349,32 @@
  },
  "ori-external.originator.inc": {
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-23",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "ori-seed-1.originator.inc": {
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-23",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "ori.artifacts.data.originator.inc": {
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "ori.jupiter.data.originator.inc": {
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "ip": "104.26.8.62",
   "live": true
  },
  "ori.meadow.data.originator.inc": {
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "ori.originator.inc": {
@@ -373,26 +385,26 @@
  },
  "ori.sol.data.originator.inc": {
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-25",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "ori.starling.data.originator.inc": {
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.8.62",
   "live": true
  },
  "ori.sugar.data.originator.inc": {
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
-  "ip": "172.67.75.187",
+  "last_seen": "2026-12-26",
+  "ip": "104.26.9.62",
   "live": true
  },
  "originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "31.43.161.6",
+  "ip": "31.43.160.6",
   "live": true
  },
  "p0g408c0cc80c0o4kcossc88.coolify2.originator.inc": {
@@ -409,8 +421,8 @@
  },
  "panopticon.originator.inc": {
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-23",
-  "ip": "104.26.8.62",
+  "last_seen": "2026-12-26",
+  "ip": "172.67.75.187",
   "live": true
  },
  "pc84cws0ogkwwwoo0oc0wk8c.coolify2.originator.inc": {
@@ -434,7 +446,7 @@
  "pub.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.26.9.62",
+  "ip": "172.67.75.187",
   "live": true
  },
  "rituals.originator.inc": {
@@ -493,14 +505,14 @@
  },
  "sol.data.originator.inc": {
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "sso.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "3.33.238.178",
+  "ip": "15.197.195.200",
   "live": true
  },
  "stagin.api.prometheus.coolify.originator.inc": {
@@ -548,13 +560,13 @@
  "vault-api.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "172.67.75.187",
+  "ip": "104.26.9.62",
   "live": true
  },
  "vault.originator.inc": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.26.9.62",
+  "ip": "172.67.75.187",
   "live": true
  },
  "w00ow8g8k8w88www8skgws0k.coolify.originator.inc": {
