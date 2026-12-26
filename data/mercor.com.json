@@ -242,7 +242,7 @@
  "accounts.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "172.64.153.110",
+  "ip": "104.18.34.146",
   "live": true
  },
  "acme.tenants.enterprise.mercor.com": {
@@ -296,7 +296,7 @@
  "agents-coil.api.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "10.4.186.69",
+  "ip": "10.4.152.140",
   "live": true
  },
  "agents-coil.preprod.api.mercor.com": {
@@ -319,8 +319,8 @@
  },
  "agents.mercor.com": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-24",
-  "ip": "44.217.117.29",
+  "last_seen": "2026-12-26",
+  "ip": "54.166.31.57",
   "live": true
  },
  "ai-intr-main.mercor.com": {
@@ -548,13 +548,13 @@
  "api.companydata.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "54.237.32.95",
+  "ip": "44.196.33.143",
   "live": true
  },
  "api.data.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "52.85.129.73",
+  "ip": "13.35.78.123",
   "live": true
  },
  "api.demo.enterprise.mercor.com": {
@@ -572,7 +572,7 @@
  "api.dev.studio.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "api.enterprise.mercor.com": {
@@ -614,7 +614,7 @@
  "api.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.9.11.28",
+  "ip": "10.9.12.145",
   "live": true
  },
  "api.staging.enterprise.mercor.com": {
@@ -638,19 +638,19 @@
  "apollo-servicenow.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-26",
-  "ip": "3.226.75.13",
+  "ip": "100.61.223.152",
   "live": true
  },
  "apollo-workday.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-26",
-  "ip": "54.166.133.57",
+  "ip": "3.226.75.13",
   "live": true
  },
  "argocd.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.10.12.169",
+  "ip": "10.10.13.80",
   "live": true
  },
  "argocd.internal.mercor.com": {
@@ -674,7 +674,7 @@
  "argocd.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.9.12.76",
+  "ip": "10.9.13.17",
   "live": true
  },
  "ashby.api.mercor.com": {
@@ -734,7 +734,7 @@
  "atlas.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.27.26",
+  "ip": "104.18.26.26",
   "live": true
  },
  "austin.llm-gateway.dev.studio.mercor.com": {
@@ -782,7 +782,7 @@
  "aws.api.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.27.26",
+  "ip": "104.18.26.26",
   "live": true
  },
  "aws.go.mercor.com": {
@@ -980,13 +980,13 @@
  "clerk.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.34.146",
+  "ip": "172.64.153.110",
   "live": true
  },
  "coil.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.27.26",
+  "ip": "104.18.26.26",
   "live": true
  },
  "connect.nango.mercor.com": {
@@ -1112,7 +1112,7 @@
  "data.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "3.169.173.94",
+  "ip": "3.171.76.109",
   "live": true
  },
  "data.preprod.api.mercor.com": {
@@ -1142,7 +1142,7 @@
  "default.api.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "10.4.142.221",
+  "ip": "10.4.98.229",
   "live": true
  },
  "default.coil.mercor.com": {
@@ -1219,13 +1219,13 @@
  },
  "demo-service.api.mercor.com": {
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "demo-service.preprod.api.mercor.com": {
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
@@ -1286,7 +1286,7 @@
  "dev.studio.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "64.239.109.65",
+  "ip": "64.239.109.193",
   "live": true
  },
  "dev.team.mercor.com": {
@@ -1328,7 +1328,7 @@
  "docs.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "76.76.21.123",
+  "ip": "76.76.21.142",
   "live": true
  },
  "dp-2-env.preview.mercor-api.mercor.com": {
@@ -1375,13 +1375,13 @@
  },
  "eks-canary.api.mercor.com": {
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "eks-canary.preprod.api.mercor.com": {
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
@@ -1418,7 +1418,7 @@
  "enterprise.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.6.141",
+  "ip": "104.18.7.141",
   "live": true
  },
  "enterprise.stage.coil.mercor.com": {
@@ -1442,13 +1442,13 @@
  "events.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "52.86.179.204",
+  "ip": "3.216.2.155",
   "live": true
  },
  "events.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "52.202.162.144",
+  "ip": "32.201.124.171",
   "live": true
  },
  "external.docs.mercor.com": {
@@ -1574,7 +1574,7 @@
  "gws-mcp.internal.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.4.128.186",
+  "ip": "10.4.149.61",
   "live": true
  },
  "help.mercor.com": {
@@ -1592,8 +1592,8 @@
  "hidden.internal.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "100.127.213.107",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "hpc-api.mercor.com": {
   "first_seen": "2026-10-05",
@@ -1604,13 +1604,13 @@
  "humandata.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "76.76.21.61",
+  "ip": "76.76.21.93",
   "live": true
  },
  "iam-service.aws.go.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.4.103.68",
+  "ip": "10.4.177.95",
   "live": true
  },
  "iam-service.preprod.go.mercor.com": {
@@ -1622,7 +1622,7 @@
  "iam-service.stage.go.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "10.1.147.161",
+  "ip": "10.1.140.40",
   "live": true
  },
  "idp-coil.api.mercor.com": {
@@ -1718,19 +1718,19 @@
  "internal-api.data.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "18.65.238.112",
+  "ip": "3.171.85.65",
   "live": true
  },
  "internal.data.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "3.169.173.122",
+  "ip": "3.171.76.75",
   "live": true
  },
  "internal.docs.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "76.76.21.61",
+  "ip": "76.76.21.241",
   "live": true
  },
  "internal.enterprise.mercor.com": {
@@ -1742,19 +1742,19 @@
  "internal.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "10.4.132.224",
+  "ip": "10.4.189.182",
   "live": true
  },
  "internal.preprod.data.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "99.86.101.75",
+  "ip": "3.167.37.53",
   "live": true
  },
  "internal.stage.data.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "3.163.158.40",
+  "ip": "18.165.98.12",
   "live": true
  },
  "interview-proxy.dev.api.mercor.com": {
@@ -2072,7 +2072,7 @@
  "livekit.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.7.141",
+  "ip": "104.18.6.141",
   "live": true
  },
  "livekit.stage.enterprise.mercor.com": {
@@ -2084,7 +2084,7 @@
  "llm-api.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "44.195.134.145",
+  "ip": "52.86.161.186",
   "live": true
  },
  "llm-gateway-anurag.dev.studio.mercor.com": {
@@ -2096,7 +2096,7 @@
  "llm-gateway.dev.studio.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "32.187.10.41",
+  "ip": "44.230.248.235",
   "live": true
  },
  "llm-gateway.preprod.studio.mercor.com": {
@@ -2150,7 +2150,7 @@
  "mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "34.192.67.223",
+  "ip": "52.22.195.102",
   "live": true
  },
  "meridian-health.tenants.enterprise.mercor.com": {
@@ -2168,7 +2168,7 @@
  "microsoft-office-plugin.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "52.84.158.83",
+  "ip": "13.35.78.39",
   "live": true
  },
  "ml-100-1-env.preview.mercor-api.mercor.com": {
@@ -2294,19 +2294,19 @@
  "modal-gateway.api.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "35.170.145.130",
+  "ip": "23.21.172.154",
   "live": true
  },
  "modal-gateway.preprod.api.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "52.44.125.101",
+  "ip": "34.237.13.47",
   "live": true
  },
  "modal-gateway.stage.api.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "32.192.12.78",
+  "ip": "32.200.126.126",
   "live": true
  },
  "monet.mercor.com": {
@@ -2347,15 +2347,15 @@
  },
  "new-service-eks-frontend.preprod.api.mercor.com": {
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "ip": "",
   "live": false
  },
  "nexus.internal.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "100.109.144.5",
-  "live": true
+  "ip": "",
+  "live": false
  },
  "novu.mercor.com": {
   "first_seen": "2026-10-06",
@@ -2384,43 +2384,43 @@
  "oidc-discovery.atlas.mercor.com": {
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-26",
-  "ip": "10.18.16.155",
+  "ip": "10.18.17.151",
   "live": true
  },
  "oidc-discovery.enterprise.mercor.com": {
   "first_seen": "2026-10-12",
   "last_seen": "2026-12-26",
-  "ip": "10.10.12.235",
+  "ip": "10.10.15.86",
   "live": true
  },
  "oidc-discovery.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.9.10.69",
+  "ip": "10.9.15.191",
   "live": true
  },
  "oidc-discovery.staging.atlas.mercor.com": {
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-26",
-  "ip": "10.19.108.30",
+  "ip": "10.19.75.5",
   "live": true
  },
  "oidc.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "18.172.170.25",
+  "ip": "3.167.56.31",
   "live": true
  },
  "oidc.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "143.204.160.93",
+  "ip": "13.227.65.78",
   "live": true
  },
  "openworldengineer.mercor.com": {
   "first_seen": "2026-11-29",
   "last_seen": "2026-12-26",
-  "ip": "64.239.123.129",
+  "ip": "64.239.123.193",
   "live": true
  },
  "ovpn.mercor.com": {
@@ -2480,7 +2480,7 @@
  "pic-gen.r2.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "poc.api.mercor.com": {
@@ -2534,7 +2534,7 @@
  "preprod.data.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "143.204.160.23",
+  "ip": "18.165.98.113",
   "live": true
  },
  "preprod.go.mercor.com": {
@@ -2624,7 +2624,7 @@
  "preview.studio.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "184.34.59.71",
+  "ip": "52.37.247.246",
   "live": true
  },
  "prod.api.mercor.com": {
@@ -2828,7 +2828,7 @@
  "sftp.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "44.196.98.124",
+  "ip": "54.145.56.227",
   "live": true
  },
  "signin.demo.enterprise.mercor.com": {
@@ -2840,7 +2840,7 @@
  "signin.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "172.64.152.23",
+  "ip": "104.18.35.233",
   "live": true
  },
  "signin.stage.enterprise.mercor.com": {
@@ -2852,7 +2852,7 @@
  "sims.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "slack-gateway.stage.go.mercor.com": {
@@ -2864,13 +2864,13 @@
  "slack.enterprise.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "184.197.100.229",
+  "ip": "52.70.63.66",
   "live": true
  },
  "slack.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "54.235.221.67",
+  "ip": "98.80.132.191",
   "live": true
  },
  "sourcing-coil.api.mercor.com": {
@@ -2942,7 +2942,7 @@
  "stage.data.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "18.65.238.86",
+  "ip": "13.249.30.5",
   "live": true
  },
  "stage.delivery-api.mercor.com": {
@@ -2960,7 +2960,7 @@
  "stage.enterprise.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "10.9.13.101",
+  "ip": "10.9.11.28",
   "live": true
  },
  "stage.es.mercor.com": {
@@ -2978,7 +2978,7 @@
  "stage.indigo.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "10.9.10.172",
+  "ip": "10.9.15.195",
   "live": true
  },
  "stage.mercor.com": {
@@ -3038,7 +3038,7 @@
  "staging.atlas.mercor.com": {
   "first_seen": "2026-10-12",
   "last_seen": "2026-12-26",
-  "ip": "52.72.241.245",
+  "ip": "54.226.34.86",
   "live": true
  },
  "staging.enterprise.mercor.com": {
@@ -3092,7 +3092,7 @@
  "studio-tutorial.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "66.33.60.35",
+  "ip": "66.33.60.130",
   "live": true
  },
  "studio.mercor.com": {
@@ -3110,13 +3110,13 @@
  "switchboard.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "64.239.123.129",
+  "ip": "64.239.109.193",
   "live": true
  },
  "t.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "talent-success-coil.api.mercor.com": {
@@ -3236,7 +3236,7 @@
  "teams.stage.enterprise.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "100.63.48.227",
+  "ip": "3.211.167.47",
   "live": true
  },
  "telemetry-drain.mercor.com": {
@@ -3866,7 +3866,7 @@
  "vllm.studio.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "16.56.7.143",
+  "ip": "16.56.37.43",
   "live": true
  },
  "vpn.india.mercor.com": {
@@ -3908,7 +3908,7 @@
  "webhooks.stage.coil.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "184.195.81.191",
+  "ip": "52.1.211.237",
   "live": true
  },
  "work.auth.mercor.com": {
@@ -3920,7 +3920,7 @@
  "work.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.27.26",
+  "ip": "104.18.26.26",
   "live": true
  },
  "work.stage.api.mercor.com": {
@@ -4490,7 +4490,7 @@
  "www.mercor.com": {
   "first_seen": "2026-10-05",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "www.ml-100-fe-env.preview.mercor-api.mercor.com": {
@@ -4610,7 +4610,7 @@
  "www.work.mercor.com": {
   "first_seen": "2026-10-06",
   "last_seen": "2026-12-26",
-  "ip": "104.18.26.26",
+  "ip": "104.18.27.26",
   "live": true
  },
  "www.wp-1332-env.preview.mercor-api.mercor.com": {
