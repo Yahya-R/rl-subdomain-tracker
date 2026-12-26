@@ -1,5 +1,11 @@
 # New subdomains
 
+## 2026-12-26
+
+### uber.com
+- jialin.dev.uber.com (no DNS)
+- sergei2.dev.uber.com (no DNS)
+
 ## 2026-12-25
 
 ### collinear.ai
