@@ -984,7 +984,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 2,
-   "wayback": 3,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -998,9 +998,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T06:01",
+  "last_scan": "2026-12-26T15:19",
   "failed_sources": [
-   "certspotter"
+   "certspotter",
+   "wayback"
   ]
  },
  "originator.inc": {
@@ -1136,31 +1137,6 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 57,
-   "wayback": 6,
-   "rapiddns": 1,
-   "c99": 0
-  },
-  "proven": [
-   "c99",
-   "certspotter",
-   "crtsh",
-   "hackertarget",
-   "rapiddns",
-   "subdomain_center",
-   "wayback"
-  ],
-  "complete": true,
-  "last_scan": "2026-12-26T06:01",
-  "failed_sources": [
-   "certspotter"
-  ]
- },
- "pre.dev": {
-  "sources": {
-   "crtsh": 26,
-   "certspotter": null,
-   "hackertarget": 0,
-   "subdomain_center": 136,
    "wayback": null,
    "rapiddns": 1,
    "c99": 0
@@ -1175,10 +1151,35 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T06:03",
+  "last_scan": "2026-12-26T15:20",
   "failed_sources": [
    "certspotter",
    "wayback"
+  ]
+ },
+ "pre.dev": {
+  "sources": {
+   "crtsh": 28,
+   "certspotter": null,
+   "hackertarget": 0,
+   "subdomain_center": 136,
+   "wayback": 22,
+   "rapiddns": 1,
+   "c99": 0
+  },
+  "proven": [
+   "c99",
+   "certspotter",
+   "crtsh",
+   "hackertarget",
+   "rapiddns",
+   "subdomain_center",
+   "wayback"
+  ],
+  "complete": true,
+  "last_scan": "2026-12-26T15:23",
+  "failed_sources": [
+   "certspotter"
   ]
  },
  "preferencemodel.com": {
@@ -1467,7 +1468,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 2,
-   "wayback": null,
+   "wayback": 2,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1481,10 +1482,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T06:02",
+  "last_scan": "2026-12-26T15:20",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "tastelabs.com": {
@@ -1540,8 +1540,8 @@
  },
  "trajectorylabs.com": {
   "sources": {
-   "crtsh": 118,
-   "certspotter": 88,
+   "crtsh": 120,
+   "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 3,
    "wayback": 2,
@@ -1558,8 +1558,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T06:02",
-  "failed_sources": []
+  "last_scan": "2026-12-26T15:22",
+  "failed_sources": [
+   "certspotter"
+  ]
  },
  "turing.com": {
   "sources": {
@@ -1691,10 +1693,10 @@
  "vmax.ai": {
   "sources": {
    "crtsh": 3,
-   "certspotter": null,
+   "certspotter": 3,
    "hackertarget": 0,
    "subdomain_center": 2,
-   "wayback": 1,
+   "wayback": null,
    "rapiddns": 0,
    "c99": 0
   },
@@ -1708,9 +1710,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T06:02",
+  "last_scan": "2026-12-26T15:21",
   "failed_sources": [
-   "certspotter"
+   "wayback"
   ]
  },
  "wirestock.io": {
