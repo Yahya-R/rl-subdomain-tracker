@@ -2,6 +2,16 @@
 
 ## 2026-12-26
 
+### cua.ai
+- realtime.cua.ai (44.228.20.154)
+- realtime.staging.cua.ai (32.189.60.4)
+
+### originator.inc
+- gaia.originator.inc (no DNS)
+- jupiter.data.originator.inc (no DNS)
+
+## 2026-12-26
+
 ### datacurve.ai
 - mira-pr-500.datacurve.ai (172.67.191.226)
 - worker-pr-497.mira-machine.datacurve.ai (172.67.191.226)
