@@ -744,9 +744,9 @@
  },
  "incalmo.ai": {
   "sources": {
-   "crtsh": 4,
+   "crtsh": null,
    "certspotter": 4,
-   "hackertarget": 4,
+   "hackertarget": 3,
    "subdomain_center": 2,
    "wayback": null,
    "rapiddns": 0,
@@ -762,8 +762,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T23:40",
+  "last_scan": "2026-12-27T06:13",
   "failed_sources": [
+   "crtsh",
    "wayback"
   ]
  },
