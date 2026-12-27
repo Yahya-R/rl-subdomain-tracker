@@ -1,5 +1,19 @@
 # New subdomains
 
+## 2026-12-27
+
+### fleetai.com
+- argo.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- browser.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- brs.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- driver.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- env.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- environment.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- shard.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- ver.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+- verifier.fleet-prod-ext1-us-east-1.fleetai.com (no DNS)
+
 ## 2026-12-26
 
 ### cua.ai
