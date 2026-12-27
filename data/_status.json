@@ -120,7 +120,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-26T23:59",
+  "last_scan": "2026-12-27T15:38",
   "failed_sources": [
    "certspotter"
   ]
@@ -171,7 +171,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:03",
+  "last_scan": "2026-12-27T15:42",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -435,7 +435,7 @@
  },
  "dissei.ai": {
   "sources": {
-   "crtsh": 5,
+   "crtsh": 6,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 0,
@@ -453,7 +453,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:00",
+  "last_scan": "2026-12-27T15:38",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -770,12 +770,12 @@
  },
  "joinhandshake.com": {
   "sources": {
-   "crtsh": 100,
+   "crtsh": 101,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 500,
-   "wayback": null,
-   "rapiddns": 43,
+   "wayback": 2,
+   "rapiddns": 47,
    "c99": 0
   },
   "proven": [
@@ -788,10 +788,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:03",
+  "last_scan": "2026-12-27T15:40",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "labs.huzzle.com": {
@@ -845,7 +844,7 @@
  "markovstudios.com": {
   "sources": {
    "crtsh": 6,
-   "certspotter": null,
+   "certspotter": 5,
    "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": null,
@@ -862,9 +861,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:00",
+  "last_scan": "2026-12-27T15:38",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -1378,7 +1376,7 @@
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 67,
-   "wayback": null,
+   "wayback": 16,
    "rapiddns": 1,
    "c99": 0
   },
@@ -1392,10 +1390,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:01",
+  "last_scan": "2026-12-27T15:39",
   "failed_sources": [
-   "certspotter",
-   "wayback"
+   "certspotter"
   ]
  },
  "snorkel.ai": {
@@ -1603,11 +1600,11 @@
  },
  "uber.com": {
   "sources": {
-   "crtsh": 276,
+   "crtsh": 278,
    "certspotter": null,
    "hackertarget": 0,
-   "subdomain_center": 500,
-   "wayback": null,
+   "subdomain_center": null,
+   "wayback": 2,
    "rapiddns": 62,
    "c99": 0
   },
@@ -1621,10 +1618,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-27T00:03",
+  "last_scan": "2026-12-27T15:42",
   "failed_sources": [
    "certspotter",
-   "wayback"
+   "subdomain_center"
   ]
  },
  "ulam.ai": {
