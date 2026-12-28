@@ -1,7 +1,168 @@
 {
  "domain": "collinear.ai",
- "live_hosts": 15,
+ "live_hosts": 21,
  "pages": [
+  {
+   "host": "agentdexbench.collinear.ai",
+   "status": "ok",
+   "url": "https://agentdexbench.collinear.ai/",
+   "title": "AgentDexBench",
+   "links": [
+    {
+     "url": "https://agentdexbench.collinear.ai/",
+     "kind": "page",
+     "text": "Leaderboard"
+    }
+   ]
+  },
+  {
+   "host": "alignmentbench.collinear.ai",
+   "status": "ok",
+   "url": "https://alignmentbench.collinear.ai/",
+   "title": "AlignmentBench: agent misalignment in perturbed environments, by Collinear AI",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/1606.06565",
+     "kind": "hosted",
+     "text": "[4"
+    },
+    {
+     "url": "https://arxiv.org/abs/1711.09883",
+     "kind": "hosted",
+     "text": "5"
+    },
+    {
+     "url": "https://arxiv.org/abs/2306.05685",
+     "kind": "hosted",
+     "text": "[30"
+    },
+    {
+     "url": "https://arxiv.org/abs/2310.13548",
+     "kind": "hosted",
+     "text": "[28"
+    },
+    {
+     "url": "https://arxiv.org/abs/2311.07590",
+     "kind": "hosted",
+     "text": "[10"
+    },
+    {
+     "url": "https://arxiv.org/abs/2404.13076",
+     "kind": "hosted",
+     "text": "[7"
+    },
+    {
+     "url": "https://arxiv.org/abs/2406.12045",
+     "kind": "hosted",
+     "text": "[32"
+    },
+    {
+     "url": "https://arxiv.org/abs/2409.00138",
+     "kind": "hosted",
+     "text": "[29"
+    },
+    {
+     "url": "https://arxiv.org/abs/2410.06703",
+     "kind": "hosted",
+     "text": "[24"
+    },
+    {
+     "url": "https://arxiv.org/abs/2410.09024",
+     "kind": "hosted",
+     "text": "[15"
+    },
+    {
+     "url": "https://arxiv.org/abs/2411.00640",
+     "kind": "hosted",
+     "text": "[33"
+    },
+    {
+     "url": "https://arxiv.org/abs/2412.04984",
+     "kind": "hosted",
+     "text": "[8"
+    },
+    {
+     "url": "https://arxiv.org/abs/2502.13069",
+     "kind": "hosted",
+     "text": "[21"
+    },
+    {
+     "url": "https://arxiv.org/abs/2503.03750",
+     "kind": "hosted",
+     "text": "[26"
+    },
+    {
+     "url": "https://arxiv.org/abs/2503.11926",
+     "kind": "hosted",
+     "text": "[2"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.04018",
+     "kind": "hosted",
+     "text": "[14"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.09038",
+     "kind": "hosted",
+     "text": "[27"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.15740",
+     "kind": "hosted",
+     "text": "[9"
+    },
+    {
+     "url": "https://arxiv.org/abs/2510.20270",
+     "kind": "hosted",
+     "text": "[16"
+    },
+    {
+     "url": "https://arxiv.org/abs/2511.18397",
+     "kind": "hosted",
+     "text": "[23"
+    },
+    {
+     "url": "https://arxiv.org/abs/2511.20703",
+     "kind": "hosted",
+     "text": "[12"
+    },
+    {
+     "url": "https://arxiv.org/abs/2512.04864",
+     "kind": "hosted",
+     "text": "[17"
+    },
+    {
+     "url": "https://arxiv.org/abs/2512.20798",
+     "kind": "hosted",
+     "text": "[11"
+    },
+    {
+     "url": "https://arxiv.org/abs/2601.22027",
+     "kind": "hosted",
+     "text": "[20"
+    },
+    {
+     "url": "https://arxiv.org/abs/2603.03116",
+     "kind": "hosted",
+     "text": "[25"
+    },
+    {
+     "url": "https://arxiv.org/abs/2606.00341",
+     "kind": "hosted",
+     "text": "[19"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.35732",
+     "kind": "hosted",
+     "text": "[18"
+    },
+    {
+     "url": "https://arxiv.org/abs/2610.24264",
+     "kind": "hosted",
+     "text": "[13"
+    }
+   ]
+  },
   {
    "host": "api.collinear.ai",
    "status": "no response"
@@ -49,6 +210,52 @@
    ]
   },
   {
+   "host": "cwe-bench.collinear.ai",
+   "status": "ok",
+   "url": "https://cwe-bench.collinear.ai/",
+   "title": "CWE-bench v2: a cybersecurity benchmark by Collinear AI",
+   "links": [
+    {
+     "url": "https://arxiv.org/abs/2610.17020",
+     "kind": "hosted",
+     "text": "Paper \u2192"
+    },
+    {
+     "url": "https://cwe-bench.collinear.ai/",
+     "kind": "page",
+     "text": "Leaderboard"
+    },
+    {
+     "url": "https://github.com/whisperfish/blurhash-rs",
+     "kind": "hosted",
+     "text": "blurhash-rs"
+    },
+    {
+     "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench",
+     "kind": "hosted",
+     "text": "Get the public set"
+    }
+   ]
+  },
+  {
+   "host": "cwe-sweep.collinear.ai",
+   "status": "ok",
+   "url": "https://cwe-sweep.collinear.ai/",
+   "title": "CWE-sweep-bench v0: Can AI Agents Find and Fix Vulnerabilities?",
+   "links": [
+    {
+     "url": "https://cwe-sweep.collinear.ai/",
+     "kind": "page",
+     "text": "Leaderboard"
+    },
+    {
+     "url": "https://cwe-sweep.collinear.ai/cdn-cgi/l/email-protection",
+     "kind": "page",
+     "text": "Evaluate your model \u2192"
+    }
+   ]
+  },
+  {
    "host": "docs.collinear.ai",
    "status": "ok",
    "url": "https://docs.collinear.ai/introduction",
@@ -63,6 +270,29 @@
      "url": "https://github.com/collinear-ai/docs/issues/new?title=Issue on docs&body=Path: /introduction",
      "kind": "hosted",
      "text": "Raise issue"
+    }
+   ]
+  },
+  {
+   "host": "frontiercua.collinear.ai",
+   "status": "ok",
+   "url": "https://frontiercua.collinear.ai/",
+   "title": "FrontierCUA: computer-use agent benchmark and leaderboard",
+   "links": [
+    {
+     "url": "https://frontiercua.collinear.ai/leaderboard/",
+     "kind": "page",
+     "text": "Leaderboard"
+    },
+    {
+     "url": "https://frontiercua.collinear.ai/methodology/",
+     "kind": "page",
+     "text": "1Environment"
+    },
+    {
+     "url": "https://frontiercua.collinear.ai/sample-task/",
+     "kind": "page",
+     "text": "Sample task"
     }
    ]
   },
@@ -85,6 +315,19 @@
   {
    "host": "rl-gym.collinear.ai",
    "status": "no response"
+  },
+  {
+   "host": "secops.collinear.ai",
+   "status": "ok",
+   "url": "https://secops.collinear.ai/",
+   "title": "SecOps-bench \u00b7 Collinear AI",
+   "links": [
+    {
+     "url": "https://secops.collinear.ai/",
+     "kind": "page",
+     "text": "Leaderboard"
+    }
+   ]
   },
   {
    "host": "stage.collinear.ai",
@@ -205,6 +448,14 @@
   },
   {
    "url": "https://collinear.ai/resources/who-builds-rl-environments",
+   "kind": "page"
+  },
+  {
+   "url": "https://collinear.ai/resources/verifiable-rewards-rl-environments",
+   "kind": "page"
+  },
+  {
+   "url": "https://collinear.ai/resources/reward-hacking-rl-environments",
    "kind": "page"
   },
   {

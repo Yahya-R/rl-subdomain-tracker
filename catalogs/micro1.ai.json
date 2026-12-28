@@ -1,20 +1,14 @@
 {
  "domain": "micro1.ai",
- "live_hosts": 201,
+ "live_hosts": 195,
  "pages": [
   {
    "host": "adm.micro1.ai",
-   "status": "ok",
-   "url": "https://adm.micro1.ai/",
-   "title": "micro1",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "admin.micro1.ai",
-   "status": "ok",
-   "url": "https://adm.micro1.ai/",
-   "title": "micro1",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "agora.cortex.micro1.ai",
@@ -66,19 +60,11 @@
    "status": "no response"
   },
   {
-   "host": "api-preprod.forms.merit.micro1.ai",
-   "status": "no response"
-  },
-  {
    "host": "api-prod.forms.merit.micro1.ai",
    "status": "no response"
   },
   {
    "host": "api-stage.realm.micro1.ai",
-   "status": "no response"
-  },
-  {
-   "host": "api-staging.merit.micro1.ai",
    "status": "no response"
   },
   {
@@ -103,13 +89,6 @@
   {
    "host": "api.ai-recommendation.micro1.ai",
    "status": "no response"
-  },
-  {
-   "host": "api.ai-search-poc.micro1.ai",
-   "status": "ok",
-   "url": "https://api.ai-search-poc.micro1.ai/",
-   "title": "",
-   "links": []
   },
   {
    "host": "api.ai-skills-match.micro1.ai",
@@ -193,10 +172,6 @@
   },
   {
    "host": "api.rhea.micro1.ai",
-   "status": "no response"
-  },
-  {
-   "host": "api.robotics-evals.micro1.ai",
    "status": "no response"
   },
   {
@@ -295,14 +270,14 @@
      "text": "Benchmarks"
     },
     {
+     "url": "https://www.micro1.ai/benchmarks/america-val",
+     "kind": "page",
+     "text": "America.valEvaluating how completely leading AI models answer the types of questions Americans ask on America.gov about "
+    },
+    {
      "url": "https://www.micro1.ai/benchmarks/dual-arm-sim",
      "kind": "page",
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
-    },
-    {
-     "url": "https://www.micro1.ai/benchmarks/mission-report",
-     "kind": "page",
-     "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
     },
     {
      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
@@ -359,26 +334,12 @@
    "status": "no response"
   },
   {
-   "host": "dagster-preprod.forms.merit.micro1.ai",
-   "status": "no response"
-  },
-  {
    "host": "dagster-prod.forms.merit.micro1.ai",
-   "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1793391136%3A1797869389756950&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=X4ThFnY6cysMQrmT0VQmHLarWMdiNY7FHGLPPhNGW3A%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANC_OD0C64U5egZWIKagjWvLpx15EsOajvzToLFPVVLHISG57e900wKndZiQ_Mt42ZCpX2eoJBFEJLo37Yj1k05jlQs5xvKVL7Ug5RuSNZXXKlWMexJXOGFi5IXPinfAqoM_9pGfvKXBkh6TwWKFXaT53CVW3ogKFIzPHhuquxL1glsjVfWRUSvZldfaAsph-V0vJKocDJchL2BfAtDAtpTJL5gFPi0lUhbgdkB16XLwRJ6jFbZY6kh0gW653v-FMfTtH6TTEYvfDtulGG83Vn2lgAEgyUZ-uhttuLtBEUN85dbc2KzX0vG3691cDF7qoeWqu50rLdEpyWmB6ZP652-stJNbITw-a3uiWNooZLBqqMRbLusPeGm29YVQXCRf3TxR3U2F-yexMD82jzN9tc2Y_TyoV3WLhKuCwt-UH2btq0Im4Ebm0ZpOc_Twj8zOvNMGbgJKhvg04VOUCH1Ykc2jqXdIx-sCogkgYgCS0xED3XVMMPvbUee6lNFNwgXezFP-qsU%26flowName%3DGeneralOAuthFlow%26as%3DS-1793391136%253A1797869389756950%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster-prod.forms.merit.micro1.ai&rart=ANgoxcdRvTlJFoq9o5B2fI4hHengT4TzkIW8vTFK-yuK9fgYFlupjA8IG_udgPx237TJoCO3RvBWVWesrUTJe837E_d_G-edvYp_kNjZsNAYT78DkX9pZNc",
-   "title": "Sign in - Google Accounts",
-   "links": []
-  },
-  {
-   "host": "dagster-staging.merit.micro1.ai",
    "status": "no response"
   },
   {
    "host": "dagster.merit.micro1.ai",
-   "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-568846056%3A1797869396982634&access_type=offline&approval_prompt=force&client_id=322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdagster.merit.micro1.ai%2Foauth2%2Fcallback&response_type=code&scope=profile+email&service=lso&state=_apY0ERw72HW5yWDPXhi9PLI024MklOlbpoh7Pbi-B8%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOQdGsTgcGnicd3tmOjYtU34A85qTh2o5EP60lOnbria6qCvfHxffJShcmQzJT1lmvo_jGbpTZO0iF-ALqRi7fCKFEOwaI1fMjJmdPCwj59zVEK0KyuGMdm0Etq-eMK01ZhbZJfoqT7TEXVf4IDehUqYj8ff7PE9VpHA5LQr7ZtDLc8uZB5b0xPz86eQHJMMP71zuIKyVekn9GVTNzW8EMuRBpmvNVS9I0iS-jS5Y-ipHT3ShpsxdP1Ho5_1jd-niCxBn9sQbkAJE2QUJESc284jdj1FOivYKIoVbWby3VpWfhtCvyxM-sZ9qZX7tPCkceMf4Lo5DAFVeX50dnr4RVq8IYz_tgSr797LDoLTBR9aDevzDwtbaVnrfzNLAfJ1BCxSQZBup5PjYzaovNXk6bTwnLMUZtrMEDvMtUMwI6SVsYbj5WuTapy6p1fY5Lc6xtM_hNLmh6k6QmmP54c3AY92WdceSR4AkLdK0j1gVUrkH_grA4%26flowName%3DGeneralOAuthFlow%26as%3DS-568846056%253A1797869396982634%26client_id%3D322638080641-kl03kaer0ifgv7aegmv4dngjo5v3ckg8.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fdagster.merit.micro1.ai&rart=ANgoxcffctK0lLMPIWPpMM6C-SdrwYcX5IDCbvDoEzVuEQpi8aJx_y4nATDSiCVwLApyLmiS7pUxlSpWuAPilFMlWW4SVw8QNQtP6-T9z1Z76UO0Nsaz1vg",
-   "title": "Sign in - Google Accounts",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "data.micro1.ai",
@@ -497,7 +458,7 @@
   {
    "host": "health-experts.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/micro1.ai/health-campaign&followup=https://sites.google.com/micro1.ai/health-campaign&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1071051214:1797869436206266",
+   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/micro1.ai/health-campaign&followup=https://sites.google.com/micro1.ai/health-campaign&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2045824846:1798478106619237",
    "title": "Google Drive: Sign-in",
    "links": []
   },
@@ -528,7 +489,7 @@
   },
   {
    "host": "humandata.micro1.ai",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "intelligence.micro1.ai",
@@ -618,14 +579,14 @@
      "text": "Benchmarks"
     },
     {
+     "url": "https://www.micro1.ai/benchmarks/america-val",
+     "kind": "page",
+     "text": "America.valEvaluating how completely leading AI models answer the types of questions Americans ask on America.gov about "
+    },
+    {
      "url": "https://www.micro1.ai/benchmarks/dual-arm-sim",
      "kind": "page",
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
-    },
-    {
-     "url": "https://www.micro1.ai/benchmarks/mission-report",
-     "kind": "page",
-     "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
     },
     {
      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
@@ -702,11 +663,11 @@
   },
   {
    "host": "ops.micro1.ai",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "payroll.micro1.ai",
-   "status": "robots.txt disallows"
+   "status": "no response"
   },
   {
    "host": "phoenix.titan.micro1.ai",
@@ -854,7 +815,7 @@
   {
    "host": "specula.micro1.ai",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fcred_ref%253Dtrue&dsh=S2063887732%3A1797869491847373&client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&code_challenge=7lPtokr5C6xh9YNPe0dq99DNgZzief-LvRXbl4tPWQU&code_challenge_method=S256&o2v=2&redirect_uri=https%3A%2F%2Fiap.googleapis.com%2Fv1%2Foauth%2FclientIds%2F369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%3AhandleRedirect&response_type=code&scope=openid+email&service=lso&state=AaofWDEE22B7bm8aBY9llW67WLyrwAu3Wko8uQ9R-JUoo07sL3xWnNFCq38coZPz8uhpmHD2xSFc3trWsO3jfHkSGPS0TgmL30AnFEoSFe51V75aeZwQO1o9YsI9T_t2JwPbHkvk8jSU3fwDrQ9Sy7ZitNdFHfSxlv8vEHK22Gmyh9PWGyxEc4PSIZjTBQwCgheBoWZzlAGRvjpIXMlpROZ0X8ySa6I2rz7zPu1OxzoWVS8XDz3_AkJl0RKb_aVkMCic_ilHRhakPiNr-taSTZQBc5yofBKmENlf9RrPfE0nUkMvrDYE31g04BVrw5fN9ZxwWc2nbuaKJMOx877tIRmRo9mTJrNLvXrHGSR4X19JXVfI-3uGNwzwjwIlc3xTtfzoK1oHRWQs_9D7wdrnMjVUP4mW1_t7W9Q5aC6WBC6f6WhwBUNlaeTxuZ5nHELmFmlX9seB5spOsogCHeKTyIr0jEJZ4q571oc4hOCsjKneNK9faUTyjDnQUqr_GNk5nfCJEpKtiHsYr-hxxy8uAW0N37MHpIm4weCle_epc0LyYHmsyXSR-ed5kJwW3gEP2r7QEq9IclHfG9Yp59v-51Ae64idHsInvfMUZsT1D-eEfDEDzA9N5E4weuhE44XiK4c9dcqNTjKDd5v20BfI-vJ4hhgn8sgK18IKfwS2Cx99K57KZJEPXWhvu1KLrcgXQCmfTyupPC9LyTFr3MVOrMFz2OztCsKmcFYUwPCw5ZmtnNAlvLw7NufpBlyLLEFOxalYqDGPIuwjj_H1L5JS3g6IYNWPaNFVr8ZAh1-o5jbH5nnVai1KLuZEau3mpSzBjuecEVy_22wAfKmYqzt1iW9e9UJ9n1LKuWTa-vZrOARXjt_UjIRuEuMM9j-2FMcprH_izy3wKAqaCEsNmRhmhKjKOFUN0VgslbdEWQ8vus5GN29m7IZV-XiLfywoCBof57kZMDLke_THIneLtBflPkMlVagExtEsGPrtccM0GGAHoI9ZpYgs-5boiVdKU80GbPLCgtiIC6cDiR9aJNmZ1rfghOC20Zu8TjpExQ3wHYjZV1rBCCSnD03wEifuDpF-KPqTzakck3Yv6-FqM5TPdVAILqJHett81sSUy-Yteisb3dqW5QGiLWuEfIzn&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOdZL5JefXWNhnec5cbpVSIQxer0Maxj1mibYeiVVMnN1g74sjkQJTSxXpxSMRxIGeSmQSpXHiRCsFxFmpdOm55UcyBHAnvRPTGoVR4YNEh1GtMqKfcV8ojzkju2b8DBEiy0dtlnswKY2_scMYEGbK84pNoyrr70VpE8hbckAz3AGExJPjc_jDmRRi4mZo-VK-w1--VZZGMQpwJvRyHCvhOYVxfk0VhQgE_QGkVWm3zzOpNiOEeS1ocLVd8cn6Mcl-gTVsrWh9iOn2aA9fZQuad6WkjLJjCsu0j3amS27bgrbaQccK7dRcq8H__08yYLrenLYaCRHsNAtQRTpkhy99E5nJ5CtqLN8431FtVnp1J85GoyFxlwMOQEU8CMgPt6ahrOwzSH1K1jtpsNbrVLx9k-gU7BJl_C7KVHiz3k1pNdo6KDrsaJbifTDCF6iAD7_xTVSdb_9Hus3uCptNkbRhNVE7OLA%26flowName%3DGeneralOAuthFlow%26as%3DS2063887732%253A1797869491847373%26client_id%3D369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fiap.googleapis.com&rart=ANgoxceXm-d1SrwPHOE5XgAJhxKMvAZsGJ9vWECXX-OhlqOLbbWtDLZxdy6kTLljy4uMCTLzS7OHgVdavHUzh-tfw-W7UwhNHwe8MRhMcrf6Dp4OUS6If5c",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fcred_ref%253Dtrue&dsh=S1446599194%3A1798478178870499&client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&code_challenge=9TE6ON4ioXjtQWZ5GRMiBD0GeeO__fXdz40EjkNsINs&code_challenge_method=S256&o2v=2&redirect_uri=https%3A%2F%2Fiap.googleapis.com%2Fv1%2Foauth%2FclientIds%2F369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%3AhandleRedirect&response_type=code&scope=openid+email&service=lso&state=AaofWDEEvyntlP3a52y0xoBINo7grzWdM7_7QScoSBeBonVQHhwsV4hsrnX3Cq_CFLtpSYFEadHS6Ubrlr-BZWoz_FdEoGxXNBB71Fc-imy0tiEELqIiCaroQJIev0gdwctS6eClKE4NaiVaz6R9BijFkczw9kF1km2JFdDDd1T9xj7DlJeRVqYbEw-ORc23LZyeroyZd06lF10qx9Hh_qBk4lYfgVWT0TWjVtNhVwIN5KKnDBL7Tl3MY3EAKSUbkh7R6kfuLVxsmPi5SWC3amNZ5qDCgSFKXoLM0TH_N7j1uORFSuFWPCxNs1poCk6VaKn4WDC0hoQfHKUxUW30vaAy9mTbuxQjafOhGkJEkWovEGqf8ivgJbKvXxd-sS0zJikg4TnJRXrA9dRGIWLG0IdvBF1QGJ4QrQtx5GUeyUQd-mFQf9QDZ8nNYoolZUYh3QKUN-8Q8nHbP1NRDEpL3wxbHYX1sWM16NWJxZwrJpDcwa3klDB1SUzv22NHs72gE6Oq3m2LK97fDmV5emy15cAAEv63aUqLBrrFUu-MMACZ9J4U-OfA2jAMrpf0lXlmoaiaj-WwqyPMiP2AMmGMU9azmzlosk4acoEwNf32mPys7QZ66W8fxy9z7R3P7pyqhwNSoBgeNZ_FTrDLOsd7-_0h_tzD55uajapROr7KxFrKXrdgssVIgE8Ah2UdZ5rVmOfskgiuTtvuP5EF-wz1Wugq4pkV2r3l5UiGPSwDhCZ8JK7rh_FsLryxnDTHoAzlpsVYoRtZooWCHDc4YeyMotuDC9FULnKyDPIYzM5A0lMTuct6DNT3EAUSfAYt58-ziO_JWpp4rQ8jx8ptbgr1fvKTqFkpfiW7VAHq0pag5GNXqWDyeyyOmq4iYZVVNse47vhb-3Q3knCl6dJQ1wKZgRSvCscGBe_R6PZU3Vlo42VMO0c6PSHyCPnehkBra3fWB-2XwvgriEka9seth65W05SjkpNkJuNrwDVyMvMqFfLzVbKh0xeFsrzdsRmhU-bcoPl5eGRWxLH5QJpfU4Mc4tm9esnRL8Pr8k8uBfODQc_0W96TaHx7lM94DcNeuhhGq4n8VTyaXFZt7rIcWD595fltGYbe-gp-wc7cLbyg_XyEoQ1WFZN2EhhVMy6q&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMgc49Uyj0vA1AvotT89Ee0bDjQ-WAnj-Q3XbyMpyJn3hUFbf8BTW_ewFDkm-dkKbTu8ANnTBIojzomDuZBSL43hwRUrPeqbob7K9jMvE0Drkr9kiHSZEOW1oYZhwN0lua2fMYY8UO7G5VeTDNYg0CzJZLNUyrCEJL9uXuMfa6Ppei9mLr0fM2Bcx-7HSBR_akj1Y_ut34Z8ps7T1G-AV8OBQEJP_0bb2GDyEzl16d0R1YLpGgdFDLGXUyFuWpPTaCvqk6kxdCV8Ws-HkscSdzU9xVFQOMzvckjUaA06AyszE_jM7hIQQge073ByB76svMorspU7sqiTfazPocZOhxyCpSznHDAQ4GhVUWrGqSeBuV2ALCZHrR0It5j3pWCdmEOeqZ-eOnR3P9AgclrSbI_JoZfHLcnyISNNgRdvONEtQG5X6jnLORPGBlhVnshxncekw8_OOE-uf2NsBY5HKRsLuI8NA%26flowName%3DGeneralOAuthFlow%26as%3DS1446599194%253A1798478178870499%26client_id%3D369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fiap.googleapis.com&rart=ANgoxcearmft2YMNX58Mw3fjAnbdcMVoY-zm0f1J1JGY-gMHsHgGq9EpEd4CIb834T53teqin1_eRThcI8l4-qcZ5c8s-rY4hn_YiieqWfS1HIc9AitG8o0",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -887,10 +848,7 @@
   },
   {
    "host": "stage.flow-orchestration.micro1.ai",
-   "status": "ok",
-   "url": "https://stage.flow-orchestration.micro1.ai/",
-   "title": "Flow orchestration",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "stage.flow.micro1.ai",
@@ -1004,10 +962,7 @@
   },
   {
    "host": "www.admin.micro1.ai",
-   "status": "ok",
-   "url": "https://adm.micro1.ai/",
-   "title": "micro1",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "www.client.micro1.ai",
@@ -1043,14 +998,14 @@
      "text": "Benchmarks"
     },
     {
+     "url": "https://www.micro1.ai/benchmarks/america-val",
+     "kind": "page",
+     "text": "America.valEvaluating how completely leading AI models answer the types of questions Americans ask on America.gov about "
+    },
+    {
      "url": "https://www.micro1.ai/benchmarks/dual-arm-sim",
      "kind": "page",
      "text": "Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments"
-    },
-    {
-     "url": "https://www.micro1.ai/benchmarks/mission-report",
-     "kind": "page",
-     "text": "MissionReportThe standard for evaluating frontier models on government status reporting"
     },
     {
      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
@@ -1123,6 +1078,10 @@
   },
   {
    "url": "https://www.micro1.ai/benchmarks",
+   "kind": "page"
+  },
+  {
+   "url": "https://www.micro1.ai/benchmarks/america-val",
    "kind": "page"
   },
   {

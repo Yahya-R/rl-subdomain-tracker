@@ -1,6 +1,6 @@
 {
  "domain": "cua.ai",
- "live_hosts": 32,
+ "live_hosts": 33,
  "pages": [
   {
    "host": "accounts.cua.ai",
@@ -28,7 +28,7 @@
   {
    "host": "app.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3D88cba3e95397c36221e88e3849ba2ee4b93f0287a6e2c59d1b6822dbdca6a06d",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fapp.staging.cua.ai%252F%26nonce%3D7150d9b72792af25cc9dd8e09bf82e31da06e09196da587827e4f72ab7fd75b5",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -201,7 +201,7 @@
   {
    "host": "home.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3Ddeb99f8055da5efa8109ce622901f764174845c5d875d492bcea243847d81313",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fhome.staging.cua.ai%252F%26nonce%3Da54782c560bec45aa8d7d1be96246000bdad067536ba43542034a6a9148cbaf8",
    "title": "Login \u2013 Vercel",
    "links": []
   },
@@ -245,15 +245,19 @@
    "status": "no response"
   },
   {
-   "host": "oidc.staging.cua.ai",
-   "status": "no response"
-  },
-  {
    "host": "otel.cua.ai",
    "status": "no response"
   },
   {
    "host": "prom.cua.ai",
+   "status": "no response"
+  },
+  {
+   "host": "realtime.cua.ai",
+   "status": "no response"
+  },
+  {
+   "host": "realtime.staging.cua.ai",
    "status": "no response"
   },
   {
@@ -477,7 +481,7 @@
   {
    "host": "spaces.staging.cua.ai",
    "status": "ok",
-   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D3c49587e0826223a0affacac628e1a5dce93fe503ffc3e55ce7b8b1f10de0fc1",
+   "url": "https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fspaces.staging.cua.ai%252F%26nonce%3D572b3b66216bd0f38bb6cf2859d5982bce707cd10d1b8c8cb54e1a390ef7891b",
    "title": "Login \u2013 Vercel",
    "links": []
   },

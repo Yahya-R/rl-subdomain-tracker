@@ -1,19 +1,7 @@
 {
  "domain": "plato.so",
- "live_hosts": 39,
+ "live_hosts": 35,
  "pages": [
-  {
-   "host": "amazon-2.plato.so",
-   "status": "no response"
-  },
-  {
-   "host": "amazon.plato.so",
-   "status": "no response"
-  },
-  {
-   "host": "amazon.proxy.plato.so",
-   "status": "no response"
-  },
   {
    "host": "api.plato.so",
    "status": "ok",
@@ -70,8 +58,8 @@
   {
    "host": "coral.plato.so",
    "status": "ok",
-   "url": "https://coral.plato.so/login?next=%2Fapp",
-   "title": "Sign in \u00b7 Coral",
+   "url": "https://coral.plato.so/login",
+   "title": "Coral",
    "links": []
   },
   {
@@ -84,10 +72,7 @@
   },
   {
    "host": "digest.plato.so",
-   "status": "ok",
-   "url": "https://digest.plato.so/",
-   "title": "Plato Digest",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "docs.plato.so",
@@ -105,8 +90,8 @@
   {
    "host": "eddy.plato.so",
    "status": "ok",
-   "url": "https://coral.plato.so/login?next=%2Fapp",
-   "title": "Sign in \u00b7 Coral",
+   "url": "https://coral.plato.so/login",
+   "title": "Coral",
    "links": []
   },
   {
@@ -179,8 +164,8 @@
   {
    "host": "shadow.plato.so",
    "status": "ok",
-   "url": "https://shadow.plato.so/login?next=%2Fapp",
-   "title": "Sign in \u00b7 Coral",
+   "url": "https://coral.plato.so/login",
+   "title": "Coral",
    "links": []
   },
   {
@@ -190,7 +175,7 @@
   {
    "host": "sky.plato.so",
    "status": "ok",
-   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1762919061%3A1797870104231324&approval_prompt=force&client_id=228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fsky.plato.so%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=CWeoWBAcbwM271aO8ZVm3oz6c0N948uYOTgba2eHSFk%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANMF2GQt5ra10MAfUI5uoUNy9kI8h_ABpvGGChE9O_ckVdTT47Hmm2c11VdBpldRufm71ne5sN1Jq9JG-g3cMmfYuVihc6k3Wjohlq3-LAWWBVNBVZXN2DAx1MFLmtjMIISoOOevDDn8lRiJ2R8P5uZmu9ZAHmdQEQ3Aszt2aZo0kw-5xpPtPymZlb3uNbDXkG7xWRI6oOq9WpBX7XSlrAPgg5HvqwXpjyykYnqdaiJttEOlmS0wJ97HQE0isdpMkdIeDkhjvzF9NUdm5DCG3zOZYVM6xnCXC1WPo790-Yg-oLHzB4v9peBllBZFfn5MAIwrTp4i8c3W2Vv16_A2jwyFcm84_GpRJO-jnCEfaxx0tkczBXbLK4n61sO5BuY-CtiM2zCJIW36Jn1lM7gGzNlg1vIpgDnag-H89s-ZfhpC1Xx6YWD9-fQTvmHeVW7KXqliKa2LPaCPJyL2rJ2Lx7tnA73QA%26flowName%3DGeneralOAuthFlow%26as%3DS1762919061%253A1797870104231324%26client_id%3D228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsky.plato.so&rart=ANgoxcdxUyZ2_rV5_3Q9ba6z8EKHBFYnNL7LDO4I0kZw6p31jEukq2wQzFAKnM81fuwQDuiKASbzbhuyJV4qPF7GGIff1jemh0QWABAPp0omCvOTUr0SYwA",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-937545377%3A1798478779737072&approval_prompt=force&client_id=228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fsky.plato.so%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=fpg0o25jije1tEQZ8K9Md8GFhE1DjlE4aiBsfF2rPXU%3A%2F&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANjyro_038JRDz4o3c7GdSj2RNa3RHW_x6cFkdZtb8SXi9UD5uDcMMdFiDc8f8umsX8o3MESyyEOJob4zTuLCftBTP8TCp5yvbOCAiKANYw4hBNecIRTAdWNUPQoYFOJ6Wz-PQE8VTP1bmFONX0S_77POAzs_DKKri0pmPeFxRsRHWjHqV4ccRZ7FJwvH1w8GLbCHYcaeJAch5_qeG8K5ib2EYxrjI3b5GslSa7amHhiRrTDUzG813LtmK7u5GM89IW7nPqMYmfItUru5DY46oBYd1k7vTf3FVfESfZM6V4i2a-LsEsatsLmNXiO8RicLnIm8CPIhNkSixkTYj_U56z7P1Zd2qozwvGs0zw6iF6U2N9gQED74gCN3_fFqTsfoqgQ54pz8eNODX9amCilkMA4c32KtulQAaZpZGHAkpoOGrseqy4_xoxnHNdtd9bH-vEpvQ_IiIuA7wGkrDUka2iVY9oUA%26flowName%3DGeneralOAuthFlow%26as%3DS-937545377%253A1798478779737072%26client_id%3D228729477892-6rjrk3e685j56op9kgasetpcnrg56f85.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fsky.plato.so&rart=ANgoxcc3xdmXnmsLQGEdM-OYk7QaRC9ERmn0s_XjXpDdfu8cKge6qN_N60BklP9KmHGQ494QXWq9No7Y-yxiDjwqeukcvt_KRi8cKp5VUQKSRTxO0dAEcSA",
    "title": "Sign in - Google Accounts",
    "links": []
   },
@@ -203,7 +188,10 @@
   },
   {
    "host": "staging.plato.so",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://staging.plato.so/",
+   "title": "Plato",
+   "links": []
   },
   {
    "host": "staging.sims.plato.so",
@@ -211,10 +199,6 @@
   },
   {
    "host": "web.plato.so",
-   "status": "no response"
-  },
-  {
-   "host": "www.amazon.proxy.plato.so",
    "status": "no response"
   },
   {

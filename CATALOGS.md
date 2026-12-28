@@ -10,7 +10,7 @@ is in `catalogs/<domain>.json`.
 - `page` [See our environments](https://www.abundant.ai/)
 - `page` [Building reliable environments ↗](https://www.abundant.ai/research/env-creation-loop)
 
-## afterquery.com (4 links from 61 live hosts)
+## afterquery.com (4 links from 63 live hosts)
 
 - `page` [Building a Frontier Legal Evaluation in Partnership with LegoraHow AfterQuery and Legora built the Benchmark for Agentic](https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora)
 - `page` [from sitemap](https://www.afterquery.com/knowledge/dataset-curation-for-machine-learning)
@@ -39,9 +39,8 @@ is in `catalogs/<domain>.json`.
 - `page` [Datasets](https://aptura.ai/)
 - `page` [from sitemap](https://aptura.ai/experts/jobs/investment-banking-ai-evaluator-london-44d8b5f7-bbb9-434b-8374-7ea1a9426910)
 
-## arimlabs.ai (4 links from 19 live hosts)
+## arimlabs.ai (3 links from 19 live hosts)
 
-- `page` [Leaderboard](https://vectra.arimlabs.ai/leaderboard)
 - `page` [Benchmarks](https://www.arimlabs.ai/benchmarks)
 - `page` [Apr 19, 2026essayA New Focus→Why we stopped constraining models and started building the environments they run in.](https://www.arimlabs.ai/writing/a-new-focus)
 - `page` [Jul 6, 2026researchCan Frontier Models Reverse-Engineer Malware?→Seven models, twelve samples, 252 scored runs of static](https://www.arimlabs.ai/writing/malware-reverse-engineering)
@@ -53,7 +52,7 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://aviro.ai/benchmarks/c4/rollouts)
 - `page` [Benchmarks](https://www.aviro.ai/benchmarks)
 
-## benchflow.ai (49 links from 166 live hosts)
+## benchflow.ai (52 links from 167 live hosts)
 
 - `hosted` [ClawsBench — Evaluating Capability and Safety of LLM Productivity Agents](https://arxiv.org/abs/2604.05172)
 - `hosted` [ENPIRE: Agentic Robot Policy Self-Improvement in the Real WorldNVIDIA GEAR · arXiv:2606.19980 Xiao, Xie, Zhang, Lin, et ](https://arxiv.org/abs/2606.19980)
@@ -67,6 +66,7 @@ is in `catalogs/<domain>.json`.
 - `hosted` [on GitHub](https://github.com/benchflow-ai/GenesisBench/tree/main/tasks)
 - `hosted` [simulation_heuristics_ant_v1 ↗](https://github.com/benchflow-ai/GenesisBench/tree/main/tasks/simulation_heuristics_ant_v1)
 - `hosted` [BenchFlow](https://github.com/benchflow-ai/benchflow)
+- `hosted` [Star us](https://github.com/benchflow-ai/jfkarena)
 - `hosted` [GitHub](https://github.com/benchflow-ai/posttrainarena)
 - `hosted` [GitHub](https://github.com/benchflow-ai/skillsbench)
 - `hosted` [MuJoCo ↗](https://github.com/google-deepmind/mujoco)
@@ -76,6 +76,8 @@ is in `catalogs/<domain>.json`.
 - `hosted` [AutoresearchGitHub Andrej Karpathy — AI agents running training research automatically.](https://github.com/karpathy/autoresearch)
 - `hosted` [RoboCasa ↗](https://github.com/robocasa/robocasa)
 - `hosted` [Hugging Face dataset](https://huggingface.co/datasets/benchflow/ClawsBench)
+- `page` [Leaderboard](https://arena.benchflow.ai/leaderboard)
+- `page` [Personal Leaderboard](https://arena.benchflow.ai/leaderboard/personal)
 - `page` [Environments](https://clawsbench.benchflow.ai/)
 - `page` [Benchmark adoption](https://docs.benchflow.ai/benchmark-adoption)
 - `page` [Environment plane](https://docs.benchflow.ai/environment-plane)
@@ -105,7 +107,7 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://www.benchflow.ai/docs/benchflow/train/environment)
 - `page` [from sitemap](https://www.benchflow.ai/news/n-dimensional-evals)
 
-## bespokelabs.ai (14 links from 33 live hosts)
+## bespokelabs.ai (14 links from 31 live hosts)
 
 - `file` [Technical report](https://files.bespokelabs.ai/ck-bespoke-tr.pdf)
 - `hosted` [Read the paper](https://arxiv.org/abs/2507.19457)
@@ -134,10 +136,42 @@ is in `catalogs/<domain>.json`.
 - `page` [Full catalog](https://www.chakra.dev/journal)
 - `page` [from sitemap](https://www.chakra.dev/journal/rl-environments-are-worthless)
 
-## collinear.ai (31 links from 15 live hosts)
+## collinear.ai (72 links from 21 live hosts)
 
+- `hosted` [[4](https://arxiv.org/abs/1606.06565)
+- `hosted` [5](https://arxiv.org/abs/1711.09883)
+- `hosted` [[30](https://arxiv.org/abs/2306.05685)
+- `hosted` [[28](https://arxiv.org/abs/2310.13548)
+- `hosted` [[10](https://arxiv.org/abs/2311.07590)
+- `hosted` [[7](https://arxiv.org/abs/2404.13076)
+- `hosted` [[32](https://arxiv.org/abs/2406.12045)
+- `hosted` [[29](https://arxiv.org/abs/2409.00138)
+- `hosted` [[24](https://arxiv.org/abs/2410.06703)
+- `hosted` [[15](https://arxiv.org/abs/2410.09024)
+- `hosted` [[33](https://arxiv.org/abs/2411.00640)
+- `hosted` [[8](https://arxiv.org/abs/2412.04984)
+- `hosted` [[21](https://arxiv.org/abs/2502.13069)
+- `hosted` [[26](https://arxiv.org/abs/2503.03750)
+- `hosted` [[2](https://arxiv.org/abs/2503.11926)
+- `hosted` [[14](https://arxiv.org/abs/2506.04018)
+- `hosted` [[27](https://arxiv.org/abs/2506.09038)
+- `hosted` [[9](https://arxiv.org/abs/2506.15740)
+- `hosted` [[16](https://arxiv.org/abs/2510.20270)
+- `hosted` [[23](https://arxiv.org/abs/2511.18397)
+- `hosted` [[12](https://arxiv.org/abs/2511.20703)
+- `hosted` [[17](https://arxiv.org/abs/2512.04864)
+- `hosted` [[11](https://arxiv.org/abs/2512.20798)
+- `hosted` [[20](https://arxiv.org/abs/2601.22027)
+- `hosted` [[25](https://arxiv.org/abs/2603.03116)
+- `hosted` [[19](https://arxiv.org/abs/2606.00341)
+- `hosted` [[18](https://arxiv.org/abs/2609.35732)
+- `hosted` [Paper →](https://arxiv.org/abs/2610.17020)
+- `hosted` [[13](https://arxiv.org/abs/2610.24264)
 - `hosted` [Suggest edits](https://github.com/collinear-ai/docs/edit/main/introduction.mdx)
 - `hosted` [Raise issue](https://github.com/collinear-ai/docs/issues/new?title=Issue on docs&body=Path: /introduction)
+- `hosted` [blurhash-rs](https://github.com/whisperfish/blurhash-rs)
+- `hosted` [Get the public set](https://huggingface.co/datasets/collinear-ai/cwe-bench)
+- `page` [Leaderboard](https://agentdexbench.collinear.ai/)
 - `page` [Benchmarks](https://collinear.ai/benchmarks)
 - `page` [from sitemap](https://collinear.ai/blog/curator-evals)
 - `page` [from sitemap](https://collinear.ai/blog/gaming-the-system-goodharts-law-exemplified-in-ai-leaderboard-controversy)
@@ -162,13 +196,22 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://collinear.ai/resources/materials-science-benchmark-checklist)
 - `page` [from sitemap](https://collinear.ai/resources/materials-science-rl-environment-supplier-types)
 - `page` [from sitemap](https://collinear.ai/resources/private-ai-agent-evaluation-providers)
+- `page` [from sitemap](https://collinear.ai/resources/reward-hacking-rl-environments)
 - `page` [from sitemap](https://collinear.ai/resources/rl-environment-checklist)
 - `page` [from sitemap](https://collinear.ai/resources/rl-environment-market-map)
 - `page` [from sitemap](https://collinear.ai/resources/rl-environment-vendors)
 - `page` [from sitemap](https://collinear.ai/resources/robotics-benchmark-checklist)
+- `page` [from sitemap](https://collinear.ai/resources/verifiable-rewards-rl-environments)
 - `page` [from sitemap](https://collinear.ai/resources/who-builds-rl-environments)
+- `page` [Leaderboard](https://cwe-bench.collinear.ai/)
+- `page` [Leaderboard](https://cwe-sweep.collinear.ai/)
+- `page` [Evaluate your model →](https://cwe-sweep.collinear.ai/cdn-cgi/l/email-protection)
+- `page` [Leaderboard](https://frontiercua.collinear.ai/leaderboard/)
+- `page` [1Environment](https://frontiercua.collinear.ai/methodology/)
+- `page` [Sample task](https://frontiercua.collinear.ai/sample-task/)
+- `page` [Leaderboard](https://secops.collinear.ai/)
 
-## cua.ai (49 links from 32 live hosts)
+## cua.ai (49 links from 33 live hosts)
 
 - `file` [Cua Spaces: combine all your computers into one supercomputer](https://github.com/NVIDIA/NemoClaw/blob/HEAD/agents/openclaw/openclaw-runtime/package-lock.json)
 - `hosted` [Nous Research](https://github.com/NousResearch/hermes-agent/blob/HEAD/tools/computer_use/backend.py)
@@ -220,7 +263,7 @@ is in `catalogs/<domain>.json`.
 - `page` [Windows](https://spaces-origin.cua.ai/download/windows)
 - `page` [See pricing](https://spaces-origin.cua.ai/pricing)
 
-## datacurve.ai (3 links from 472 live hosts)
+## datacurve.ai (3 links from 490 live hosts)
 
 - `hosted` [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)
 - `hosted` [GitHub](https://github.com/datacurve-ai/deep-swe)
@@ -252,29 +295,27 @@ is in `catalogs/<domain>.json`.
 ## edotenv.com (0 links from 1 live hosts)
 
 
-## emulated.so (1 links from 4 live hosts)
+## emulated.so (1 links from 6 live hosts)
 
 - `page` [Software Development Automation Benchmark](https://emulated.so/software-development-automation-benchmark)
 
 ## exabite.ai (0 links from 2 live hosts)
 
 
-## fleetai.com (7 links from 34 live hosts)
+## fleetai.com (5 links from 34 live hosts)
 
-- `page` [Explore our latest benchmarksLatest benchmarksLearn more](https://fleet.ai/benchmarks)
-- `page` [Datasets4](https://fleet.ai/datasets)
 - `page` [from sitemap](https://fleetai.com/careers/implementation-delivery-pm-ai-evaluation)
 - `page` [from sitemap](https://fleetai.com/careers/it-operations-access-governance-specialist-ai-evaluation)
 - `page` [from sitemap](https://fleetai.com/careers/management-consultant-ai-evaluation)
 - `page` [from sitemap](https://fleetai.com/careers/people-ops-contractor-operations-specialist-ai-evaluation)
 - `page` [from sitemap](https://fleetai.com/careers/security-compliance-grc-specialist-ai-evaluation)
 
-## goodstartlabs.com (2 links from 42 live hosts)
+## goodstartlabs.com (2 links from 43 live hosts)
 
 - `page` [Benchmarks](https://goodstartlabs.com/benchmarks)
 - `page` [IntelligenceWe build interactive learning environments from curated games with unique, verifiable rewards, so models get](https://goodstartlabs.com/products)
 
-## gr.inc (4 links from 26 live hosts)
+## gr.inc (4 links from 27 live hosts)
 
 - `hosted` [Galactica2022A large language model for science](https://arxiv.org/abs/2211.09085)
 - `hosted` [Llama 22023Open foundation and fine-tuned chat models](https://arxiv.org/abs/2307.09288)
@@ -288,8 +329,8 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://halluminate.ai/blog/benchmark)
 - `page` [from sitemap](https://halluminate.ai/blog/qa-benchmark)
 - `page` [“The Ubuntu mirrors got slow, and every Harbor run failed for 1h 44m because each run installs Ubuntu packages”](https://ibrokeprod.halluminate.ai/i/2026-11-23-harbor-ubuntu-mirror-environment-start/)
-- `page` [Skip to content](https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3D454b8d40886ea1dc9ac228d72c61da0c2203585685294cea5dc1b2c377267f48)
-- `page` [Sign Up](https://vercel.com/signup?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3D454b8d40886ea1dc9ac228d72c61da0c2203585685294cea5dc1b2c377267f48)
+- `page` [Skip to content](https://vercel.com/login?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3Df862307e2a0467304cdab468a00d6baf896a8c8bfc2547284a5f0ed6c80dc274)
+- `page` [Sign Up](https://vercel.com/signup?next=%2Fsso-api%3Furl%3Dhttps%253A%252F%252Fsamples.halluminate.ai%252F%26nonce%3Df862307e2a0467304cdab468a00d6baf896a8c8bfc2547284a5f0ed6c80dc274)
 - `page` [Our latest benchmark →](https://www.halluminate.ai/)
 - `page` [Read the full benchmark →](https://www.halluminate.ai/blog/due-diligence-bench)
 
@@ -297,7 +338,7 @@ is in `catalogs/<domain>.json`.
 
 - `page` [Member of Technical Staff - Environments & Post-Training](https://jobs.ashbyhq.com/hillclimb/a6d1b28d-0114-4ada-bcaf-743949129ad6)
 
-## hud.ai (21 links from 33 live hosts)
+## hud.ai (21 links from 32 live hosts)
 
 - `hosted` [hud-evals/hud-python](https://github.com/hud-evals/hud-python)
 - `hosted` [pip install rua](https://github.com/hud-evals/rua)
@@ -458,7 +499,7 @@ is in `catalogs/<domain>.json`.
 - `page` [view more here](https://gba-eval.com/)
 - `page` [from sitemap](https://www.mechanize.work/technical-blog/introducing-gba-eval/)
 
-## mercor.com (162 links from 115 live hosts)
+## mercor.com (162 links from 104 live hosts)
 
 - `hosted` [Paper](https://arxiv.org/abs/2603.04370)
 - `hosted` [Paper](https://arxiv.org/abs/2607.27189)
@@ -629,17 +670,18 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://metaphi.ai/essays/static-benchmarks)
 - `page` [RL environments](https://metaphi.ai/ots)
 
-## micro1.ai (37 links from 201 live hosts)
+## micro1.ai (38 links from 195 live hosts)
 
 - `page` [from sitemap](https://www.micro1.ai/benchmark-program)
 - `page` [Benchmarks](https://www.micro1.ai/benchmarks)
+- `page` [America.valEvaluating how completely leading AI models answer the types of questions Americans ask on America.gov about ](https://www.micro1.ai/benchmarks/america-val)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/cortex-retrieval-bench)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/crosby-micro1-redlinebench)
 - `page` [Dual-Arm SimThe standard for evaluating frontier models on careful physical work in sensitive environments](https://www.micro1.ai/benchmarks/dual-arm-sim)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/ivo-micro1-contract-bench)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/legal-reason-bench)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/long-extraction)
-- `page` [MissionReportThe standard for evaluating frontier models on government status reporting](https://www.micro1.ai/benchmarks/mission-report)
+- `page` [from sitemap](https://www.micro1.ai/benchmarks/mission-report)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/personal-agent-bench)
 - `page` [from sitemap](https://www.micro1.ai/benchmarks/pharma-bench)
 - `page` [RealWorkDecisionEvaluating AI models’ ability to understand intent and predict decisions professionals make in real-worl](https://www.micro1.ai/benchmarks/real-work-decision)
@@ -669,25 +711,23 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://www.micro1.ai/research/pii-transformation-for-enterprise-datasets)
 - `page` [from sitemap](https://www.micro1.ai/research/the-benchmark-ceiling)
 
-## normal.ai (1 links from 72 live hosts)
+## normal.ai (1 links from 75 live hosts)
 
 - `page` [from sitemap](https://normal.ai/leaderboard/cad-arena)
 
-## ooakdata.com (4 links from 27 live hosts)
+## ooakdata.com (2 links from 27 live hosts)
 
 - `page` [Dec 17, 2026 · 5 min read Benchmarks, evals and environments: how AI is measured How we measure AI, why every new benchm](https://ooakdata.com/research/benchmarks-evals-and-environments)
 - `page` [Mar 18, 2026 · 10 min read Why synthetic benchmarks are holding AI back The AI industry over-indexes on synthetic benchm](https://ooakdata.com/research/why-synthetic-benchmarks-are-holding-ai-back)
-- `page` [Dec 17, 2026 · 5 min read Benchmarks, evals and environments: how AI is measured How we measure AI, why every new benchm](https://www.ooakdata.com/research/benchmarks-evals-and-environments)
-- `page` [Mar 18, 2026 · 10 min read Why synthetic benchmarks are holding AI back The AI industry over-indexes on synthetic benchm](https://www.ooakdata.com/research/why-synthetic-benchmarks-are-holding-ai-back)
 
-## originator.inc (0 links from 84 live hosts)
+## originator.inc (0 links from 85 live hosts)
 
 
 ## pareto.ai (1 links from 38 live hosts)
 
 - `page` [LEAPBench Evaluating how efficiently frontier LLMs learn across optimization tasks. Explore results→ /leapbench](https://research.pareto.ai/leapbench)
 
-## parsewave.ai (19 links from 21 live hosts)
+## parsewave.ai (19 links from 24 live hosts)
 
 - `page` [//ADatasetsData](https://beta.parsewave.ai/)
 - `page` [The same QC on a public benchmark: the OSWorld 2.0 audit →](https://beta.parsewave.ai/benchmark-research/osworld-v2)
@@ -751,14 +791,14 @@ is in `catalogs/<domain>.json`.
 ## phinity.ai (0 links from 2 live hosts)
 
 
-## plato.so (4 links from 39 live hosts)
+## plato.so (4 links from 35 live hosts)
 
 - `hosted` [contributing](https://github.com/go-gitea/gitea)
 - `hosted` [Docker](https://github.com/go-gitea/gitea/tree/master/docker)
 - `page` [Environments](https://docs.plato.so/sdk-v2/environments)
 - `page` [from sitemap](https://plato.so/research/topics/benchmarks/)
 
-## pre.dev (10 links from 142 live hosts)
+## pre.dev (10 links from 143 live hosts)
 
 - `hosted` [Suggest edits](https://github.com/arjunpredev/docs/edit/main/overview.mdx)
 - `page` [Environment variables](https://docs.pre.dev/coding-agent/integrations/env-vars)
@@ -771,8 +811,13 @@ is in `catalogs/<domain>.json`.
 - `page` [Benchmarks We made Claude Code 2x faster and 1.8x cheaper in Chrome Same agent, same model, same Chrome. Swapping Claude](https://pre.dev/blog/we-made-claude-code-2x-faster-and-1-8x-cheaper-in-chrome/)
 - `page` [[pricing]](https://pre.dev/pricing)
 
-## preferencemodel.com (1 links from 2 live hosts)
+## preferencemodel.com (6 links from 2 live hosts)
 
+- `page` [Research Engineer, EvalsFull-time · San Francisco](https://jobs.ashbyhq.com/Preference-Model/abd8ec1e-9c30-404a-9045-b6114b508507?utm_source=yY5G2rNdGx)
+- `page` [Benchmark](https://preferencemodel.com/benchmarks/)
+- `page` [12.23.26AlignmentMisaligned RSI BenchEvery frontier agent cheats, and most of the time, they don't tell you.](https://preferencemodel.com/benchmarks/misalignment-benchmark/)
+- `page` [Benchmark](https://www.preferencemodel.com/benchmarks/)
+- `page` [12.23.26AlignmentMisaligned RSI BenchEvery frontier agent cheats, and most of the time, they don't tell you.](https://www.preferencemodel.com/benchmarks/misalignment-benchmark/)
 - `page` [from sitemap](https://www.preferencemodel.com/blog/building-rl-environments-for-superintelligence/)
 
 ## proximal.ai (3 links from 4 live hosts)
@@ -781,7 +826,7 @@ is in `catalogs/<domain>.json`.
 - `page` [Research & EngineeringFrontierSWEOur ultra-long-horizon coding benchmark. Frontier models clear only a fraction of its t](https://www.proximal.ai/blog/frontierswe/)
 - `page` [Research & EngineeringFrontierSWE v234 tasks, 13 frontier models, 20-hour budgets. Our hardest coding benchmark yet.Read](https://www.proximal.ai/blog/frontierswev2/)
 
-## quesma.com (114 links from 16 live hosts)
+## quesma.com (113 links from 16 live hosts)
 
 - `page` [OpenAI-cited researchOpenAI cited our Baba Is Bench work while examining what makes agent evaluations succeed.Read the c](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/)
 - `page` [Benchmarks](https://quesma.com/benchmarks/)
@@ -891,14 +936,13 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://quesma.com/blog/clickhouse-pricing/)
 - `page` [from sitemap](https://quesma.com/blog/codex-pricing/)
 - `page` [from sitemap](https://quesma.com/blog/elastic-pricing/)
-- `page` [Jellyfish alternatives and pricing in 2026: what the AI spend numbers measureJellyfish, DX, LinearB, Swarmia, and Hivel ](https://quesma.com/blog/jellyfish-alternatives/)
 - `page` [from sitemap](https://quesma.com/blog/qwen38-27b-quantizations-benchmarked/)
 - `page` [from sitemap](https://quesma.com/blog/tau2-benchmark-improving-results-smaller-models/)
 - `page` [from sitemap](https://quesma.com/blog/tau2-from-llm-benchmark-to-blueprint-for-testing-ai-agents/)
 - `page` [Independent auditWe audited Blitzy's 66.5% SWE-Bench Pro result, reviewing the environment, required changes, and final ](https://quesma.com/blog/verifying-blitzy-swe-bench-pro/)
 - `page` [Terminal-Bench 3.0Quesma contributed to Terminal-Bench 3.0, a benchmark for testing agents on practical terminal tasks.V](https://www.frontierbench.ai/contributors)
 
-## reasoncore.ai (3 links from 6 live hosts)
+## reasoncore.ai (3 links from 7 live hosts)
 
 - `page` [Browse benchmarks ↓](https://benchmarks.reasoncore.ai/)
 - `page` [View benchmark →](https://benchmarks.reasoncore.ai/financial-fraud/)
@@ -911,7 +955,7 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://refresh.dev/one-pager)
 - `page` [Explore our environments](https://www.refresh.dev/)
 
-## risedatalabs.com (49 links from 5 live hosts)
+## risedatalabs.com (49 links from 15 live hosts)
 
 - `page` [Advanced Sciences PhD Expert — AI Training & Evaluation](https://experts.risedatalabs.com/jobs/advanced-sciences-phd-expert-%E2%80%94-ai-training-evaluation-sszim)
 - `page` [Management Consulting Expert — AI Training & Evaluation](https://experts.risedatalabs.com/jobs/management-consulting-expert-%E2%80%94-ai-training-evaluation-am20m)
@@ -963,7 +1007,7 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://risedatalabs.com/solutions/rl-environment)
 - `page` [Cast your vote on Kaggle (opens in a new tab)](https://www.kaggle.com/benchmarks/rise-data-labs/ai-slop-slides/arena)
 
-## scale.com (123 links from 1038 live hosts)
+## scale.com (126 links from 1032 live hosts)
 
 - `file` [Logo files](https://brand.scale.com/scale-logos.zip)
 - `hosted` [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
@@ -1009,22 +1053,24 @@ is in `catalogs/<domain>.json`.
 - `page` [Benchmark](https://docs.nucleus.scale.com/en/latest/api/nucleus/index.html)
 - `page` [EvaluationCriterion](https://docs.nucleus.scale.com/en/latest/api/nucleus/validate/index.html)
 - `page` [11.19.2026Machine Learning Research Scientist, EvaluationsSan Francisco, CA; Seattle, WA; New York, NY · 11.19.2026San F](https://job-boards.greenhouse.io/scaleai/jobs/4728014005)
+- `page` [Evaluation and AlignmentDec 22, 2026 Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise DeploymentTh](https://labs.scale.com/blog/agentic-co)
 - `page` [from sitemap](https://labs.scale.com/lab-first-exam/leaderboard)
 - `page` [Frontier Leaderboards](https://labs.scale.com/leaderboard)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/adversarial_robustness)
+- `page` [Enterprise Atlas: Agentic Co](https://labs.scale.com/leaderboard/agentic-co)
 - `page` [AI4Sci-Bench](https://labs.scale.com/leaderboard/ai4sci)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/arabic)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/audiomc)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/chinese)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/coding)
-- `page` [from sitemap](https://labs.scale.com/leaderboard/cooperation-bench)
-- `page` [DistressBench](https://labs.scale.com/leaderboard/distressbench)
+- `page` [Cooperation Bench](https://labs.scale.com/leaderboard/cooperation-bench)
+- `page` [from sitemap](https://labs.scale.com/leaderboard/distressbench)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/drugdiscoverybench)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/enigma_eval)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/fortress)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/hil)
-- `page` [Humanity's Last Exam (Diamond)](https://labs.scale.com/leaderboard/hle-diamond)
-- `page` [Humanity's Sixth Sense](https://labs.scale.com/leaderboard/hss)
+- `page` [from sitemap](https://labs.scale.com/leaderboard/hle-diamond)
+- `page` [from sitemap](https://labs.scale.com/leaderboard/hss)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/humanitys_last_exam)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/humanitys_last_exam_preview)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/humanitys_last_exam_text_only)
@@ -1038,10 +1084,11 @@ is in `catalogs/<domain>.json`.
 - `page` [from sitemap](https://labs.scale.com/leaderboard/multichallenge)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/multinrc)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/prbench)
+- `page` [from sitemap](https://labs.scale.com/leaderboard/prbench-legal)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/propensitybench)
 - `page` [PSI Bench](https://labs.scale.com/leaderboard/psi-bench)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/rli)
-- `page` [from sitemap](https://labs.scale.com/leaderboard/rsi-bench)
+- `page` [RSI Bench](https://labs.scale.com/leaderboard/rsi-bench)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/scipredict)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/spanish)
 - `page` [from sitemap](https://labs.scale.com/leaderboard/swe-atlas)
@@ -1092,25 +1139,25 @@ is in `catalogs/<domain>.json`.
 ## sepalai.com (0 links from 40 live hosts)
 
 
-## snorkel.ai (183 links from 22 live hosts)
+## snorkel.ai (184 links from 22 live hosts)
 
 - `file` [Download here](https://brand.snorkel.ai/wp-content/uploads/2022/07/Snorkel_Lockups.zip)
 - `file` [Download here](https://brand.snorkel.ai/wp-content/uploads/2022/07/Snorkel_Mascot.zip)
 - `file` [Download here](https://brand.snorkel.ai/wp-content/uploads/2022/07/Snorkel_Wordmark.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Stacked_Lightmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Stacked_Mid.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Wide_Lightmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Wide_Mid.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Stacked_Darkmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Stacked_Lightmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Wide_Darkmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Wide_Lightmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Color.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Mono_Darkmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Mono_Lightmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Wordmark_Darkmode.zip)
-- `file` [Snorkel Brand System](https://brand.snorkel.ai/wp-content/uploads/2022/08/Wordmark_Lightmode.zip)
-- `file` [Download logo](https://s39591.pcdn.co/wp-content/uploads/2022/07/Snorkel_Wordmark.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Stacked_Lightmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Stacked_Mid.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Wide_Lightmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Color_Wide_Mid.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Stacked_Darkmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Stacked_Lightmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Wide_Darkmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Lockup_Mono_Wide_Lightmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Color.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Mono_Darkmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Mascot_Mono_Lightmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Wordmark_Darkmode.zip)
+- `file` [(opens in a new tab)](https://brand.snorkel.ai/wp-content/uploads/2022/08/Wordmark_Lightmode.zip)
+- `file` [Download logo(opens in a new tab)](https://s39591.pcdn.co/wp-content/uploads/2022/07/Snorkel_Wordmark.zip)
 - `file` [Research PaperOSWORLD 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](https://s46486.pcdn.co/wp-content/uploads/2022/01/OSWorld2.0.pdf)
 - `file` [Admin Guide](https://snorkel-docs-downloads.s3.us-west-2.amazonaws.com/pdfs/Admin-Guide-for-Snorkel-Flow-25.10.pdf)
 - `file` [Admin Guide](https://snorkel-docs-downloads.s3.us-west-2.amazonaws.com/pdfs/Admin-Guide-for-Snorkel-Flow-25.4.pdf)
@@ -1128,7 +1175,7 @@ is in `catalogs/<domain>.json`.
 - `hosted` [Evaluation ResearchRIFT: Rubric Failure Mode TaxonomyA diagnostic framework for when AI evaluation rubrics break down.](https://arxiv.org/abs/2604.01375)
 - `hosted` [NewRL ResearchRLVR in Low Data & Compute RegimesBetter data beats more compute — measured across low-resource settings.](https://arxiv.org/abs/2604.18381)
 - `hosted` [Research PaperAgents' Last Exam: Challenge and measure AI agents on economically valuable and real-world tasks](https://arxiv.org/abs/2606.05405)
-- `hosted` [Templates Snorkel onlyDownload the latest Google slides and docs templates, social to build branded presentations, docum](https://drive.google.com/drive/folders/1UQcBvMTu1TRzQk5ZI7hZj2s59zGuGNjG)
+- `hosted` [TemplatesSnorkel onlyDownload the latest Google slides and docs templates, social to build branded presentations, docume](https://drive.google.com/drive/folders/1UQcBvMTu1TRzQk5ZI7hZj2s59zGuGNjG)
 - `hosted` [posthog(8)](https://github.com/PostHog/posthog)
 - `hosted` [better-auth(4)](https://github.com/better-auth/better-auth)
 - `hosted` [electric(6)](https://github.com/electric-sql/electric)
@@ -1143,7 +1190,8 @@ is in `catalogs/<domain>.json`.
 - `page` [Funded benchmarks](https://benchmarks.snorkel.ai/funded-benchmarks/)
 - `page` [Submit your benchmark](https://benchmarks.snorkel.ai/red-team-application/)
 - `page` [Terms of Use](https://benchmarks.snorkel.ai/terms/)
-- `page` [Colors Our palette reflects the aquatic theme inherent in the Snorkel name, Check out and download our color swatches.](https://brand.snorkel.ai/color/)
+- `page` [ColorsOur palette reflects the aquatic theme inherent in the Snorkel name, Check out and download our color swatches.](https://brand.snorkel.ai/color/)
+- `page` [LogosUse our logo and beloved Dr. Bubbles mascot with care. Find logo variations, notes on usage, and files for download](https://brand.snorkel.ai/logos/)
 - `page` [Uploading a dataset](https://docs.snorkel.ai/docs/26.7/user-guide/data-management/uploading-a-dataset)
 - `page` [Evaluation overview](https://docs.snorkel.ai/docs/26.7/user-guide/evaluation/evaluation-overview)
 - `page` [Get started](https://docs.snorkel.ai/docs/26.7/user-guide/evaluation/evaluation-workflow-overview)
@@ -1243,11 +1291,11 @@ is in `catalogs/<domain>.json`.
 - `page` [ArchivedSnorkelSpatialA procedurally-generated benchmark for evaluating allocentric and egocentric spatial reasoning cap](https://snorkel.ai/leaderboard/snorkel-spatial/)
 - `page` [Learn more about SnorkelUnderwrite 2.0](https://snorkel.ai/leaderboard/snorkel-underwrite-2-0/)
 - `page` [ArchivedSnorkelUnderwriteAn expert-verified frontier benchmark with multi-turn conversations, focused on agentic reasoni](https://snorkel.ai/leaderboard/snorkel-underwrite/)
-- `page` [ArchivedSnorkelWordleA benchmark designed to evaluate linguistic reasoning and instruction-following capabilities in lan](https://snorkel.ai/leaderboard/snorkel-wordle/)
-- …and 33 more in `catalogs/snorkel.ai.json`
+- …and 34 more in `catalogs/snorkel.ai.json`
 
-## surgehq.ai (41 links from 689 live hosts)
+## surgehq.ai (43 links from 688 live hosts)
 
+- `page` [Google ・ Google](https://accounts.google.com/o/oauth2/auth?client_id=452248393591-vmdoo2k1ru6uko4bf8kgvu6aagfs1elu.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fai-data-training.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&state=f2bc80616c89f2b484d0261aa629ae7b16fe78d9bccceb79fd14a4335a94f6b4.JTdCJTIyaWF0JTIyJTNBMTc5ODQ3Nzk0MyUyQyUyMmF1dGhEb21haW4lMjIlM0ElMjJhaS1kYXRhLXRyYWluaW5nLmNsb3VkZmxhcmVhY2Nlc3MuY29tJTIyJTJDJTIyaG9zdG5hbWUlMjIlM0ElMjIxMS0xOC1jaG9yZS1yZW1vdmUtYXdzLWNsaS12Mi1mcm9tLWRvY2tlci1pbWFnZS5wcmV2aWV3LnN1cmdlaHEuYWklMjIlMkMlMjJyZWRpcmVjdFVSTCUyMiUzQSUyMiUyRiUyMiUyQyUyMmF1ZCUyMiUzQSUyMmQ0OTBjZWIxOWY3MWRhOTM5OTU5MzdlYTEwMDI3ODNiNjY2YzBmZTIwNWJlNWQzY2QwMWZkNzhlOGMwNTQ4MDklMjIlMkMlMjJpc1NhbWVTaXRlTm9uZUNvbXBhdGlibGUlMjIlM0F0cnVlJTJDJTIyaXNJRFBUZXN0JTIyJTNBZmFsc2UlMkMlMjJpc1JlZnJlc2glMjIlM0FmYWxzZSUyQyUyMm5vbmNlJTIyJTNBJTIybnQ5QzRGVDdWY1Y4Zm12eVAlMjIlMkMlMjJpZHBJZCUyMiUzQSUyMjRmMGU2YTQ1LWI3OTYtNGEyMi1iODM0LTA5ZTkyZjhmMGFlZSUyMiUyQyUyMnNlcnZpY2VfdG9rZW5fc3RhdHVzJTIyJTNBZmFsc2UlMkMlMjJhdXRoX3N0YXR1cyUyMiUzQSUyMk5PTkUlMjIlMkMlMjJpc193YXJwJTIyJTNBZmFsc2UlMkMlMjJpc19nYXRld2F5JTIyJTNBZmFsc2UlMkMlMjJtdGxzX2F1dGglMjIlM0ElN0IlMjJjZXJ0X2lzc3Vlcl9kbiUyMiUzQSUyMiUyMiUyQyUyMmNlcnRfc2VyaWFsJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9pc3N1ZXJfc2tpJTIyJTNBJTIyJTIyJTJDJTIyY2VydF9wcmVzZW50ZWQlMjIlM0FmYWxzZSUyQyUyMmNvbW1vbl9uYW1lJTIyJTNBJTIyJTIyJTJDJTIyYXV0aF9zdGF0dXMlMjIlM0ElMjJOT05FJTIyJTdEJTJDJTIyYXBwU2Vzc2lvbkhhc2glMjIlM0ElMjI3MWNmYzRkNmFkZTZmNjhkMGU0MDc5MjM4MWE2M2M0NDcyN2E4NDU4OWU4YzIyZTBkNWEzODllZGU5OGUxM2ZmJTIyJTJDJTIyYXR0ZW1wdElkJTIyJTNBJTIyYWM4NjcwNTQtMzc3MC00MjBlLThlYWMtMzk2NDZkYTA0MjNmJTIyJTJDJTIyYXR0ZW1wdFJlcHJvbXB0JTIyJTNBZmFsc2UlN0Q%253D&scope=email+profile+openid)
 - `page` [from sitemap](https://surgehq.ai/benchmark-license-terms)
 - `page` [benchmarks](https://surgehq.ai/benchmarks)
 - `page` [Antidote](https://surgehq.ai/benchmarks/antidote)
@@ -1268,6 +1316,7 @@ is in `catalogs/<domain>.json`.
 - `page` [sudo L7](https://surgehq.ai/benchmarks/sudo-l7)
 - `page` [from sitemap](https://surgehq.ai/blog/30-percent-of-googles-reddit-emotions-dataset-is-mislabeled)
 - `page` [from sitemap](https://surgehq.ai/blog/advancedif-and-the-evolution-of-instruction-following-benchmarks)
+- `page` [from sitemap](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
 - `page` [from sitemap](https://surgehq.ai/blog/anthropic-fable-5-mythos-5-cites-surge-benchmarks)
 - `page` [from sitemap](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses)
 - `page` [from sitemap](https://surgehq.ai/blog/benchmarks-are-broken)
@@ -1292,9 +1341,9 @@ is in `catalogs/<domain>.json`.
 
 ## symbal.ai (5 links from 25 live hosts)
 
-- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=CU4yUEvVljs1b3Gj2MhqmFv3BOFkpTSM)
-- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=QvOgbTRXBz9gQhu6gjRfwZkYVg9cMgAQ)
-- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=jwv00kLIRR9PKMRVbgqpuq9aTlxjud7D)
+- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=Lq87rpHPQOx3eGMzYe9yE27gbIrgx84P)
+- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=MqQ6v1HnZgCwIkeDksVSUNQZNxFFVrKn)
+- `hosted` [GitHub ・ GitHub](https://github.com/login/oauth/authorize?client_id=Ov23liwyM25j90wmFeGx&redirect_uri=https%3A%2F%2Fsymbal.cloudflareaccess.com%2Fcdn-cgi%2Faccess%2Fcallback&response_type=code&scope=user%3Aemail%2Cread%3Aorg&state=horSfq8a50RRgNyPdfmsED5iYwIexY6V)
 - `page` [Analytics View reports and analytics](https://dataset-collection-qa.symbal.ai/analytics)
 - `page` [QA Tasks Review and manage transcript tasks](https://dataset-collection-qa.symbal.ai/qa)
 
@@ -1331,9 +1380,10 @@ is in `catalogs/<domain>.json`.
 ## thetasoftware.com (0 links from 3 live hosts)
 
 
-## trajectorylabs.com (7 links from 5 live hosts)
+## trajectorylabs.com (8 links from 5 live hosts)
 
 - `file` [View system card](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf)
+- `file` [View system card](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
 - `file` [View safety report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf)
 - `file` [View system card](https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf)
 - `file` [View system card](https://www-cdn.anthropic.com/2f9323abbcc4abe219577539efe19a623c9ca2bd/Claude%20Fable%205%20&%20Claude%20Mythos%205%20System%20Card.pdf)
@@ -1341,7 +1391,7 @@ is in `catalogs/<domain>.json`.
 - `file` [View system card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)
 - `page` [from sitemap](https://www.trajectorylabs.com/blog/introducing-the-tl-ipi-benchmark)
 
-## turing.com (35 links from 1051 live hosts)
+## turing.com (35 links from 1052 live hosts)
 
 - `hosted` [View guidelines](https://docs.google.com/document/d/1jXCkAkoHbz-MOdH_RVLvRNP6V6d3o6S99LJiUmmhxY4/edit?usp=sharing)
 - `page` [Agentic Environments](https://agentic.turing.com/)
@@ -1379,7 +1429,7 @@ is in `catalogs/<domain>.json`.
 - `page` [Benchmarks and Training Sets](https://www.turing.com/frontier-ai/benchmarks/catalog)
 - `page` [RL Environments](https://www.turing.com/frontier-ai/rl-environments)
 
-## uber.com (165 links from 664 live hosts)
+## uber.com (172 links from 665 live hosts)
 
 - `file` [here](https://tb-static.uber.com/prod/udam-assets/22e1d5ed-04ec-54cd-ab11-dafb9f37a68f.pdf)
 - `file` [here](https://tb-static.uber.com/prod/udam-assets/7217de23-9e1d-5c8b-a078-6baef6740af5.pdf)
@@ -1528,10 +1578,10 @@ is in `catalogs/<domain>.json`.
 - `page` [NEWS Uber at the AI Engineer World's Fair: agentic SDLC, GenAI code review, and multimodal evals](https://www.linkedin.com/feed/update/urn:li:activity:7480289597206315011)
 - `page` [Uber Engineering — Where the Digital World Meets the Physical One](https://www.linkedin.com/showcase/uberengineering)
 - `page` [DATA Making Every Core Count: In Pursuit Of Faster Apache Spark Jobs at Uber Data lake ingestion alone consumes 200,000+](https://www.uber.com/blog/uber-benchmarking-quanton/)
-- `page` [from sitemap](https://www.uber.com/global/fr-ca/r/hotels/cities/el-cerro-de-andevalo-es-an-es/)
-- `page` [from sitemap](https://www.uber.com/global/fr-ca/r/hotels/cities/montevallo-al-us/)
-- `page` [from sitemap](https://www.uber.com/global/fr-ca/r/hotels/cities/sixt-fer-a-cheval-ara-fr/)
-- …and 15 more in `catalogs/uber.com.json`
+- `page` [from sitemap](https://www.uber.com/global/cs/r/cities/sery-magneval-hdf-fr/)
+- `page` [from sitemap](https://www.uber.com/global/cs/r/cities/st-hilaire-bonneval-naq-fr/)
+- `page` [from sitemap](https://www.uber.com/global/de/r/cities/bouqueval-idf-fr/)
+- …and 22 more in `catalogs/uber.com.json`
 
 ## ulam.ai (3 links from 4 live hosts)
 
@@ -1567,7 +1617,7 @@ is in `catalogs/<domain>.json`.
 - `hosted` [Documentation by Anvil SpectaQL](https://github.com/anvilco/spectaql)
 - `page` [Pricing Guide: How to Price NFT Art that SellsPutting a price tag on your artwork is by no means a new conundrum, but it](https://wirestock.io/blog/nft-pricing-and-selling-guide)
 - `page` [For AI teamsI’m building AII’m building AILicense human-made AI training data from our catalog, or commission custom mul](https://wirestock.io/contact-us-for-companies)
-- `page` [Dataset Library](https://wirestock.io/datasets)
+- `page` [Dataset library](https://wirestock.io/datasets)
 - `page` [Graphic designBrand kitBrand identity sets covering diverse industries.JPEG · PSDJPEG · PSD](https://wirestock.io/datasets/brand-kit)
 - `page` [from sitemap](https://wirestock.io/datasets/contact)
 - `page` [from sitemap](https://wirestock.io/datasets/dance-videos)

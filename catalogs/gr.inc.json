@@ -1,6 +1,6 @@
 {
  "domain": "gr.inc",
- "live_hosts": 26,
+ "live_hosts": 27,
  "pages": [
   {
    "host": "api.gr.inc",
@@ -24,6 +24,13 @@
   {
    "host": "eval-dash.gr.inc",
    "status": "no response"
+  },
+  {
+   "host": "foundry.gr.inc",
+   "status": "ok",
+   "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253Fcred_ref%253Dtrue&dsh=S1761689519%3A1798478269633912&client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&code_challenge=6gnJSxfXBfOhx6tSXgPkj4m28XaH4NdyQBaAyp2J30k&code_challenge_method=S256&o2v=2&redirect_uri=https%3A%2F%2Fiap.googleapis.com%2Fv1%2Foauth%2FclientIds%2F369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%3AhandleRedirect&response_type=code&scope=openid+email&service=lso&state=AaofWDEEHvTghC93jnJsmagejvBpkLHi8P9uEBOlRq1amphliYX53J7op2BdErNdvJ70YRwpSAdCb7Asp82T7ZCh4yIasrx39QUQ4-907VKVrB98QAwf1TVeHdWj7tO73g8a-tpVtcIXyH8JlC-Hs7nhL_6JVSWROwo9dkhS5bp_SUEyGBULUZ5u2Pj7G5odeq26zrp2mXWi0i9RqSJvpSRPXdLkq6x8sz-VFkjRbigZ6XUMjTazFexibsy7EuntkqUfs-f8DO6vYrbh1rsT_Pjq-zkUP65vPTqZDCOjyrbc8H5UvCYPiTl4DxFbLphcYUg4-8Kvgwmzup7ZmJvL7cooWbrZDhfwJGIbTvXx47L2OTgP8ikOZyHaRTXM7vnTGSsdC5suLHa5-LaAAlZQlOFfChNc7vYXiybYpP0MtB_KT-o6VVPj_GHr81EBSrVjxUyrRUcnqgkwF34uw8rAC4X7wcvftJzNkpOco13ohDx4C8LNNmbjWW2qD0WW_4R_Vig_NwPdzX5S87F2G9GcH9KinpHvZj1qPy8cHZqyg9LdlMD8MPVblnCEfZbJP21uJJ9b5D8mj2r7DYDFRjSUJHA5EMnsv_DbH8rP8YOv7TN2gRmhT8fYTBN-4LIozTjBLG8xYjRZ_qaLJGIE6iv-uyvJjLFOIrIKT79MyM-9hPPTu3Ltw49E2COiIhIVgH1p_UdJds6tfnRE1Fk8ITdlEKopd3S54CGgfChblBkICNPAGpfm2fxfptXySAk1MS2EqSWh3k-1o4iNRSgVfRssd10ri1FqejiiGFEQmKYFq4XIFnQcdtychH1NF8Q-EhgB0TF7rFreIAv8FkBFyATlAd8rBy6ZcVhN0lkkBvfAowpuJeD13fIceI5EVjjmfygUD_2JLwWq2atChF4xpumPzcrVWs81iKTy7aKnzEvslRZ2lOn1ZaOXVZ0VNzD4QDlJPcpjLv9vJmvvlk0eTdv5CgmsaIHMvePNrCZKfBA_qNhk9IPrpvAS5y4NET2k2PaWV5_Rx3XMxX1tph2k4bR_zXI5XJQe3t9CxBMT3Fbbtkr_VAdCzSYfExTIqBn2JWRDHqIYToKyZXgFTfX4qU2itNRcQ35wLfURdRyBM65BH48e&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMvxi8Pe6ZsjjcEGTSZwcrCNRMMHKl556ykyQKRKsi675cPoVMNx0K-KU8EXhej-a5KLaDHtGCHuh-hIIhOU97IFNOTbpYROQaPhjyMsawCzs0w-rAKS5aQu00dGfURw7uL6orLgqZrOCDRl6pHn1HIRHL9ftQvNcm4hfKHM4yWhKlmtmqdxK0pIVECpuOO_K9X18LknoDTGqVnkrU-GQ9XDhuZrNhXt72NIQjVxAwoX5C56y1OTyw1_nNTArs0CdVRkclHrd7qOofnewAF9ZqfP1IUe6sj4nIwMpq-ASIvSHsAxUNWGkaQRUOFkscLbMa2BDkRuDqvaKevdM62ftyvZcQO6Soz84qnU6r0eet3bwC8R9KuuCFtv5n4VTnTEF0S6xl75pMYrrsyIqCvJfXmDswcIbe9UWTUhrA4OjHWrPzWhM6YZr7b4bLzQeA8fEDBDQ_7cFAlxYVzkDJDQTxrGgQPXw%26flowName%3DGeneralOAuthFlow%26as%3DS1761689519%253A1798478269633912%26client_id%3D369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fiap.googleapis.com&rart=ANgoxcdpK4amp3qJXtGQPvQbcGcQdm1loxsU_-tEkTQsXTp1nSc00Fz4xrTuxD1nWhGt93PSaeg8qFe7fm_Mp1O8JSYUUBl2spB6KFBcqUsl7nRAsuC6VcA",
+   "title": "Sign in - Google Accounts",
+   "links": []
   },
   {
    "host": "gr.inc",

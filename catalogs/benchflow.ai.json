@@ -1,6 +1,6 @@
 {
  "domain": "benchflow.ai",
- "live_hosts": 166,
+ "live_hosts": 167,
  "pages": [
   {
    "host": "amberber-671ee842.preview.benchflow.ai",
@@ -24,6 +24,29 @@
   },
   {
    "host": "arena.benchflow.ai",
+   "status": "ok",
+   "url": "https://arena.benchflow.ai/battle",
+   "title": "JFK Arena",
+   "links": [
+    {
+     "url": "https://arena.benchflow.ai/leaderboard",
+     "kind": "page",
+     "text": "Leaderboard"
+    },
+    {
+     "url": "https://arena.benchflow.ai/leaderboard/personal",
+     "kind": "page",
+     "text": "Personal Leaderboard"
+    },
+    {
+     "url": "https://github.com/benchflow-ai/jfkarena",
+     "kind": "hosted",
+     "text": "Star us"
+    }
+   ]
+  },
+  {
+   "host": "benchchat.benchflow.ai",
    "status": "no response"
   },
   {

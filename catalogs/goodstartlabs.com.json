@@ -1,6 +1,6 @@
 {
  "domain": "goodstartlabs.com",
- "live_hosts": 42,
+ "live_hosts": 43,
  "pages": [
   {
    "host": "apply.goodstartlabs.com",
@@ -184,6 +184,10 @@
   },
   {
    "host": "tournament.goodstartlabs.com",
+   "status": "no response"
+  },
+  {
+   "host": "trials-hub.goodstartlabs.com",
    "status": "no response"
   },
   {

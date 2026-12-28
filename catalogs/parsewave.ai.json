@@ -1,6 +1,6 @@
 {
  "domain": "parsewave.ai",
- "live_hosts": 21,
+ "live_hosts": 24,
  "pages": [
   {
    "host": "admin.parsewave.ai",
@@ -15,7 +15,10 @@
   },
   {
    "host": "api.parsewave.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://api.parsewave.ai/",
+   "title": "",
+   "links": []
   },
   {
    "host": "argus.parsewave.ai",
@@ -114,6 +117,10 @@
    "links": []
   },
   {
+   "host": "gapi.parsewave.ai",
+   "status": "no response"
+  },
+  {
    "host": "iris.parsewave.ai",
    "status": "ok",
    "url": "https://iris.parsewave.ai/",
@@ -123,6 +130,13 @@
   {
    "host": "lfs.parsewave.ai",
    "status": "no response"
+  },
+  {
+   "host": "mirror.parsewave.ai",
+   "status": "ok",
+   "url": "https://mirror.parsewave.ai/",
+   "title": "Mirror",
+   "links": []
   },
   {
    "host": "old.parsewave.ai",
@@ -172,7 +186,17 @@
   },
   {
    "host": "qc.parsewave.ai",
-   "status": "no response"
+   "status": "ok",
+   "url": "https://atlas.parsewave.ai/oauth/authorize?response_type=code&client_id=parsewave-qc&redirect_uri=https%3A%2F%2Fqc.parsewave.ai%2Fauth%2Fatlas%2Fcallback&scope=openid+profile+groups&state=Zl6p31O6n8nMG7trTdzTrOTSxtLTnYlVlw7soKjki3M&code_challenge=zq01HX98k6numL08npaWUhxbHn48b5F5mOS3COgUX6M&code_challenge_method=S256",
+   "title": "Sign in to Parsewave QC - Atlas",
+   "links": []
+  },
+  {
+   "host": "santa.parsewave.ai",
+   "status": "ok",
+   "url": "https://santa.parsewave.ai/_signin?next=/",
+   "title": "Santa Claus",
+   "links": []
   },
   {
    "host": "sso.parsewave.ai",

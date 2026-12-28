@@ -1,6 +1,6 @@
 {
  "domain": "emulated.so",
- "live_hosts": 4,
+ "live_hosts": 6,
  "pages": [
   {
    "host": "datasets.emulated.so",
@@ -20,6 +20,13 @@
    ]
   },
   {
+   "host": "hyperdata.emulated.so",
+   "status": "ok",
+   "url": "https://hyperdata.emulated.so/",
+   "title": "Hyperdata \u00b7 Emulated",
+   "links": []
+  },
+  {
    "host": "partners.emulated.so",
    "status": "ok",
    "url": "https://partners.emulated.so/",
@@ -29,6 +36,19 @@
   {
    "host": "samples.emulated.so",
    "status": "robots.txt disallows"
+  },
+  {
+   "host": "www.emulated.so",
+   "status": "ok",
+   "url": "https://emulated.so/",
+   "title": "Emulated",
+   "links": [
+    {
+     "url": "https://emulated.so/software-development-automation-benchmark",
+     "kind": "page",
+     "text": "Software Development Automation Benchmark"
+    }
+   ]
   }
  ],
  "sitemap_hits": []

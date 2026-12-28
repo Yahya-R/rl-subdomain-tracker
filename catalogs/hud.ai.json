@@ -1,6 +1,6 @@
 {
  "domain": "hud.ai",
- "live_hosts": 33,
+ "live_hosts": 32,
  "pages": [
   {
    "host": "accounts.hud.ai",
@@ -9,20 +9,16 @@
   {
    "host": "admin.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/admin.hud.ai?kid=5fe6f8ca3d4824c291c6a9d47b60aeb874cb75dd41bfd596105b8e747b859437&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjVmZTZmOGNhM2Q0ODI0YzI5MWM2YTlkNDdiNjBhZWI4NzRjYjc1ZGQ0MWJmZDU5NjEwNWI4ZTc0N2I4NTk0MzciLCJob3N0bmFtZSI6ImFkbWluLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3ODcwMzI2LCJuYmYiOjE3OTc4NzAwMjYsImlhdCI6MTc5Nzg3MDAyNiwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjkzOTU2MWU4ZThkNzVlNzk3Mjk0ZGU1YWQ2ODQyMjAzN2RmYTRlNzM0MDNjZmE2Mzk0MzRkZDQ0Yzc2M2IwZWUifQ.L5-PonYJuSJd0RlxvdP-volUCWyllYSGhpTYtvLmjRQ5Hr0oxKf3K7HnHbrw-qtcShycoPIr91RUAxwak1ENxKeTXya-skOsACa1Fnj0Nh89SLdrGiO1yDNzPR_xqIqrw_IbIrY1oQ1rgOkPGMJjPxn2Na7rctUXzm4CF341q39wosx2lOJCik4KUBydnDX2E3Sd2wwliA0zb_9Q__fa6vno96Pe03pGjSjkImnjsNIiKLXHZZBq63pLJNkWIAKqUSmt9c2sEoK53GrAoqAytkKnSjkzgtVYQUwwu3QA91YFfmBsnLaxhcatwelxwQYvos2YUkY5dXREFfzJ6sb-tQ&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/admin.hud.ai?kid=5fe6f8ca3d4824c291c6a9d47b60aeb874cb75dd41bfd596105b8e747b859437&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjVmZTZmOGNhM2Q0ODI0YzI5MWM2YTlkNDdiNjBhZWI4NzRjYjc1ZGQ0MWJmZDU5NjEwNWI4ZTc0N2I4NTk0MzciLCJob3N0bmFtZSI6ImFkbWluLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NDc5MDE1LCJuYmYiOjE3OTg0Nzg3MTUsImlhdCI6MTc5ODQ3ODcxNSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6ImJmMTdjY2MzOTdkZjQzOWZlMWYyNDkxMjU3MDdjMmIxMjg5NTIyOTYzYWUwMzhkZDhjNDhmMTkzZjVmMTQxYmQifQ.dktti8KInCtJyhnFy3JfvDLsEf8_uwMay-ghsRT3SiQ1yiOubDgX1E00AHID3fVPl8xBcyHAIHd643rHCLbUOm8B0SFiA_H3Rt4EZipQToGZOGwTtyCCyytjBKnpss0lejPpYOIVy078ZFOwPPMHrE9_11UDyXw-U_OSR_k4__2GsVevyedgbgcl5sgYZm1rl7PiHYgxxmkM5CU8t81FZvJq79s1R7c4ng8P-0xI9_tyWaaQhI9BqiXV6Yn80Sg4QaKevRubhkoZCxmHXHFpw1ENLxUmUD3fTWVr6yq_U7CcYLgDYiS-OqjrB97QSrZrGFTobrluwggeOZf0rVkd9g&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
   {
-   "host": "admin.staging.hud.ai",
+   "host": "admin.preprod.hud.ai",
    "status": "ok",
-   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3D605ba73e-5ab7-4f17-9554-bd8327b2c08a",
+   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3D247fa7e0-d24e-4101-8c48-b8861bcc8939",
    "title": "JumpCloud Login",
    "links": []
-  },
-  {
-   "host": "api.beta.hud.ai",
-   "status": "no response"
   },
   {
    "host": "api.hud.ai",
@@ -63,7 +59,7 @@
   {
    "host": "dir.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/dir.hud.ai?kid=06820ded7180498764cc746e4caed31b40ee983ca398986e9a953e4913abd70c&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjA2ODIwZGVkNzE4MDQ5ODc2NGNjNzQ2ZTRjYWVkMzFiNDBlZTk4M2NhMzk4OTg2ZTlhOTUzZTQ5MTNhYmQ3MGMiLCJob3N0bmFtZSI6ImRpci5odWQuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5Nzg3MDMyNiwibmJmIjoxNzk3ODcwMDI2LCJpYXQiOjE3OTc4NzAwMjYsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI4MWI0YjZlNGY1ZjJmNzYwYWM1M2I2YTgwNmM2ZTA5N2VhNDgyZmI1MjdiOWJkMTNhYjQzYTM1ODYxOWE3MTExIn0.X6aHtah2_dgLNCXVjVe3QmrA5Noo4k0s8iAu5mq1lrZOsmJcPrrGIa_jp2ecOkkZkIyBmaaHsscx0dgsSzWfkxL7rZ7KpoVVF_UfqLfAto2jLRxVevUGzBF71PXbr8M0jtDi_YjmQoFp6EAGH8e6BBHvkdMwxVurRbnud_hEiA9WTJwe_DzsGDIF0yTZB_jYDwfaPjy8qGleEOBHKd2cLLqrJe0lLe02vEKjQlJmpCwdd5ScgRTs8O2YUJRu0ZPbh7jI0IR6uMQWsyvgw2BlW2SfoqHNdSNFSx_kzAnmpAbfU6Zo5fBrvnaiD71HNLEvoFEaja0_BwOYRwNFtY8IAQ&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/dir.hud.ai?kid=06820ded7180498764cc746e4caed31b40ee983ca398986e9a953e4913abd70c&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjA2ODIwZGVkNzE4MDQ5ODc2NGNjNzQ2ZTRjYWVkMzFiNDBlZTk4M2NhMzk4OTg2ZTlhOTUzZTQ5MTNhYmQ3MGMiLCJob3N0bmFtZSI6ImRpci5odWQuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODQ3OTAxNSwibmJmIjoxNzk4NDc4NzE1LCJpYXQiOjE3OTg0Nzg3MTUsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI3ZTk4YTFmZTUxYWQyZDE0NGU0ZWUzMDIyOTZlMmE3OTg5NzdmN2JjZWI1MGFkYWU1ZGYxMzc1NWVkZjIyNjQ2In0.OSNSxp13YE-eIDpYP6BqBi3P-_Lrt6Em5oFbrCSOxmP24vIPbjhBUG7uUbDnwujrH6cRNjOuqQ3K3lB-avK0QHNpvyh1Fe62dkD-1_y4iHqou1I9qGCmnz7hDr6g5IiVtwV1Ol_RcwRIrbfB24-GX8mUWygf_hPRgNkRlQWHkZ3pQDKgzEGZq39we0F8ayYh2sae2Rlvl_y0lhhJmHsaTd8a1sGq-6RdDxHioSrYrey4TECDShyvdHAQCXpcV8qfx7BUIW1jKzW_15IUiqaMzfNgwFe1miS19Sob81LG9afEUUEyqIlqxo-q9SbkRLReeMwK315spUMoFhBNhR-qvA&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
@@ -133,7 +129,7 @@
   {
    "host": "forge.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/forge.hud.ai?kid=ede552ffa4ea2ca89faae21654989f0870795d4238dd4b339499b64ba0c95e0b&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImVkZTU1MmZmYTRlYTJjYTg5ZmFhZTIxNjU0OTg5ZjA4NzA3OTVkNDIzOGRkNGIzMzk0OTliNjRiYTBjOTVlMGIiLCJob3N0bmFtZSI6ImZvcmdlLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3ODcwMzI3LCJuYmYiOjE3OTc4NzAwMjcsImlhdCI6MTc5Nzg3MDAyNywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjM5YjcxYTM0NjMwMzcyMjU1ZDM1MDc5YmIxYThjZTU3Mjc0Y2U3Yzc3MDAxN2VjMjk3MGE3ZmM5NDVlNzc4NzgifQ.MitRGzhVh2z5vdtblRXX8JAIylv6_YDnF6wu2ToNs2sUk19Zh4MMJbgaOdqKq8LzB0Bzx7RqZYJytL-Jl1_MrwZAJURPCgEK3qxlW9T35qoX5BQ7eByW7hB91NGUzfJOWFaLKBGGWQmxW-iuOv6-Ht-AGmuPq0r66opy0NWxkFsjBkfTpebGKhAZ2G8tkMGovGJdufnS93OPnMPKdVaKek9BQzsFcYKQsTGCa9TsswP5PxjkTQDP9Ytaz_257qnj-yvtJ6zei7fxLwncQQptBkIPhFWRfeXF02IIi6KaWPweQF2SlExWHi3hNlJ8ZVARJgVZtHNDVUgKqVWwZi-wig&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/forge.hud.ai?kid=ede552ffa4ea2ca89faae21654989f0870795d4238dd4b339499b64ba0c95e0b&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImVkZTU1MmZmYTRlYTJjYTg5ZmFhZTIxNjU0OTg5ZjA4NzA3OTVkNDIzOGRkNGIzMzk0OTliNjRiYTBjOTVlMGIiLCJob3N0bmFtZSI6ImZvcmdlLmh1ZC5haSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NDc5MDE2LCJuYmYiOjE3OTg0Nzg3MTYsImlhdCI6MTc5ODQ3ODcxNiwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjFjZDdmOTZiYmU3YjFiZGNiNDM5Nzg5NmE0NTY1ZGQzNTBlNzNjZWJhNTI1ZmJiZmIyNjg0YmJjZWQyMmIzN2QifQ.IL9aCDoZUWu-O2wuMkHxsA5RHolzkCfe04Uv9xgHydK47N22vEZHmPVufgf4oj3hV9SjpXkWkZ9VJZMM2C9uRftZz98eIrMMHR4geonyTl-fWBN9DYMt3Fnkwrp3H2V8D_bm7K-NVPnmZHO0_Ji_QQxZzDqEO2Xxinjsdi1iiRM_yOlqoszI3BmJbzlgP4xyJ7xa5XO3QH0xqBWKQhVNoYn3zGfw13x2jsxtwnZa03tA_7Au1b_CwQWKxYiBpXuYb_3bNm4IQrzxgF87p4d3Z4yMdCrjcaZO4_efrORuodpgg0_E4YP8vDNT3jrs641b1joZL5HBEWdJK-sU6vnwyg&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
@@ -141,7 +137,7 @@
    "host": "hud.ai",
    "status": "ok",
    "url": "https://www.hud.ai/",
-   "title": "HUD \u2014 The art of dataGitHubXDiscord",
+   "title": "HUD \u2014 The ecosystem for training data teamsGitHubXDiscord",
    "links": [
     {
      "url": "https://github.com/hud-evals/hud-python",
@@ -178,11 +174,22 @@
    "status": "no response"
   },
   {
+   "host": "preprod.hud.ai",
+   "status": "ok",
+   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3Dcc65b650-7f7c-4ec2-b7d1-b526faa2b4af",
+   "title": "JumpCloud Login",
+   "links": []
+  },
+  {
    "host": "recruiting.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/recruiting.hud.ai?kid=b831e2e1421fb244727d9f621ebadbb686629ee307872bdbbcd74ee645d255fa&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImI4MzFlMmUxNDIxZmIyNDQ3MjdkOWY2MjFlYmFkYmI2ODY2MjllZTMwNzg3MmJkYmJjZDc0ZWU2NDVkMjU1ZmEiLCJob3N0bmFtZSI6InJlY3J1aXRpbmcuaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTc4NzAzMjcsIm5iZiI6MTc5Nzg3MDAyNywiaWF0IjoxNzk3ODcwMDI3LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiNzg2YzY0NWIzOWVhMjRkNzViM2Q1ZWI4NmU3MmU0MGIxODM4ZGUwNmNiODM5ODg1NzBkYmMyN2ExZWU4Njc3ZiJ9.cvvc53_Sng__ARtM8fqmIkU8WqduUTQeYKCc--zDSDWvdUouiKkDLYNtMxDDHZfzBd8-3H6y9meRN5Ysd62IMLl7mWcktXA-I7dTkW9UWsrGsyihOEh6RCnb_BtyU76-KdgY0NbLNDEzN0wulyPd1mIfDSz2GhcvXRBJ9ogOkZSU1_eCZDQNfFIHBJ6Npn2v8yyD-sufkgjJri7k2HHO_U8Vx-Nx2LmzW7TDNjybnZnt3ChWuDXIbmHS4wrLevaHJkpMgFu5L8MthX0YmuoAOUHIzJdOAp5yAGJVvYh5caxvfkoISdX45xONuv_6PuB6-FIHVKfJ2-czMM9QsaBn5w&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/recruiting.hud.ai?kid=b831e2e1421fb244727d9f621ebadbb686629ee307872bdbbcd74ee645d255fa&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImI4MzFlMmUxNDIxZmIyNDQ3MjdkOWY2MjFlYmFkYmI2ODY2MjllZTMwNzg3MmJkYmJjZDc0ZWU2NDVkMjU1ZmEiLCJob3N0bmFtZSI6InJlY3J1aXRpbmcuaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg0NzkwMTYsIm5iZiI6MTc5ODQ3ODcxNiwiaWF0IjoxNzk4NDc4NzE2LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiYjc2YTA5YmY2YTgxYmQ3NWNjODUwZWVhNmNmZGQwOTQzOWQ4YjQwZGQyOWU2MjQ4NmYyY2Y5ZTA0NzI3MDdiNSJ9.M5HjPrOmWrYGozFYMzjq3LFoDMdsW3vMp6Q6MK1mxFdy0ig7IMQP3I_rqbKTpOwO-6UbPX8dCYFRbWlZ8GBoc4Wq1D5KUIqPGdxSJ-wCT_iIM3RrFSD93RCAgBMFe3doqJA49Wj4zxScrEKkUp_OrX-mzxcMd0kPQDPe-e6ZtnYqTQCUDx2Uz7h3rOgTFRLQyV_io5ZGfEHQe4IlORIZaTDn8RQJ-WfjZAlyP1OwYtyrG7vQrrw9WnY8BxLcNOKfMnA1xzZTcPc4XKEUAC3ulFdCvcGsOxVIiGhsEwEv3D-mIde3yZA5nNnXYfWwv36M5xKyj5XqmAeoybft5II1jQ&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
+  },
+  {
+   "host": "research.hud.ai",
+   "status": "no response"
   },
   {
    "host": "rl.hud.ai",
@@ -206,23 +213,16 @@
    "status": "no response"
   },
   {
-   "host": "staging.hud.ai",
-   "status": "ok",
-   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3D801aa859-e8d2-404b-b3c6-4d0b6d0e4cc1",
-   "title": "JumpCloud Login",
-   "links": []
-  },
-  {
    "host": "taskhub.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/taskhub.hud.ai?kid=e20a4ea59bf145a4eb7ac0e2f3d3274d1947f29d9c8dc75b504af0649636b378&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImUyMGE0ZWE1OWJmMTQ1YTRlYjdhYzBlMmYzZDMyNzRkMTk0N2YyOWQ5YzhkYzc1YjUwNGFmMDY0OTYzNmIzNzgiLCJob3N0bmFtZSI6InRhc2todWIuaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTc4NzAzMjcsIm5iZiI6MTc5Nzg3MDAyNywiaWF0IjoxNzk3ODcwMDI3LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiZGY5MWE2YzQ0NTIxMWJjZDI1Y2Y2ODg5ZWZmYWI2ODBkNTY4MTZlZWFhYjIwZmRhZmQ0ODc0NTBiYjgyNjg0MiJ9.GrOA-G5KMsxUxKGMjDvQzZlBLdid5jNmtNbI2QxaLTDK5zDFtMuHAqdGOL90qHJwaMDPjTNYnArY5F8VGYsHLndCcmncq-yZmXHwKv8GXqYbJ0kC4HR3oGSVTKspFBMM2kLbjCTW0QNzei4nnsr44FEdWXfCpnyTHzRew9uRRjQMdtcwl53dhXEi6wZrNIe0oqGuZ1Ifyr4EYBY4aXVSgoztGGFEDwuPyXKlkF3YB_YUny-0e7j75z8WxJWUVxk6EAQmNKKs1RZpO5SkKwdGXOnFFghXjk8K8hPolC1n8SirAdulE023ysW-RxqZAkoYpmMMbuB0CIwU-qz79XInew&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/taskhub.hud.ai?kid=e20a4ea59bf145a4eb7ac0e2f3d3274d1947f29d9c8dc75b504af0649636b378&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImUyMGE0ZWE1OWJmMTQ1YTRlYjdhYzBlMmYzZDMyNzRkMTk0N2YyOWQ5YzhkYzc1YjUwNGFmMDY0OTYzNmIzNzgiLCJob3N0bmFtZSI6InRhc2todWIuaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg0NzkwMTYsIm5iZiI6MTc5ODQ3ODcxNiwiaWF0IjoxNzk4NDc4NzE2LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiMWQxNzJlNTIyYjMwM2U0ZGZkZTA4ZmJjOWE5YTY3OTUwNmRhODkyNjM3YWYxODI5ZTU2NTE5Y2UxODBmM2Q0NSJ9.Jk4hCDer0yp2tYCoCOCqABzsOtSwX-ZYALGuJCAnSFinBiRGO79Oy-9lfqULf-wYfUKC3w0hMZ21-fdXwmq-qMApYcYvgMy6LzYBMS9WxBHYA-jtqUkfEohgEHeYsFkdEPTAooXUqlpwC5APEGPzi3oivIwNPSuv4dAtMPXzIlyX0yOfzmo0dXvYgPwBDaUzIkNuuJjWMpaF64MlOroW2ozVOCr4KDmqGwp2xWLQxfqOiLShbrxMz1FZPsPxMITj1RAI59lcEJvvlTrUmbELvxrfeiGM-barfry055mGfxKWiZcWqjlPoLS6QgpB0C6ohA7qQUe_Hk14NHBiN34OLw&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
   {
    "host": "team.hud.ai",
    "status": "ok",
-   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/team.hud.ai?kid=8023962fc6191bfea3153bed8b5ae04d657be9a20ca9b657060089bfe0e62bf3&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjgwMjM5NjJmYzYxOTFiZmVhMzE1M2JlZDhiNWFlMDRkNjU3YmU5YTIwY2E5YjY1NzA2MDA4OWJmZTBlNjJiZjMiLCJob3N0bmFtZSI6InRlYW0uaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTc4NzAzMjgsIm5iZiI6MTc5Nzg3MDAyOCwiaWF0IjoxNzk3ODcwMDI4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiZGU5NGIyYjYzNThiNDUzMGIwZjFlODg4ZDZjMjgzNTY4OThmNjQzNGY0OWJhYTE1ZTQ3NDI5NDBjNGNkMGEzMSJ9.leowgDmIt2XhbmU_lYNyVNOyYcDRrwPcL_lGAMS6Kc5zXLLCT3BZktOLnngLQ2BaM4G4NieaMRyUfNmIbKqndfQt9vsoRwOgcKwGpF1a0rOGfWY-rpn9KINVrH9f1KbO67SBOph7Kk7HsxfbVF33x9KfxluNS8aJ08Kt4ePiOZKY34njGT5T5rsP0d0Yuv_ZAYlEbaSXrzwMHZvuIRVzcTsghH8TcHF5TxY3AWJKPpBAvNcs5L2fYWyAyVVZlfPy3nPY9mxHHv3Y3BYDou82JACSeWhIcPGAjXWJZcLshmq5WL4k3fdoBpA-ktqb7TjjbvMNaW00kPlr_4SYNwanvA&redirect_url=%2F",
+   "url": "https://hud-evals.cloudflareaccess.com/cdn-cgi/access/login/team.hud.ai?kid=8023962fc6191bfea3153bed8b5ae04d657be9a20ca9b657060089bfe0e62bf3&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjI1MDhlYjMwMzE3MWM3MDYzYTU2NWU0OGE1MTg3MjJkYjY0MGUzMDc2MThiZWE4ZDEyY2U2Y2YzMGQ4MzBiZTAifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjgwMjM5NjJmYzYxOTFiZmVhMzE1M2JlZDhiNWFlMDRkNjU3YmU5YTIwY2E5YjY1NzA2MDA4OWJmZTBlNjJiZjMiLCJob3N0bmFtZSI6InRlYW0uaHVkLmFpIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg0NzkwMTYsIm5iZiI6MTc5ODQ3ODcxNiwiaWF0IjoxNzk4NDc4NzE2LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiY2VhMGY5ZjhmZGIwMDJjOGVhMmI5Njc0OGY4NjAxNjRiMjFlNjZjM2Y4ZGUzYjhjYTdiNDFlYTFlZTk4MzI2NSJ9.caYnguAG-nxhtxVEao6uiEC3OKle5TXmBX4MTVRJo-u8RShy8WxwySYZBfy_F-xAeEh7SIsEWMRDf5UWPyB8dOyESeZDchET47NLMnqfxlIrw93wQQf20novVfYXCkPR-clhDpJJqEEDxkT61FEQuQdNkAbx-9hvdnF7-ztMa9LTu0hca3DqrHHqAzJ9iLrM6qWfmr7tsBXI0Sjfz4aDOmqCd3pccnvA8rQZFrxVV9tPDf2Z_onVVqZXIN0-uvuKwHQLPOmbCdxc68qkQXxumi_VIiMOmWqFWN4aYyQOJltSDfE3DeW_r6MGFeQLi3FbUKPwi4c5c35lF3tfqUf6og&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
    "links": []
   },
@@ -233,24 +233,6 @@
   {
    "host": "trust.hud.ai",
    "status": "no response"
-  },
-  {
-   "host": "vendor.beta.hud.ai",
-   "status": "ok",
-   "url": "https://datavendor.ai/",
-   "title": "DataVendor | Monetize your data supplyGitHubGitLabBitbucketGitHubX",
-   "links": [
-    {
-     "url": "https://github.com/hud-evals",
-     "kind": "page",
-     "text": "GitHub"
-    },
-    {
-     "url": "https://www.linkedin.com/company/hud-evals/",
-     "kind": "page",
-     "text": ""
-    }
-   ]
   },
   {
    "host": "vendor.hud.ai",
@@ -271,9 +253,9 @@
    ]
   },
   {
-   "host": "vendor.staging.hud.ai",
+   "host": "vendor.preprod.hud.ai",
    "status": "ok",
-   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3D154f4cc3-fcda-4584-b382-cac69e6c0bbe",
+   "url": "https://console.jumpcloud.com/login?context=sso&redirectTo=saml2%2Fvercel%3FsamlToken%3D7ece2619-39e7-400b-9615-5f7bdf23ed8d",
    "title": "JumpCloud Login",
    "links": []
   },
@@ -299,7 +281,7 @@
    "host": "www.hud.ai",
    "status": "ok",
    "url": "https://www.hud.ai/",
-   "title": "HUD \u2014 The art of dataGitHubXDiscord",
+   "title": "HUD \u2014 The ecosystem for training data teamsGitHubXDiscord",
    "links": [
     {
      "url": "https://github.com/hud-evals/hud-python",

@@ -1,6 +1,6 @@
 {
  "domain": "risedatalabs.com",
- "live_hosts": 5,
+ "live_hosts": 15,
  "pages": [
   {
    "host": "clerk.comet.risedatalabs.com",
@@ -14,6 +14,20 @@
    "status": "ok",
    "url": "https://comet.risedatalabs.com/sign-in?returnTo=%2F",
    "title": "- Comet",
+   "links": []
+  },
+  {
+   "host": "dihya-samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://dihya-samples.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
+   "host": "dihya.samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://dihya-samples.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
    "links": []
   },
   {
@@ -50,6 +64,34 @@
    ]
   },
   {
+   "host": "massine-sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://massine-sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
+   "host": "massine.sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://massine-sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
+   "host": "novel-samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://novel-samples.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
+   "host": "novel.samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://novel-samples.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
    "host": "risedatalabs.com",
    "status": "ok",
    "url": "https://risedatalabs.com/",
@@ -68,10 +110,38 @@
    ]
   },
   {
+   "host": "sylia-sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://sylia-sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
+   "host": "sylia.sample.risedatalabs.com",
+   "status": "ok",
+   "url": "https://sylia-sample.risedatalabs.com/",
+   "title": "Protected report | Rise Data Labs",
+   "links": []
+  },
+  {
    "host": "team.risedatalabs.com",
    "status": "ok",
-   "url": "https://risedatalabs.cloudflareaccess.com/cdn-cgi/access/login/team.risedatalabs.com?kid=75c51eded486634cdae44f3c60d5dfca3fb16061d0bc97dd85426f0d0ca933dc&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImE1NDdjMmI0ZjkyNjIzNjQyNDMxMjNhMGU0YzAxY2Y5YjY5NjY4YWYyZTRlMDdhODNjMzg0NzE0MjkwMWQxOTMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6Ijc1YzUxZWRlZDQ4NjYzNGNkYWU0NGYzYzYwZDVkZmNhM2ZiMTYwNjFkMGJjOTdkZDg1NDI2ZjBkMGNhOTMzZGMiLCJob3N0bmFtZSI6InRlYW0ucmlzZWRhdGFsYWJzLmNvbSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3ODcwNDc3LCJuYmYiOjE3OTc4NzAxNzcsImlhdCI6MTc5Nzg3MDE3NywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjZjY2YyOThiNzBkYzQ2NDY2NTYyNGJmNmZmZWMyMTg2NTk5NzNlYjI4ZTQwMGI5YjliOGIzZDViY2Q3MjhmZjAifQ.PrfUSQzRprgPfTycLbVQjuf_EtVRepINRlwOQsIDsT1MDNVBPkg9plmGlF3p02BR4agE4FYqsF-YmE3OuXQLh08BuP8liuTedXzmzIFYF08qR_OekcuLXcK1CSdKWNc_Wmk_zMMI8J5A9GPveFK4iLAlBIJPlcLOZ3wUyk1-atvYyo91n-BjwE2AQbI0GxSA3Tk6XjGApeOAskPN7PfUUNGB_T-B7uzYyc49jh2TIo1pZIxxEjUS4rbdg0WSrewnUcRzF68FEJW6dJg-rBlM01SGvlEBVTIMMo05qf4ERHCTewCORJU-w383dwZwVaUcV9O6FHew_XxhgmhbHGThVQ&redirect_url=%2F",
+   "url": "https://risedatalabs.cloudflareaccess.com/cdn-cgi/access/login/team.risedatalabs.com?kid=75c51eded486634cdae44f3c60d5dfca3fb16061d0bc97dd85426f0d0ca933dc&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImRkNjQwY2NiOWVhMTNiMzk1NzU4NDZmNGVjMmIxNTZiZTI3YWMxZWZhMzI0MGFmMDRhNWJjZTViNmJiYzVhYmUifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6Ijc1YzUxZWRlZDQ4NjYzNGNkYWU0NGYzYzYwZDVkZmNhM2ZiMTYwNjFkMGJjOTdkZDg1NDI2ZjBkMGNhOTMzZGMiLCJob3N0bmFtZSI6InRlYW0ucmlzZWRhdGFsYWJzLmNvbSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NDc5MDgxLCJuYmYiOjE3OTg0Nzg3ODEsImlhdCI6MTc5ODQ3ODc4MSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6ImEzMTdmZjNjNzVkODkyN2ExYjdiZmQ2Y2UyNjMxYmViOGQxMjVhNGI1ODUzODA0YjFiOGMyNjZlYzAzMzBmY2UifQ.W5qemBfSoBOKR6GrQi_lWcrEYLiGiE6yguXjYxJrhQcJFv2MYgjxoC88dObHUHfVU1NHqWVYafWLl_CX7AB49OEOtJAnlH-O3aqvNZ-K3BIhupvYHe697ZrP--1amklowpA0Q78sNj-_Uildzx3O0rBJrZH_vsTADP5wjcHjV-hLqxHBP4wSAEjukMudIhuvsnSyhP8rv8Gae7SU52bow3pSyjv7v5-3CQ3LLyS8Urkldscsp7IO4sQY0EkwsKhSCqdJPiyS3OJWG8epsn-mkv_H5QXPsvVUsG1G6D36ppq0cqZIRMRrEjgiepnIeiDam-ezLC2kjN7HEz-cxtkXdA&redirect_url=%2F",
    "title": "Sign in \u30fb Cloudflare Access",
+   "links": []
+  },
+  {
+   "host": "xray-samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://xray-samples.risedatalabs.com/",
+   "title": "Xray",
+   "links": []
+  },
+  {
+   "host": "xray.samples.risedatalabs.com",
+   "status": "ok",
+   "url": "https://xray-samples.risedatalabs.com/",
+   "title": "Xray",
    "links": []
   }
  ],

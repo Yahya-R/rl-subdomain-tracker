@@ -28,21 +28,7 @@
   },
   {
    "host": "app-explorer.fleet-platform.fleetai.com",
-   "status": "ok",
-   "url": "https://fleet.ai/login?next=%2Fauth%2Ffactory%2Fauthorize%3Fstate%3DhWA8bkKUSFSmbKPuzH2PHx5raS5JWXkuJRyVPOpaOlY%26code_challenge%3DA0TRn2TQ9U3VfURtQwjMvMmVkKIvHW4TFERJRTUAJdA",
-   "title": "Sign in",
-   "links": [
-    {
-     "url": "https://fleet.ai/benchmarks",
-     "kind": "page",
-     "text": "Explore our latest benchmarksLatest benchmarksLearn more"
-    },
-    {
-     "url": "https://fleet.ai/datasets",
-     "kind": "page",
-     "text": "Datasets4"
-    }
-   ]
+   "status": "no response"
   },
   {
    "host": "app.fleetai.com",
@@ -53,10 +39,7 @@
   },
   {
    "host": "argo.fleet-platform.fleetai.com",
-   "status": "ok",
-   "url": "https://app.argo.fleet-platform.fleetai.com:443/",
-   "title": "Argo CD",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "argo.fleetai-training-data.fleetai.com",
@@ -79,10 +62,7 @@
   },
   {
    "host": "collector.fleetai.com",
-   "status": "ok",
-   "url": "https://data.fleet.ai/",
-   "title": "Review data \u00b7 Fleet",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "docs.fleetai.com",
@@ -123,17 +103,11 @@
   },
   {
    "host": "instance-telemetry.fleet-platform.fleetai.com",
-   "status": "ok",
-   "url": "https://instance-telemetry.fleet-platform.fleetai.com/login?next=%2F",
-   "title": "Instance Telemetry",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "mdm.fleetai.com",
-   "status": "ok",
-   "url": "https://mdm.fleetai.com/",
-   "title": "Fleet",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "orchestrator.fleetai.com",
@@ -187,10 +161,7 @@
   },
   {
    "host": "us-west-1.vm.fleetai.com",
-   "status": "ok",
-   "url": "https://us-west-1.vm.fleetai.com/guacamole/",
-   "title": "",
-   "links": []
+   "status": "no response"
   },
   {
    "host": "web-proxy-641cac4f.fleetai.com",

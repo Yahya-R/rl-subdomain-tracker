@@ -1,6 +1,6 @@
 {
  "domain": "reasoncore.ai",
- "live_hosts": 6,
+ "live_hosts": 7,
  "pages": [
   {
    "host": "benchmarks.reasoncore.ai",
@@ -30,6 +30,13 @@
    "status": "ok",
    "url": "https://blender.reasoncore.ai/login?next=%2F",
    "title": "Sign in \u00b7 Astra Mechanism Showcase",
+   "links": []
+  },
+  {
+   "host": "blenderdemo.reasoncore.ai",
+   "status": "ok",
+   "url": "https://blenderdemo.reasoncore.ai/",
+   "title": "Where Astra\u2019s Blender scenes break \u00b7 ReasonCore AI",
    "links": []
   },
   {
