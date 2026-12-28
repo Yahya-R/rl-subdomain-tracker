@@ -1,5 +1,13 @@
 # New subdomains
 
+## 2026-12-28
+
+### afterquery.com
+- session-manager.afterquery.com (34.36.145.106)
+
+### parsewave.ai
+- monitor.parsewave.ai (172.67.212.215)
+
 ## 2026-12-27
 
 ### fleetai.com
