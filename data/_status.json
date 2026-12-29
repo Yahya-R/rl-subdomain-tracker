@@ -479,7 +479,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:21",
+  "last_scan": "2026-12-29T03:26",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -684,7 +684,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:22",
+  "last_scan": "2026-12-29T03:27",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1136,7 +1136,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:22",
+  "last_scan": "2026-12-29T03:27",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1169,7 +1169,7 @@
  },
  "pre.dev": {
   "sources": {
-   "crtsh": 26,
+   "crtsh": 28,
    "certspotter": null,
    "hackertarget": 0,
    "subdomain_center": 136,
@@ -1187,7 +1187,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:22",
+  "last_scan": "2026-12-29T03:26",
   "failed_sources": [
    "certspotter",
    "wayback"
@@ -1297,7 +1297,7 @@
  "refresh.dev": {
   "sources": {
    "crtsh": 17,
-   "certspotter": null,
+   "certspotter": 10,
    "hackertarget": 0,
    "subdomain_center": 49,
    "wayback": null,
@@ -1314,9 +1314,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:23",
+  "last_scan": "2026-12-29T03:27",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -1419,7 +1418,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-28T19:24",
+  "last_scan": "2026-12-29T03:29",
   "failed_sources": [
    "certspotter",
    "wayback"
