@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2026-12-29
+
+### reasoncore.ai
+- quantum.reasoncore.ai (153.52.255.36)
+
 ## 2026-12-28
 
 ### afterquery.com
