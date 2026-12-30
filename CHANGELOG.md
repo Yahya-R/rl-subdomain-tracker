@@ -1,5 +1,14 @@
 # New subdomains
 
+## 2026-12-30
+
+### micro1.ai
+- agents.micro1.ai (98.86.197.84)
+
+### uber.com
+- alpha11.mx.dev.uber.com (no DNS)
+- chevrolet-prizm-6s.dev.uber.com (no DNS)
+
 ## 2026-12-29
 
 ### reasoncore.ai
