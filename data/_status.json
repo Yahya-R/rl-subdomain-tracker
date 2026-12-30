@@ -372,7 +372,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-29T22:19",
+  "last_scan": "2026-12-30T06:29",
   "failed_sources": [
    "certspotter"
   ]
@@ -1063,7 +1063,7 @@
  "parsewave.ai": {
   "sources": {
    "crtsh": 28,
-   "certspotter": null,
+   "certspotter": 27,
    "hackertarget": 33,
    "subdomain_center": 2,
    "wayback": 2,
@@ -1080,18 +1080,16 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-29T22:18",
-  "failed_sources": [
-   "certspotter"
-  ]
+  "last_scan": "2026-12-30T06:27",
+  "failed_sources": []
  },
  "patronus.ai": {
   "sources": {
    "crtsh": 89,
-   "certspotter": null,
+   "certspotter": 46,
    "hackertarget": 30,
    "subdomain_center": 79,
-   "wayback": 18,
+   "wayback": null,
    "rapiddns": 5,
    "c99": 0
   },
@@ -1105,9 +1103,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-29T22:17",
+  "last_scan": "2026-12-30T06:26",
   "failed_sources": [
-   "certspotter"
+   "wayback"
   ]
  },
  "phinity.ai": {
@@ -1721,8 +1719,8 @@
  },
  "wirestock.io": {
   "sources": {
-   "crtsh": 94,
-   "certspotter": 48,
+   "crtsh": 93,
+   "certspotter": null,
    "hackertarget": 50,
    "subdomain_center": 196,
    "wayback": 39,
@@ -1739,7 +1737,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-29T22:17",
-  "failed_sources": []
+  "last_scan": "2026-12-30T06:27",
+  "failed_sources": [
+   "certspotter"
+  ]
  }
 }
