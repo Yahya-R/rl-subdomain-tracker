@@ -1182,7 +1182,7 @@
  "preferencemodel.com": {
   "sources": {
    "crtsh": 19,
-   "certspotter": 2,
+   "certspotter": null,
    "hackertarget": 2,
    "subdomain_center": 33,
    "wayback": null,
@@ -1199,8 +1199,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T06:31",
+  "last_scan": "2026-12-30T22:25",
   "failed_sources": [
+   "certspotter",
    "wayback"
   ]
  },
@@ -1484,7 +1485,7 @@
  "tastelabs.com": {
   "sources": {
    "crtsh": 75,
-   "certspotter": null,
+   "certspotter": 51,
    "hackertarget": 50,
    "subdomain_center": 4,
    "wayback": null,
@@ -1501,9 +1502,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T06:33",
+  "last_scan": "2026-12-30T22:27",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
