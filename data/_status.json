@@ -552,8 +552,8 @@
  "fleetai.com": {
   "sources": {
    "crtsh": 1922,
-   "certspotter": 245,
-   "hackertarget": 39,
+   "certspotter": null,
+   "hackertarget": 0,
    "subdomain_center": 56,
    "wayback": null,
    "rapiddns": 0,
@@ -569,8 +569,9 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:13",
+  "last_scan": "2026-12-31T16:38",
   "failed_sources": [
+   "certspotter",
    "wayback"
   ]
  },
@@ -708,7 +709,7 @@
   "sources": {
    "crtsh": 9,
    "certspotter": 11,
-   "hackertarget": 12,
+   "hackertarget": 0,
    "subdomain_center": 7,
    "wayback": null,
    "rapiddns": 0,
@@ -724,7 +725,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:11",
+  "last_scan": "2026-12-31T16:38",
   "failed_sources": [
    "wayback"
   ]
@@ -1094,8 +1095,8 @@
  "patronus.ai": {
   "sources": {
    "crtsh": 89,
-   "certspotter": null,
-   "hackertarget": 30,
+   "certspotter": 44,
+   "hackertarget": 0,
    "subdomain_center": 79,
    "wayback": null,
    "rapiddns": 5,
@@ -1111,9 +1112,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:17",
+  "last_scan": "2026-12-31T16:41",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -1546,9 +1546,9 @@
  },
  "trajectorylabs.com": {
   "sources": {
-   "crtsh": 120,
+   "crtsh": 118,
    "certspotter": null,
-   "hackertarget": 6,
+   "hackertarget": 0,
    "subdomain_center": 3,
    "wayback": null,
    "rapiddns": 1,
@@ -1564,7 +1564,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:15",
+  "last_scan": "2026-12-31T16:39",
   "failed_sources": [
    "certspotter",
    "wayback"
