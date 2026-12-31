@@ -1,5 +1,13 @@
 # New subdomains
 
+## 2026-12-31
+
+### datacurve.ai
+- datacurve-polaris-database.datacurve.ai (172.67.191.226)
+- datacurve-polaris-journal.datacurve.ai (172.67.191.226)
+- datacurve-polaris.datacurve.ai (172.67.191.226)
+- foundry-git.datacurve.ai (104.21.20.75)
+
 ## 2026-12-30
 
 ### micro1.ai
