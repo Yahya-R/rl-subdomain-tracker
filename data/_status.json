@@ -732,8 +732,8 @@
  "incalmo.ai": {
   "sources": {
    "crtsh": 4,
-   "certspotter": null,
-   "hackertarget": 4,
+   "certspotter": 4,
+   "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": null,
    "rapiddns": 0,
@@ -749,9 +749,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:09",
+  "last_scan": "2026-12-31T16:36",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
@@ -811,7 +810,7 @@
   "sources": {
    "crtsh": 51,
    "certspotter": 36,
-   "hackertarget": 43,
+   "hackertarget": 0,
    "subdomain_center": 80,
    "wayback": null,
    "rapiddns": 2,
@@ -827,7 +826,7 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:07",
+  "last_scan": "2026-12-31T16:34",
   "failed_sources": [
    "wayback"
   ]
@@ -1472,8 +1471,8 @@
  "tacitlabs.co": {
   "sources": {
    "crtsh": 2,
-   "certspotter": null,
-   "hackertarget": 1,
+   "certspotter": 2,
+   "hackertarget": 0,
    "subdomain_center": 2,
    "wayback": null,
    "rapiddns": 0,
@@ -1489,9 +1488,8 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-30T22:05",
+  "last_scan": "2026-12-31T16:32",
   "failed_sources": [
-   "certspotter",
    "wayback"
   ]
  },
