@@ -2,6 +2,14 @@
 
 ## 2027-01-01
 
+### cua.ai
+- downloads.cua.ai (3.161.242.49)
+
+### uber.com
+- kiosk-node-api-staging5.uber.com (no DNS)
+
+## 2027-01-01
+
 ### emulated.so
 - substrate.emulated.so (100.50.166.2)
 
