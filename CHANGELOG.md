@@ -2,6 +2,16 @@
 
 ## 2027-01-01
 
+### emulated.so
+- substrate.emulated.so (100.50.166.2)
+
+### normal.ai
+- core.normal.ai (104.26.13.239)
+- library.normal.ai (104.26.12.239)
+- mailbox.normal.ai (104.26.13.239)
+
+## 2027-01-01
+
 ### datacurve.ai
 - brain.datacurve.ai (104.21.20.75)
 
