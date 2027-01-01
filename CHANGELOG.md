@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2027-01-01
+
+### datacurve.ai
+- brain.datacurve.ai (104.21.20.75)
+
 ## 2026-12-31
 
 ### datacurve.ai
