@@ -1682,7 +1682,7 @@
  },
  "vetto.ai": {
   "sources": {
-   "crtsh": 90,
+   "crtsh": null,
    "certspotter": 47,
    "hackertarget": 50,
    "subdomain_center": 8,
@@ -1700,8 +1700,10 @@
    "wayback"
   ],
   "complete": true,
-  "last_scan": "2026-12-31T06:16",
-  "failed_sources": []
+  "last_scan": "2027-01-01T01:37",
+  "failed_sources": [
+   "crtsh"
+  ]
  },
  "vmax.ai": {
   "sources": {
