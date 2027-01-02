@@ -1,5 +1,10 @@
 # New subdomains
 
+## 2027-01-02
+
+### originator.inc
+- sugar.data.originator.inc (no DNS)
+
 ## 2027-01-01
 
 ### cua.ai
